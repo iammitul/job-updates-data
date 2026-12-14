@@ -10,6 +10,17 @@ def get(url, accept="*/*", ua=UA):
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read(), r.status
 
+import html.entities as HE
+XML_ENT = {"amp", "lt", "gt", "quot", "apos"}
+def clean_xml(raw):
+    t = raw.decode("utf-8", "replace")
+    i = t.find("<")
+    t = t[i:] if i > 0 else t
+    t = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", t)
+    t = re.sub(r"&([A-Za-z][A-Za-z0-9]*);", lambda m: m.group(0) if m.group(1) in XML_ENT else (f"&#{HE.name2codepoint[m.group(1)]};" if m.group(1) in HE.name2codepoint else ""), t)
+    t = re.sub(r"&(?!#?\w+;)", "&amp;", t)
+    return t.encode("utf-8")
+
 def ts(e):
     for k in ("published_parsed", "updated_parsed"):
         if e.get(k): return calendar.timegm(e[k])
@@ -21,6 +32,8 @@ def rss(c):
         try:
             raw, st = get(c["url"], "application/rss+xml, application/atom+xml, application/xml, text/xml, */*", ua)
             p = feedparser.parse(raw)
+            if not p.entries:
+                p = feedparser.parse(clean_xml(raw))
             if not p.entries:
                 last = f"no entries ({len(raw)} bytes) {str(p.get('bozo_exception',''))[:60]}"; continue
             times = [t for t in (ts(e) for e in p.entries) if t]
