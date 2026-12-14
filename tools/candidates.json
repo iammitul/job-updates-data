@@ -1,0 +1,7003 @@
+[
+{
+"id": "n-techcrunch-ai",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "TechCrunch AI",
+"url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+"kind": "rss"
+},
+{
+"id": "n-the-verge-ai",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "The Verge AI",
+"url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+"kind": "rss"
+},
+{
+"id": "n-mit-technology-review-ai",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "MIT Technology Review AI",
+"url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+"kind": "rss"
+},
+{
+"id": "n-the-decoder",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "THE DECODER",
+"url": "https://the-decoder.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-simon-willison",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "Simon Willison",
+"url": "https://simonwillison.net/atom/everything/",
+"kind": "rss"
+},
+{
+"id": "n-ainews",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "AINews",
+"url": "https://latent.space/feeds/news.xml",
+"kind": "rss"
+},
+{
+"id": "n-import-ai",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "Import AI",
+"url": "https://jack-clark.net/feed/",
+"kind": "rss"
+},
+{
+"id": "n-one-useful-thing",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "One Useful Thing",
+"url": "https://www.oneusefulthing.org/feed",
+"kind": "rss"
+},
+{
+"id": "n-venturebeat-ai",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "VentureBeat AI",
+"url": "https://venturebeat.com/category/ai/feed/",
+"kind": "rss"
+},
+{
+"id": "n-analytics-india-magazine",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "Analytics India Magazine",
+"url": "https://analyticsindiamag.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-hugging-face-blog",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "Hugging Face Blog",
+"url": "https://huggingface.co/blog/feed.xml",
+"kind": "rss"
+},
+{
+"id": "n-ahead-of-ai",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "Ahead of AI",
+"url": "https://magazine.sebastianraschka.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-the-rundown-ai",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "The Rundown AI",
+"url": "https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml",
+"kind": "rss"
+},
+{
+"id": "n-interconnects",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "Interconnects",
+"url": "https://www.interconnects.ai/feed",
+"kind": "rss"
+},
+{
+"id": "n-ai-news-india-today",
+"tab": "news",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "AI News India Today",
+"url": "https://www.indiatoday.in/rss/1206688",
+"kind": "rss"
+},
+{
+"id": "n-hacker-news-150+",
+"tab": "news",
+"pf": [
+"ai",
+"dev",
+"data"
+],
+"region": "",
+"name": "Hacker News 150+",
+"url": "https://hnrss.org/newest?points=150&count=100",
+"kind": "rss"
+},
+{
+"id": "n-the-pragmatic-engineer",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "The Pragmatic Engineer",
+"url": "https://newsletter.pragmaticengineer.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-infoq",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "InfoQ",
+"url": "https://feed.infoq.com/",
+"kind": "rss"
+},
+{
+"id": "n-the-new-stack",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "The New Stack",
+"url": "https://thenewstack.io/feed/",
+"kind": "rss"
+},
+{
+"id": "n-github-blog",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "GitHub Blog",
+"url": "https://github.blog/feed/",
+"kind": "rss"
+},
+{
+"id": "n-stack-overflow-blog",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Stack Overflow Blog",
+"url": "https://stackoverflow.blog/feed/",
+"kind": "rss"
+},
+{
+"id": "n-martin-fowler",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Martin Fowler",
+"url": "https://martinfowler.com/feed.atom",
+"kind": "rss"
+},
+{
+"id": "n-bytebytego",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "ByteByteGo",
+"url": "https://blog.bytebytego.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-javascript-weekly",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "JavaScript Weekly",
+"url": "https://cprss.s3.amazonaws.com/javascriptweekly.com.xml",
+"kind": "rss"
+},
+{
+"id": "n-changelog-news",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Changelog News",
+"url": "https://changelog.com/news/feed",
+"kind": "rss"
+},
+{
+"id": "n-infoworld",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "InfoWorld",
+"url": "https://www.infoworld.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-dev-community",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "DEV Community",
+"url": "https://dev.to/feed",
+"kind": "rss"
+},
+{
+"id": "n-the-register-software",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "The Register Software",
+"url": "https://www.theregister.com/software/headlines.atom",
+"kind": "rss"
+},
+{
+"id": "n-netflix-techblog",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Netflix TechBlog",
+"url": "https://netflixtechblog.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-meta-engineering",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Meta Engineering",
+"url": "https://engineering.fb.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-uber-engineering",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Uber Engineering",
+"url": "https://www.uber.com/blog/engineering/rss/",
+"kind": "rss"
+},
+{
+"id": "n-swiggy-bytes",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Swiggy Bytes",
+"url": "https://bytes.swiggy.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-flipkart-tech",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Flipkart Tech",
+"url": "https://blog.flipkart.tech/feed",
+"kind": "rss"
+},
+{
+"id": "n-zerodha-tech",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Zerodha Tech",
+"url": "https://zerodha.tech/index.xml",
+"kind": "rss"
+},
+{
+"id": "n-razorpay-engineering",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Razorpay Engineering",
+"url": "https://engineering.razorpay.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-inc42",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Inc42",
+"url": "https://inc42.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-yourstory",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "YourStory",
+"url": "https://yourstory.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-quastor",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Quastor",
+"url": "https://blog.quastor.org/feed",
+"kind": "rss"
+},
+{
+"id": "n-refactoring",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Refactoring",
+"url": "https://refactoring.fm/feed",
+"kind": "rss"
+},
+{
+"id": "n-node-weekly",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Node Weekly",
+"url": "https://cprss.s3.amazonaws.com/nodeweekly.com.xml",
+"kind": "rss"
+},
+{
+"id": "n-python-weekly",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Python Weekly",
+"url": "https://www.pythonweekly.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-android-weekly",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Android Weekly",
+"url": "https://androidweekly.net/rss.xml",
+"kind": "rss"
+},
+{
+"id": "n-ios-dev-weekly",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "iOS Dev Weekly",
+"url": "https://iosdevweekly.com/issues.rss",
+"kind": "rss"
+},
+{
+"id": "n-engineers-codex",
+"tab": "news",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Engineer's Codex",
+"url": "https://read.engineerscodex.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-kdnuggets",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "KDnuggets",
+"url": "https://www.kdnuggets.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-towards-data-science",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Towards Data Science",
+"url": "https://towardsdatascience.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-analytics-vidhya",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Analytics Vidhya",
+"url": "https://www.analyticsvidhya.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-data-engineering-weekly",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Data Engineering Weekly",
+"url": "https://www.dataengineeringweekly.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-seattle-data-guy",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Seattle Data Guy",
+"url": "https://seattledataguy.substack.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-bennsubstack",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "benn.substack",
+"url": "https://benn.substack.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-joe-reis",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Joe Reis",
+"url": "https://joereis.substack.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-start-data-engineering",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Start Data Engineering",
+"url": "https://www.startdataengineering.com/index.xml",
+"kind": "rss"
+},
+{
+"id": "n-flowingdata",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "FlowingData",
+"url": "https://flowingdata.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-locally-optimistic",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Locally Optimistic",
+"url": "https://locallyoptimistic.com/index.xml",
+"kind": "rss"
+},
+{
+"id": "n-data-science-weekly",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Data Science Weekly",
+"url": "https://datascienceweekly.substack.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-r-bloggers",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "R-bloggers",
+"url": "https://www.r-bloggers.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-databricks-blog",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Databricks Blog",
+"url": "https://www.databricks.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-datacamp-blog",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "DataCamp Blog",
+"url": "https://www.datacamp.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "n-seattledataguy",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "SeattleDataGuy",
+"url": "https://www.theseattledataguy.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-ben-lorica-gradient-flow",
+"tab": "news",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Ben Lorica Gradient Flow",
+"url": "https://gradientflow.substack.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-aws-news-blog",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "AWS News Blog",
+"url": "https://aws.amazon.com/blogs/aws/feed/",
+"kind": "rss"
+},
+{
+"id": "n-google-cloud-blog",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Google Cloud Blog",
+"url": "https://cloudblog.withgoogle.com/rss/",
+"kind": "rss"
+},
+{
+"id": "n-azure-blog",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Azure Blog",
+"url": "https://azure.microsoft.com/en-us/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "n-devopscom",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "DevOps.com",
+"url": "https://devops.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-cncf",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "CNCF",
+"url": "https://www.cncf.io/feed/",
+"kind": "rss"
+},
+{
+"id": "n-kubernetes-blog",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Kubernetes Blog",
+"url": "https://kubernetes.io/feed.xml",
+"kind": "rss"
+},
+{
+"id": "n-last-week-in-aws",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Last Week in AWS",
+"url": "https://www.lastweekinaws.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-sre-weekly",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "SRE Weekly",
+"url": "https://sreweekly.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-hashicorp-blog",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "HashiCorp Blog",
+"url": "https://www.hashicorp.com/blog/feed.xml",
+"kind": "rss"
+},
+{
+"id": "n-docker-blog",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Docker Blog",
+"url": "https://www.docker.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-cloudflare-blog",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Cloudflare Blog",
+"url": "https://blog.cloudflare.com/rss/",
+"kind": "rss"
+},
+{
+"id": "n-cloud-native-now",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Cloud Native Now",
+"url": "https://cloudnativenow.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-platform-engineering",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Platform Engineering",
+"url": "https://platformengineering.org/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "n-devops-cube",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "DevOps Cube",
+"url": "https://devopscube.com/rss/",
+"kind": "rss"
+},
+{
+"id": "n-infoq-devops",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "InfoQ DevOps",
+"url": "https://feed.infoq.com/Devops",
+"kind": "rss"
+},
+{
+"id": "n-the-register-devops",
+"tab": "news",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "The Register DevOps",
+"url": "https://www.theregister.com/devops/headlines.atom",
+"kind": "rss"
+},
+{
+"id": "n-the-hacker-news",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "The Hacker News",
+"url": "https://feeds.feedburner.com/TheHackersNews",
+"kind": "rss"
+},
+{
+"id": "n-bleepingcomputer",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "BleepingComputer",
+"url": "https://www.bleepingcomputer.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-krebs-on-security",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Krebs on Security",
+"url": "https://krebsonsecurity.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-dark-reading",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Dark Reading",
+"url": "https://www.darkreading.com/rss.xml",
+"kind": "rss"
+},
+{
+"id": "n-securityweek",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "SecurityWeek",
+"url": "https://www.securityweek.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-the-record",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "The Record",
+"url": "https://therecord.media/feed/",
+"kind": "rss"
+},
+{
+"id": "n-cisa-advisories",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "CISA Advisories",
+"url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+"kind": "rss"
+},
+{
+"id": "n-schneier-on-security",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Schneier on Security",
+"url": "https://www.schneier.com/feed/atom/",
+"kind": "rss"
+},
+{
+"id": "n-sans-isc",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "SANS ISC",
+"url": "https://isc.sans.edu/rssfeed_full.xml",
+"kind": "rss"
+},
+{
+"id": "n-infosecurity-magazine",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Infosecurity Magazine",
+"url": "https://www.infosecurity-magazine.com/rss/news/",
+"kind": "rss"
+},
+{
+"id": "n-risky-business-news",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Risky Business News",
+"url": "https://risky.biz/feeds/risky-business-news/",
+"kind": "rss"
+},
+{
+"id": "n-google-project-zero",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Google Project Zero",
+"url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+"kind": "rss"
+},
+{
+"id": "n-portswigger-research",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "PortSwigger Research",
+"url": "https://portswigger.net/research/rss",
+"kind": "rss"
+},
+{
+"id": "n-etciso",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "ETCISO",
+"url": "https://ciso.economictimes.indiatimes.com/rss/topstories",
+"kind": "rss"
+},
+{
+"id": "n-tl;dr-sec",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "tl;dr sec",
+"url": "https://tldrsec.com/feed.xml",
+"kind": "rss"
+},
+{
+"id": "n-graham-cluley",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Graham Cluley",
+"url": "https://grahamcluley.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-help-net-security",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-cso-online",
+"tab": "news",
+"pf": [
+"security"
+],
+"region": "",
+"name": "CSO Online",
+"url": "https://www.csoonline.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-lennys-newsletter",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Lenny's Newsletter",
+"url": "https://www.lennysnewsletter.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-mind-the-product",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Mind the Product",
+"url": "https://www.mindtheproduct.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-svpg",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "SVPG",
+"url": "https://www.svpg.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-product-talk",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Product Talk",
+"url": "https://www.producttalk.org/feed/",
+"kind": "rss"
+},
+{
+"id": "n-the-product-compass",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "The Product Compass",
+"url": "https://www.productcompass.pm/feed",
+"kind": "rss"
+},
+{
+"id": "n-aakash-gupta",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Aakash Gupta",
+"url": "https://www.news.aakashg.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-department-of-product",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Department of Product",
+"url": "https://departmentofproduct.substack.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-roman-pichler",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Roman Pichler",
+"url": "https://www.romanpichler.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-intercom-blog",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Intercom Blog",
+"url": "https://www.intercom.com/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "n-elena-verna",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Elena Verna",
+"url": "https://www.elenaverna.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-andrew-chen",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Andrew Chen",
+"url": "https://andrewchen.substack.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-reforge",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Reforge",
+"url": "https://www.reforge.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "n-product-coalition",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Product Coalition",
+"url": "https://productcoalition.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-kevin-indig-growth-memo",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Kevin Indig Growth Memo",
+"url": "https://www.growth-memo.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-product-school-blog",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Product School Blog",
+"url": "https://productschool.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "n-first-round-review",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "First Round Review",
+"url": "https://review.firstround.com/feed.xml",
+"kind": "rss"
+},
+{
+"id": "n-shreyas-doshi",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Shreyas Doshi",
+"url": "https://shreyasdoshi.substack.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-hustle-badger",
+"tab": "news",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Hustle Badger",
+"url": "https://www.hustlebadger.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-smashing-magazine",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Smashing Magazine",
+"url": "https://www.smashingmagazine.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-ux-collective",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "UX Collective",
+"url": "https://uxdesign.cc/feed",
+"kind": "rss"
+},
+{
+"id": "n-nielsen-norman-group",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Nielsen Norman Group",
+"url": "https://www.nngroup.com/feed/rss/",
+"kind": "rss"
+},
+{
+"id": "n-ux-planet",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "UX Planet",
+"url": "https://uxplanet.org/feed",
+"kind": "rss"
+},
+{
+"id": "n-sidebar",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Sidebar",
+"url": "https://sidebar.io/feed.xml",
+"kind": "rss"
+},
+{
+"id": "n-a-list-apart",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "A List Apart",
+"url": "https://alistapart.com/main/feed/",
+"kind": "rss"
+},
+{
+"id": "n-css-tricks",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "CSS-Tricks",
+"url": "https://css-tricks.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-creative-bloq",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Creative Bloq",
+"url": "https://www.creativebloq.com/feeds.xml",
+"kind": "rss"
+},
+{
+"id": "n-its-nice-that",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "It's Nice That",
+"url": "https://www.itsnicethat.com/rss",
+"kind": "rss"
+},
+{
+"id": "n-ux-magazine",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "UX Magazine",
+"url": "https://uxmag.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-fast-company-design",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Fast Company Design",
+"url": "https://www.fastcompany.com/co-design/rss",
+"kind": "rss"
+},
+{
+"id": "n-brad-frost",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Brad Frost",
+"url": "https://bradfrost.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-design-systems-collective",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Design Systems Collective",
+"url": "https://www.designsystemscollective.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-ux-booth",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "UX Booth",
+"url": "https://www.uxbooth.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-codrops",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Codrops",
+"url": "https://tympanus.net/codrops/feed/",
+"kind": "rss"
+},
+{
+"id": "n-web-designer-depot",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Web Designer Depot",
+"url": "https://webdesignerdepot.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-dribbble-blog",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Dribbble Blog",
+"url": "https://dribbble.com/stories.rss",
+"kind": "rss"
+},
+{
+"id": "n-prototypr",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Prototypr",
+"url": "https://blog.prototypr.io/feed",
+"kind": "rss"
+},
+{
+"id": "n-uxmatters",
+"tab": "news",
+"pf": [
+"design"
+],
+"region": "",
+"name": "UXmatters",
+"url": "https://www.uxmatters.com/index.xml",
+"kind": "rss"
+},
+{
+"id": "n-search-engine-journal",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Search Engine Journal",
+"url": "https://www.searchenginejournal.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-search-engine-roundtable",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Search Engine Roundtable",
+"url": "http://feeds.seroundtable.com/SearchEngineRoundtable1",
+"kind": "rss"
+},
+{
+"id": "n-search-engine-land",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Search Engine Land",
+"url": "https://searchengineland.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-martech",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "MarTech",
+"url": "https://martech.org/feed/",
+"kind": "rss"
+},
+{
+"id": "n-marketing-dive",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Marketing Dive",
+"url": "https://www.marketingdive.com/feeds/news/",
+"kind": "rss"
+},
+{
+"id": "n-social-media-today",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Social Media Today",
+"url": "https://www.socialmediatoday.com/feeds/news/",
+"kind": "rss"
+},
+{
+"id": "n-digiday",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Digiday",
+"url": "https://digiday.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-marketing-week",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Marketing Week",
+"url": "https://www.marketingweek.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-campaign-uk",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Campaign UK",
+"url": "https://www.campaignlive.co.uk/rss/news",
+"kind": "rss"
+},
+{
+"id": "n-the-drum",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "The Drum",
+"url": "https://www.thedrum.com/feeds/news.xml",
+"kind": "rss"
+},
+{
+"id": "n-hubspot-marketing-blog",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "HubSpot Marketing Blog",
+"url": "https://blog.hubspot.com/marketing/rss.xml",
+"kind": "rss"
+},
+{
+"id": "n-content-marketing-institute",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Content Marketing Institute",
+"url": "https://contentmarketinginstitute.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-ahrefs-blog",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Ahrefs Blog",
+"url": "https://ahrefs.com/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "n-moz-blog",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Moz Blog",
+"url": "https://moz.com/feeds/blog.rss",
+"kind": "rss"
+},
+{
+"id": "n-exchange4media",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "exchange4media",
+"url": "https://www.exchange4media.com/rss/news.xml",
+"kind": "rss"
+},
+{
+"id": "n-afaqs",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "afaqs",
+"url": "https://www.afaqs.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-social-samosa",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Social Samosa",
+"url": "https://www.socialsamosa.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-ppc-land",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "PPC Land",
+"url": "https://ppc.land/rss/",
+"kind": "rss"
+},
+{
+"id": "n-adweek",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Adweek",
+"url": "https://www.adweek.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-marketing-brew",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Marketing Brew",
+"url": "https://www.marketingbrew.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-search-engine-journal-seo",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Search Engine Journal SEO",
+"url": "https://www.searchenginejournal.com/category/seo/feed/atom/",
+"kind": "rss"
+},
+{
+"id": "n-campaign-india",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Campaign India",
+"url": "https://www.campaignindia.in/rss/news",
+"kind": "rss"
+},
+{
+"id": "n-mailchimp-resources",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Mailchimp Resources",
+"url": "https://mailchimp.com/resources/feed/",
+"kind": "rss"
+},
+{
+"id": "n-neil-patel",
+"tab": "news",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Neil Patel",
+"url": "https://neilpatel.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-cfo-dive",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "CFO Dive",
+"url": "https://www.cfodive.com/feeds/news/",
+"kind": "rss"
+},
+{
+"id": "n-accounting-today",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Accounting Today",
+"url": "https://www.accountingtoday.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-journal-of-accountancy",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Journal of Accountancy",
+"url": "https://www.journalofaccountancy.com/news.xml",
+"kind": "rss"
+},
+{
+"id": "n-cpa-practice-advisor",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "CPA Practice Advisor",
+"url": "https://www.cpapracticeadvisor.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-going-concern",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Going Concern",
+"url": "https://www.goingconcern.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-accountingweb-uk",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "AccountingWEB UK",
+"url": "https://www.accountingweb.co.uk/rss",
+"kind": "rss"
+},
+{
+"id": "n-finextra",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Finextra",
+"url": "https://www.finextra.com/rss/headlines.aspx",
+"kind": "rss"
+},
+{
+"id": "n-cfa-enterprising-investor",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "CFA Enterprising Investor",
+"url": "https://blogs.cfainstitute.org/investor/feed/",
+"kind": "rss"
+},
+{
+"id": "n-taxguru",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "TaxGuru",
+"url": "https://taxguru.in/feed/",
+"kind": "rss"
+},
+{
+"id": "n-caclubindia",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "CAclubindia",
+"url": "https://www.caclubindia.com/rss/news.xml",
+"kind": "rss"
+},
+{
+"id": "n-fintech-futures",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Fintech Futures",
+"url": "https://www.fintechfutures.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-cfocom",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "CFO.com",
+"url": "https://www.cfo.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-icaew-insights",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "ICAEW Insights",
+"url": "https://www.icaew.com/rss/insights",
+"kind": "rss"
+},
+{
+"id": "n-economic-times-tax",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Economic Times Tax",
+"url": "https://economictimes.indiatimes.com/wealth/tax/rssfeeds/47119917.cms",
+"kind": "rss"
+},
+{
+"id": "n-livemint-money",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Livemint Money",
+"url": "https://www.livemint.com/rss/money",
+"kind": "rss"
+},
+{
+"id": "n-financial-planning",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Financial Planning",
+"url": "https://www.financial-planning.com/feed",
+"kind": "rss"
+},
+{
+"id": "n-accountancy-age",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Accountancy Age",
+"url": "https://www.accountancyage.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-entrackr-fintech",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Entrackr fintech",
+"url": "https://entrackr.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-medianama",
+"tab": "news",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Medianama",
+"url": "https://www.medianama.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-hr-dive",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "HR Dive",
+"url": "https://www.hrdive.com/feeds/news/",
+"kind": "rss"
+},
+{
+"id": "n-hr-executive",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "HR Executive",
+"url": "https://hrexecutive.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-personnel-today",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "Personnel Today",
+"url": "https://www.personneltoday.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-people-management",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "People Management",
+"url": "https://www.peoplemanagement.co.uk/rss",
+"kind": "rss"
+},
+{
+"id": "n-ethrworld",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "ETHRWorld",
+"url": "https://hr.economictimes.indiatimes.com/rss/topstories",
+"kind": "rss"
+},
+{
+"id": "n-people-matters",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "People Matters",
+"url": "https://www.peoplematters.in/rss/news",
+"kind": "rss"
+},
+{
+"id": "n-hr-katha",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "HR Katha",
+"url": "https://www.hrkatha.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-josh-bersin",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "Josh Bersin",
+"url": "https://joshbersin.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-ere",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "ERE",
+"url": "https://www.ere.net/feed/",
+"kind": "rss"
+},
+{
+"id": "n-hr-morning",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "HR Morning",
+"url": "https://www.hrmorning.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-unleash",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "UNLEASH",
+"url": "https://www.unleash.ai/feed/",
+"kind": "rss"
+},
+{
+"id": "n-shrm",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "SHRM",
+"url": "https://www.shrm.org/rss/pages/rss.aspx",
+"kind": "rss"
+},
+{
+"id": "n-hr-grapevine",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "HR Grapevine",
+"url": "https://www.hrgrapevine.com/rss",
+"kind": "rss"
+},
+{
+"id": "n-recruitingdaily",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "RecruitingDaily",
+"url": "https://recruitingdaily.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-workology",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "Workology",
+"url": "https://workology.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-aihr-blog",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "AIHR Blog",
+"url": "https://www.aihr.com/feed/",
+"kind": "rss"
+},
+{
+"id": "n-lattice-blog",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "Lattice Blog",
+"url": "https://lattice.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "n-hr-magazine-uk",
+"tab": "news",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "HR Magazine UK",
+"url": "https://www.hrmagazine.co.uk/rss",
+"kind": "rss"
+},
+{
+"id": "n-et-jobs",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "ET Jobs",
+"url": "https://economictimes.indiatimes.com/jobs/rssfeeds/107115.cms",
+"kind": "rss"
+},
+{
+"id": "n-moneycontrol-careers",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "Moneycontrol Careers",
+"url": "https://www.moneycontrol.com/rss/careers.xml",
+"kind": "rss"
+},
+{
+"id": "n-mint-jobs",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "Mint Jobs",
+"url": "https://www.livemint.com/rss/jobs",
+"kind": "rss"
+},
+{
+"id": "n-hindustan-times-education-ca",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "Hindustan Times Education Careers",
+"url": "https://www.hindustantimes.com/feeds/rss/education/employment-news/rssfeed.xml",
+"kind": "rss"
+},
+{
+"id": "n-techcrunch-layoffs",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "",
+"name": "TechCrunch Layoffs",
+"url": "https://techcrunch.com/tag/layoffs/feed/",
+"kind": "rss"
+},
+{
+"id": "n-cnbc-work",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "us",
+"name": "CNBC Work",
+"url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+"kind": "rss"
+},
+{
+"id": "n-guardian-work-&-careers",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "uk",
+"name": "Guardian Work & careers",
+"url": "https://www.theguardian.com/money/work-and-careers/rss",
+"kind": "rss"
+},
+{
+"id": "n-sifted",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "eu",
+"name": "Sifted",
+"url": "https://sifted.eu/feed",
+"kind": "rss"
+},
+{
+"id": "n-business-insider-careers",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "us",
+"name": "Business Insider Careers",
+"url": "https://feeds.businessinsider.com/custom/all",
+"kind": "rss"
+},
+{
+"id": "n-business-standard-jobs",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "Business Standard Jobs",
+"url": "https://www.business-standard.com/rss/jobs-and-employment-10306.rss",
+"kind": "rss"
+},
+{
+"id": "n-times-of-india-jobs",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "Times of India Jobs",
+"url": "https://timesofindia.indiatimes.com/rssfeeds/-2128816762.cms",
+"kind": "rss"
+},
+{
+"id": "n-layoffs-tracker-trueup",
+"tab": "news",
+"pf": [
+"all"
+],
+"region": "",
+"name": "Layoffs Tracker TrueUp",
+"url": "https://www.trueup.io/layoffs.rss",
+"kind": "rss"
+},
+{
+"id": "t-openai-news",
+"tab": "tools",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "OpenAI News",
+"url": "https://openai.com/news/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-chatgpt-release-notes",
+"tab": "tools",
+"pf": [
+"ai",
+"marketing",
+"product"
+],
+"region": "",
+"name": "ChatGPT release notes",
+"url": "https://openai.com/products/release-notes/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-anthropic-news",
+"tab": "tools",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "Anthropic News",
+"url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+"kind": "rss"
+},
+{
+"id": "t-google-ai",
+"tab": "tools",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "Google AI",
+"url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+"kind": "rss"
+},
+{
+"id": "t-mistral",
+"tab": "tools",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "Mistral",
+"url": "https://mistral.ai/news/rss",
+"kind": "rss"
+},
+{
+"id": "t-cursor",
+"tab": "tools",
+"pf": [
+"ai",
+"dev"
+],
+"region": "",
+"name": "Cursor",
+"url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml",
+"kind": "rss"
+},
+{
+"id": "t-product-hunt",
+"tab": "tools",
+"pf": [
+"ai",
+"dev",
+"product",
+"design",
+"marketing",
+"data"
+],
+"region": "",
+"name": "Product Hunt",
+"url": "https://www.producthunt.com/feed",
+"kind": "rss"
+},
+{
+"id": "t-show-hn",
+"tab": "tools",
+"pf": [
+"dev",
+"ai",
+"data"
+],
+"region": "",
+"name": "Show HN",
+"url": "https://hnrss.org/show?points=50",
+"kind": "rss"
+},
+{
+"id": "t-github-changelog",
+"tab": "tools",
+"pf": [
+"dev",
+"cloud"
+],
+"region": "",
+"name": "GitHub Changelog",
+"url": "https://github.blog/changelog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-vs-code",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "VS Code",
+"url": "https://code.visualstudio.com/feed.xml",
+"kind": "rss"
+},
+{
+"id": "t-jetbrains",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "JetBrains",
+"url": "https://blog.jetbrains.com/feed/",
+"kind": "rss"
+},
+{
+"id": "t-vercel",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Vercel",
+"url": "https://vercel.com/atom",
+"kind": "rss"
+},
+{
+"id": "t-nodejs",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Node.js",
+"url": "https://nodejs.org/en/feed/blog.xml",
+"kind": "rss"
+},
+{
+"id": "t-python-insider",
+"tab": "tools",
+"pf": [
+"dev",
+"data"
+],
+"region": "",
+"name": "Python Insider",
+"url": "https://blog.python.org/feeds/posts/default",
+"kind": "rss"
+},
+{
+"id": "t-android-developers",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Android Developers",
+"url": "https://android-developers.googleblog.com/feeds/posts/default",
+"kind": "rss"
+},
+{
+"id": "t-apple-developer-news",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Apple Developer News",
+"url": "https://developer.apple.com/news/rss/news.rss",
+"kind": "rss"
+},
+{
+"id": "t-chrome-for-developers",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Chrome for Developers",
+"url": "https://developer.chrome.com/static/blog/feed.xml",
+"kind": "rss"
+},
+{
+"id": "t-rust-blog",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Rust Blog",
+"url": "https://blog.rust-lang.org/feed.xml",
+"kind": "rss"
+},
+{
+"id": "t-go-blog",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Go Blog",
+"url": "https://go.dev/blog/feed.atom",
+"kind": "rss"
+},
+{
+"id": "t-typescript",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "TypeScript",
+"url": "https://devblogs.microsoft.com/typescript/feed/",
+"kind": "rss"
+},
+{
+"id": "t-net-blog",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": ".NET Blog",
+"url": "https://devblogs.microsoft.com/dotnet/feed/",
+"kind": "rss"
+},
+{
+"id": "t-react",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "React",
+"url": "https://react.dev/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-nextjs",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Next.js",
+"url": "https://nextjs.org/feed.xml",
+"kind": "rss"
+},
+{
+"id": "t-supabase",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Supabase",
+"url": "https://supabase.com/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-flutter",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Flutter",
+"url": "https://medium.com/feed/flutter",
+"kind": "rss"
+},
+{
+"id": "t-kotlin-blog",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Kotlin Blog",
+"url": "https://blog.jetbrains.com/kotlin/feed/",
+"kind": "rss"
+},
+{
+"id": "t-visual-studio-blog",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Visual Studio Blog",
+"url": "https://devblogs.microsoft.com/visualstudio/feed/",
+"kind": "rss"
+},
+{
+"id": "t-postman-blog",
+"tab": "tools",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Postman Blog",
+"url": "https://blog.postman.com/feed/",
+"kind": "rss"
+},
+{
+"id": "t-databricks",
+"tab": "tools",
+"pf": [
+"data",
+"ai"
+],
+"region": "",
+"name": "Databricks",
+"url": "https://www.databricks.com/feed",
+"kind": "rss"
+},
+{
+"id": "t-snowflake",
+"tab": "tools",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Snowflake",
+"url": "https://www.snowflake.com/feed/",
+"kind": "rss"
+},
+{
+"id": "t-dbt-labs",
+"tab": "tools",
+"pf": [
+"data"
+],
+"region": "",
+"name": "dbt Labs",
+"url": "https://www.getdbt.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-power-bi",
+"tab": "tools",
+"pf": [
+"data",
+"finance"
+],
+"region": "",
+"name": "Power BI",
+"url": "https://powerbi.microsoft.com/en-us/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-tableau",
+"tab": "tools",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Tableau",
+"url": "https://www.tableau.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-microsoft-fabric",
+"tab": "tools",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Microsoft Fabric",
+"url": "https://blog.fabric.microsoft.com/en-us/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-bigquery-release-notes",
+"tab": "tools",
+"pf": [
+"data"
+],
+"region": "",
+"name": "BigQuery release notes",
+"url": "https://cloud.google.com/feeds/bigquery-release-notes.xml",
+"kind": "rss"
+},
+{
+"id": "t-duckdb",
+"tab": "tools",
+"pf": [
+"data"
+],
+"region": "",
+"name": "DuckDB",
+"url": "https://duckdb.org/feed.xml",
+"kind": "rss"
+},
+{
+"id": "t-jupyter",
+"tab": "tools",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Jupyter",
+"url": "https://blog.jupyter.org/feed",
+"kind": "rss"
+},
+{
+"id": "t-pandas-releases",
+"tab": "tools",
+"pf": [
+"data"
+],
+"region": "",
+"name": "pandas releases",
+"url": "https://github.com/pandas-dev/pandas/releases.atom",
+"kind": "rss"
+},
+{
+"id": "t-polars",
+"tab": "tools",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Polars",
+"url": "https://pola.rs/posts/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-looker-studio",
+"tab": "tools",
+"pf": [
+"data",
+"marketing"
+],
+"region": "",
+"name": "Looker Studio",
+"url": "https://cloud.google.com/feeds/looker-studio-release-notes.xml",
+"kind": "rss"
+},
+{
+"id": "t-aws-whats-new",
+"tab": "tools",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "AWS What's New",
+"url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+"kind": "rss"
+},
+{
+"id": "t-google-cloud-release-notes",
+"tab": "tools",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Google Cloud release notes",
+"url": "https://cloud.google.com/feeds/gcp-release-notes.xml",
+"kind": "rss"
+},
+{
+"id": "t-azure-updates",
+"tab": "tools",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Azure Updates",
+"url": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
+"kind": "rss"
+},
+{
+"id": "t-kubernetes-releases",
+"tab": "tools",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Kubernetes releases",
+"url": "https://github.com/kubernetes/kubernetes/releases.atom",
+"kind": "rss"
+},
+{
+"id": "t-terraform-releases",
+"tab": "tools",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Terraform releases",
+"url": "https://github.com/hashicorp/terraform/releases.atom",
+"kind": "rss"
+},
+{
+"id": "t-grafana-blog",
+"tab": "tools",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Grafana Blog",
+"url": "https://grafana.com/blog/index.xml",
+"kind": "rss"
+},
+{
+"id": "t-datadog-blog",
+"tab": "tools",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Datadog Blog",
+"url": "https://www.datadoghq.com/blog/index.xml",
+"kind": "rss"
+},
+{
+"id": "t-docker-desktop-releases",
+"tab": "tools",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Docker Desktop releases",
+"url": "https://github.com/docker/desktop-feedback/releases.atom",
+"kind": "rss"
+},
+{
+"id": "t-helm-releases",
+"tab": "tools",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Helm releases",
+"url": "https://github.com/helm/helm/releases.atom",
+"kind": "rss"
+},
+{
+"id": "t-argo-cd-releases",
+"tab": "tools",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "Argo CD releases",
+"url": "https://github.com/argoproj/argo-cd/releases.atom",
+"kind": "rss"
+},
+{
+"id": "t-kali-linux",
+"tab": "tools",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Kali Linux",
+"url": "https://www.kali.org/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-burp-suite-releases",
+"tab": "tools",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Burp Suite releases",
+"url": "https://portswigger.net/burp/releases/rss",
+"kind": "rss"
+},
+{
+"id": "t-owasp",
+"tab": "tools",
+"pf": [
+"security"
+],
+"region": "",
+"name": "OWASP",
+"url": "https://owasp.org/feed.xml",
+"kind": "rss"
+},
+{
+"id": "t-rapid7-blog",
+"tab": "tools",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Rapid7 Blog",
+"url": "https://www.rapid7.com/blog/rss/",
+"kind": "rss"
+},
+{
+"id": "t-microsoft-security-blog",
+"tab": "tools",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Microsoft Security Blog",
+"url": "https://www.microsoft.com/en-us/security/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-google-security-blog",
+"tab": "tools",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Google Security Blog",
+"url": "https://security.googleblog.com/feeds/posts/default",
+"kind": "rss"
+},
+{
+"id": "t-crowdstrike-blog",
+"tab": "tools",
+"pf": [
+"security"
+],
+"region": "",
+"name": "CrowdStrike Blog",
+"url": "https://www.crowdstrike.com/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-nuclei-releases",
+"tab": "tools",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Nuclei releases",
+"url": "https://github.com/projectdiscovery/nuclei/releases.atom",
+"kind": "rss"
+},
+{
+"id": "t-snyk-blog",
+"tab": "tools",
+"pf": [
+"security",
+"dev"
+],
+"region": "",
+"name": "Snyk Blog",
+"url": "https://snyk.io/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-wazuh",
+"tab": "tools",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Wazuh",
+"url": "https://wazuh.com/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-linear-changelog",
+"tab": "tools",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Linear Changelog",
+"url": "https://linear.app/rss/changelog.xml",
+"kind": "rss"
+},
+{
+"id": "t-notion-releases",
+"tab": "tools",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Notion Releases",
+"url": "https://www.notion.com/releases/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-atlassian-blog",
+"tab": "tools",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Atlassian Blog",
+"url": "https://www.atlassian.com/blog/feed",
+"kind": "rss"
+},
+{
+"id": "t-amplitude-blog",
+"tab": "tools",
+"pf": [
+"product",
+"data"
+],
+"region": "",
+"name": "Amplitude Blog",
+"url": "https://amplitude.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-posthog",
+"tab": "tools",
+"pf": [
+"product",
+"dev"
+],
+"region": "",
+"name": "PostHog",
+"url": "https://posthog.com/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-miro-blog",
+"tab": "tools",
+"pf": [
+"product",
+"design"
+],
+"region": "",
+"name": "Miro Blog",
+"url": "https://miro.com/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-figma-blog",
+"tab": "tools",
+"pf": [
+"design",
+"product"
+],
+"region": "",
+"name": "Figma Blog",
+"url": "https://www.figma.com/blog/feed/atom.xml",
+"kind": "rss"
+},
+{
+"id": "t-framer-updates",
+"tab": "tools",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Framer Updates",
+"url": "https://www.framer.com/updates/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-webflow-updates",
+"tab": "tools",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Webflow Updates",
+"url": "https://webflow.com/updates/rss",
+"kind": "rss"
+},
+{
+"id": "t-adobe-blog",
+"tab": "tools",
+"pf": [
+"design",
+"marketing"
+],
+"region": "",
+"name": "Adobe Blog",
+"url": "https://blog.adobe.com/en/feed",
+"kind": "rss"
+},
+{
+"id": "t-canva-newsroom",
+"tab": "tools",
+"pf": [
+"design",
+"marketing"
+],
+"region": "",
+"name": "Canva Newsroom",
+"url": "https://www.canva.com/newsroom/news/rss/",
+"kind": "rss"
+},
+{
+"id": "t-sketch-blog",
+"tab": "tools",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Sketch Blog",
+"url": "https://www.sketch.com/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-penpot",
+"tab": "tools",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Penpot",
+"url": "https://penpot.app/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-figma-release-notes",
+"tab": "tools",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Figma Release Notes",
+"url": "https://www.figma.com/release-notes/feed/atom.xml",
+"kind": "rss"
+},
+{
+"id": "t-google-ads-&-commerce",
+"tab": "tools",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Google Ads & Commerce",
+"url": "https://blog.google/products/ads-commerce/rss/",
+"kind": "rss"
+},
+{
+"id": "t-google-search-central",
+"tab": "tools",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Google Search Central",
+"url": "https://developers.google.com/search/blog/feed.xml",
+"kind": "rss"
+},
+{
+"id": "t-semrush-news",
+"tab": "tools",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Semrush News",
+"url": "https://www.semrush.com/news/rss/",
+"kind": "rss"
+},
+{
+"id": "t-yoast",
+"tab": "tools",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Yoast",
+"url": "https://yoast.com/feed/",
+"kind": "rss"
+},
+{
+"id": "t-buffer",
+"tab": "tools",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Buffer",
+"url": "https://buffer.com/resources/rss/",
+"kind": "rss"
+},
+{
+"id": "t-hootsuite-blog",
+"tab": "tools",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Hootsuite Blog",
+"url": "https://blog.hootsuite.com/feed/",
+"kind": "rss"
+},
+{
+"id": "t-meta-newsroom",
+"tab": "tools",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Meta Newsroom",
+"url": "https://about.fb.com/feed/",
+"kind": "rss"
+},
+{
+"id": "t-linkedin-marketing-blog",
+"tab": "tools",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "LinkedIn Marketing Blog",
+"url": "https://www.linkedin.com/business/marketing/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-hubspot-product-updates",
+"tab": "tools",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "HubSpot Product Updates",
+"url": "https://blog.hubspot.com/customers/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-klaviyo",
+"tab": "tools",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Klaviyo",
+"url": "https://www.klaviyo.com/blog/feed",
+"kind": "rss"
+},
+{
+"id": "t-excel-blog",
+"tab": "tools",
+"pf": [
+"finance",
+"data"
+],
+"region": "",
+"name": "Excel Blog",
+"url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=excelblog",
+"kind": "rss"
+},
+{
+"id": "t-microsoft-365-blog",
+"tab": "tools",
+"pf": [
+"finance",
+"hr"
+],
+"region": "",
+"name": "Microsoft 365 Blog",
+"url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-xero-blog",
+"tab": "tools",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Xero Blog",
+"url": "https://www.xero.com/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "t-quickbooks",
+"tab": "tools",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "QuickBooks",
+"url": "https://quickbooks.intuit.com/r/feed/",
+"kind": "rss"
+},
+{
+"id": "t-stripe-blog",
+"tab": "tools",
+"pf": [
+"finance",
+"dev"
+],
+"region": "",
+"name": "Stripe Blog",
+"url": "https://stripe.com/blog/feed.rss",
+"kind": "rss"
+},
+{
+"id": "t-ramp-blog",
+"tab": "tools",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Ramp Blog",
+"url": "https://ramp.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-zoho-blog",
+"tab": "tools",
+"pf": [
+"finance",
+"hr"
+],
+"region": "",
+"name": "Zoho Blog",
+"url": "https://www.zoho.com/blog/feed",
+"kind": "rss"
+},
+{
+"id": "t-tally-blog",
+"tab": "tools",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Tally Blog",
+"url": "https://tallysolutions.com/feed/",
+"kind": "rss"
+},
+{
+"id": "t-cleartax",
+"tab": "tools",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "ClearTax",
+"url": "https://cleartax.in/s/feed",
+"kind": "rss"
+},
+{
+"id": "t-brex",
+"tab": "tools",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "Brex",
+"url": "https://www.brex.com/journal/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-workday-blog",
+"tab": "tools",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "Workday Blog",
+"url": "https://blog.workday.com/en-us/feed.xml",
+"kind": "rss"
+},
+{
+"id": "t-linkedin-talent-blog",
+"tab": "tools",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "LinkedIn Talent Blog",
+"url": "https://www.linkedin.com/business/talent/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-greenhouse-blog",
+"tab": "tools",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "Greenhouse Blog",
+"url": "https://www.greenhouse.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-bamboohr-blog",
+"tab": "tools",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "BambooHR Blog",
+"url": "https://www.bamboohr.com/blog/feed",
+"kind": "rss"
+},
+{
+"id": "t-rippling-blog",
+"tab": "tools",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "Rippling Blog",
+"url": "https://www.rippling.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "t-keka-blog",
+"tab": "tools",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "Keka Blog",
+"url": "https://www.keka.com/blog/feed",
+"kind": "rss"
+},
+{
+"id": "t-hr-executive-hr-tech",
+"tab": "tools",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "HR Executive HR Tech",
+"url": "https://hrexecutive.com/category/hr-technology/feed/",
+"kind": "rss"
+},
+{
+"id": "t-darwinbox-blog",
+"tab": "tools",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "Darwinbox Blog",
+"url": "https://blog.darwinbox.com/rss.xml",
+"kind": "rss"
+},
+{
+"id": "c-class-central",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "",
+"name": "Class Central",
+"url": "https://www.classcentral.com/report/feed/",
+"kind": "rss"
+},
+{
+"id": "c-coursera-blog",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "",
+"name": "Coursera Blog",
+"url": "https://blog.coursera.org/feed/",
+"kind": "rss"
+},
+{
+"id": "c-freecodecamp",
+"tab": "courses",
+"pf": [
+"dev",
+"ai",
+"data",
+"cloud",
+"security"
+],
+"region": "",
+"name": "freeCodeCamp",
+"url": "https://www.freecodecamp.org/news/rss/",
+"kind": "rss"
+},
+{
+"id": "c-aws-training-and-certificati",
+"tab": "courses",
+"pf": [
+"cloud",
+"ai",
+"data"
+],
+"region": "",
+"name": "AWS Training and Certification",
+"url": "https://aws.amazon.com/blogs/training-and-certification/feed/",
+"kind": "rss"
+},
+{
+"id": "c-microsoft-learn-blog",
+"tab": "courses",
+"pf": [
+"cloud",
+"ai",
+"data",
+"security",
+"dev"
+],
+"region": "",
+"name": "Microsoft Learn Blog",
+"url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftLearnBlog",
+"kind": "rss"
+},
+{
+"id": "c-google-cloud-training",
+"tab": "courses",
+"pf": [
+"cloud",
+"ai",
+"data"
+],
+"region": "",
+"name": "Google Cloud Training",
+"url": "https://cloudblog.withgoogle.com/topics/training-certifications/rss/",
+"kind": "rss"
+},
+{
+"id": "c-grow-with-google",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "",
+"name": "Grow with Google",
+"url": "https://blog.google/outreach-initiatives/grow-with-google/rss/",
+"kind": "rss"
+},
+{
+"id": "c-fastai",
+"tab": "courses",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "fast.ai",
+"url": "https://www.fast.ai/index.xml",
+"kind": "rss"
+},
+{
+"id": "c-edx-blog",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "",
+"name": "edX Blog",
+"url": "https://www.edx.org/blog/feed",
+"kind": "rss"
+},
+{
+"id": "c-futurelearn",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "uk",
+"name": "FutureLearn",
+"url": "https://www.futurelearn.com/info/feed",
+"kind": "rss"
+},
+{
+"id": "c-openlearn",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "uk",
+"name": "OpenLearn",
+"url": "https://www.open.edu/openlearn/rss/try-content",
+"kind": "rss"
+},
+{
+"id": "c-udacity-blog",
+"tab": "courses",
+"pf": [
+"dev",
+"ai",
+"data",
+"cloud"
+],
+"region": "",
+"name": "Udacity Blog",
+"url": "https://www.udacity.com/blog/feed",
+"kind": "rss"
+},
+{
+"id": "c-great-learning-blog",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "Great Learning Blog",
+"url": "https://www.mygreatlearning.com/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "c-interaction-design-foundatio",
+"tab": "courses",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Interaction Design Foundation",
+"url": "https://www.interaction-design.org/literature/rss",
+"kind": "rss"
+},
+{
+"id": "c-product-school",
+"tab": "courses",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Product School",
+"url": "https://productschool.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "c-cfi",
+"tab": "courses",
+"pf": [
+"finance"
+],
+"region": "",
+"name": "CFI",
+"url": "https://corporatefinanceinstitute.com/feed/",
+"kind": "rss"
+},
+{
+"id": "c-aihr",
+"tab": "courses",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "AIHR",
+"url": "https://www.aihr.com/feed/",
+"kind": "rss"
+},
+{
+"id": "c-tryhackme-blog",
+"tab": "courses",
+"pf": [
+"security"
+],
+"region": "",
+"name": "TryHackMe Blog",
+"url": "https://tryhackme.com/resources/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "c-hack-the-box-blog",
+"tab": "courses",
+"pf": [
+"security"
+],
+"region": "",
+"name": "Hack The Box Blog",
+"url": "https://www.hackthebox.com/blog/rss",
+"kind": "rss"
+},
+{
+"id": "c-sans-blog",
+"tab": "courses",
+"pf": [
+"security"
+],
+"region": "",
+"name": "SANS Blog",
+"url": "https://www.sans.org/blog/rss/",
+"kind": "rss"
+},
+{
+"id": "c-kodekloud",
+"tab": "courses",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "KodeKloud",
+"url": "https://kodekloud.com/blog/rss/",
+"kind": "rss"
+},
+{
+"id": "c-datacamp",
+"tab": "courses",
+"pf": [
+"data",
+"ai"
+],
+"region": "",
+"name": "DataCamp",
+"url": "https://www.datacamp.com/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "c-deeplearningai",
+"tab": "courses",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "DeepLearning.AI",
+"url": "https://www.deeplearning.ai/feed/",
+"kind": "rss"
+},
+{
+"id": "c-hugging-face-learn",
+"tab": "courses",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "Hugging Face Learn",
+"url": "https://huggingface.co/blog/feed.xml",
+"kind": "rss"
+},
+{
+"id": "c-hubspot-academy",
+"tab": "courses",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "HubSpot Academy",
+"url": "https://blog.hubspot.com/marketing/rss.xml",
+"kind": "rss"
+},
+{
+"id": "c-semrush-academy",
+"tab": "courses",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Semrush Academy",
+"url": "https://www.semrush.com/academy/rss",
+"kind": "rss"
+},
+{
+"id": "c-scrimba",
+"tab": "courses",
+"pf": [
+"dev"
+],
+"region": "",
+"name": "Scrimba",
+"url": "https://scrimba.com/articles/rss.xml",
+"kind": "rss"
+},
+{
+"id": "c-coursera-articles",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "",
+"name": "Coursera Articles",
+"url": "https://www.coursera.org/articles/rss",
+"kind": "rss"
+},
+{
+"id": "c-simplilearn",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "Simplilearn",
+"url": "https://www.simplilearn.com/feed",
+"kind": "rss"
+},
+{
+"id": "c-nptel",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "NPTEL",
+"url": "https://nptel.ac.in/rss",
+"kind": "rss"
+},
+{
+"id": "c-codecademy",
+"tab": "courses",
+"pf": [
+"dev",
+"data"
+],
+"region": "",
+"name": "Codecademy",
+"url": "https://www.codecademy.com/resources/blog/feed/",
+"kind": "rss"
+},
+{
+"id": "c-pluralsight",
+"tab": "courses",
+"pf": [
+"dev",
+"cloud",
+"security"
+],
+"region": "",
+"name": "Pluralsight",
+"url": "https://www.pluralsight.com/resources/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "c-linkedin-learning-blog",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "",
+"name": "LinkedIn Learning Blog",
+"url": "https://www.linkedin.com/business/learning/blog/rss.xml",
+"kind": "rss"
+},
+{
+"id": "c-google-skillshop",
+"tab": "courses",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Google Skillshop",
+"url": "https://skillshop.exceedlms.com/student/catalog/rss",
+"kind": "rss"
+},
+{
+"id": "c-iim-skills",
+"tab": "courses",
+"pf": [
+"marketing",
+"finance",
+"data"
+],
+"region": "in",
+"name": "IIM Skills",
+"url": "https://iimskills.com/feed/",
+"kind": "rss"
+},
+{
+"id": "c-class-central-free-certifica",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "",
+"name": "Class Central Free Certificates",
+"url": "https://www.classcentral.com/report/tag/free-certificates/feed/",
+"kind": "rss"
+},
+{
+"id": "c-freecodecamp-youtube",
+"tab": "courses",
+"pf": [
+"dev",
+"ai",
+"data",
+"cloud",
+"security"
+],
+"region": "",
+"name": "freeCodeCamp YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8butISFwT-Wl7EV0hUK0BQ",
+"kind": "rss"
+},
+{
+"id": "c-simplilearn-youtube",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "Simplilearn YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsvqVGtbbyHaMoevxPAq9Fg",
+"kind": "rss"
+},
+{
+"id": "c-edureka-youtube",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "edureka YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkw4JCwteGrDHIsyIIKo4tQ",
+"kind": "rss"
+},
+{
+"id": "c-great-learning-youtube",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "Great Learning YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCObs0kLIrDjX2LLSybqNaEA",
+"kind": "rss"
+},
+{
+"id": "c-intellipaat-youtube",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "in",
+"name": "Intellipaat YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCktnahuRFYIBtNnKT5IYyg",
+"kind": "rss"
+},
+{
+"id": "c-google-career-certificates-y",
+"tab": "courses",
+"pf": [
+"all"
+],
+"region": "",
+"name": "Google Career Certificates YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVyDCgVUhcVoyY5CnUtm0Yw",
+"kind": "rss"
+},
+{
+"id": "c-microsoft-learn-youtube",
+"tab": "courses",
+"pf": [
+"cloud",
+"ai",
+"data"
+],
+"region": "",
+"name": "Microsoft Learn YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFNyVXQJ3WLpLSvjTqMn7mg",
+"kind": "rss"
+},
+{
+"id": "c-aws-training-youtube",
+"tab": "courses",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "AWS Training YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHIPQuvVNmSYp4BC1N6JWoA",
+"kind": "rss"
+},
+{
+"id": "c-deeplearningai-youtube",
+"tab": "courses",
+"pf": [
+"ai"
+],
+"region": "",
+"name": "DeepLearningAI YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcIXc5mJsHVYTZR1maL5l9w",
+"kind": "rss"
+},
+{
+"id": "c-telusko-youtube",
+"tab": "courses",
+"pf": [
+"dev"
+],
+"region": "in",
+"name": "Telusko YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC59K-uG2A5ogwIrHw4bmlEg",
+"kind": "rss"
+},
+{
+"id": "c-apna-college-youtube",
+"tab": "courses",
+"pf": [
+"dev"
+],
+"region": "in",
+"name": "Apna College YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBwmMxybNva6P_5VmxjzwqA",
+"kind": "rss"
+},
+{
+"id": "c-networkchuck-youtube",
+"tab": "courses",
+"pf": [
+"security",
+"cloud"
+],
+"region": "",
+"name": "NetworkChuck YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+"kind": "rss"
+},
+{
+"id": "c-techworld-with-nana-youtube",
+"tab": "courses",
+"pf": [
+"cloud"
+],
+"region": "",
+"name": "TechWorld with Nana YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdngmbVKX1Tgre699-XLlUA",
+"kind": "rss"
+},
+{
+"id": "c-krish-naik-youtube",
+"tab": "courses",
+"pf": [
+"ai",
+"data"
+],
+"region": "in",
+"name": "Krish Naik YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNU_lfiiWBdtULKOw6X0Dig",
+"kind": "rss"
+},
+{
+"id": "c-alex-the-analyst-youtube",
+"tab": "courses",
+"pf": [
+"data"
+],
+"region": "",
+"name": "Alex The Analyst YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7cs8q-gJRlGwj4A8OmCmXg",
+"kind": "rss"
+},
+{
+"id": "c-interaction-design-foundatio",
+"tab": "courses",
+"pf": [
+"design"
+],
+"region": "",
+"name": "Interaction Design Foundation YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3GdHkkJ4wKfWAvDwKr8gVA",
+"kind": "rss"
+},
+{
+"id": "c-product-school-youtube",
+"tab": "courses",
+"pf": [
+"product"
+],
+"region": "",
+"name": "Product School YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAs8-8hJh8uZ_3DzPrjk-LQ",
+"kind": "rss"
+},
+{
+"id": "c-neil-patel-youtube",
+"tab": "courses",
+"pf": [
+"marketing"
+],
+"region": "",
+"name": "Neil Patel YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl-Zrl0QhF66lu1aGXaTbfw",
+"kind": "rss"
+},
+{
+"id": "c-ca-rachana-ranade-youtube",
+"tab": "courses",
+"pf": [
+"finance"
+],
+"region": "in",
+"name": "CA Rachana Ranade YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCe3qdG0A_gr-sEdat5y2twQ",
+"kind": "rss"
+},
+{
+"id": "c-aihr-youtube",
+"tab": "courses",
+"pf": [
+"hr"
+],
+"region": "",
+"name": "AIHR YouTube",
+"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCflTPYpwN3vmT6W6MXCTWiw",
+"kind": "rss"
+},
+{
+"id": "j-remotive",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "Remotive",
+"url": "https://remotive.com/api/remote-jobs?limit=200",
+"kind": "json"
+},
+{
+"id": "j-remoteok",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "RemoteOK",
+"url": "https://remoteok.com/api",
+"kind": "json",
+"browser": true
+},
+{
+"id": "j-himalayas",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "Himalayas",
+"url": "https://himalayas.app/jobs/api?limit=100",
+"kind": "json"
+},
+{
+"id": "j-himalayas-search",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "Himalayas search",
+"url": "https://himalayas.app/jobs/api/search?country=India",
+"kind": "json"
+},
+{
+"id": "j-jobicy",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "Jobicy",
+"url": "https://jobicy.com/api/v2/remote-jobs?count=100",
+"kind": "json"
+},
+{
+"id": "j-jobicy-india",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "Jobicy India",
+"url": "https://jobicy.com/api/v2/remote-jobs?count=50&geo=india",
+"kind": "json"
+},
+{
+"id": "j-working-nomads",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "Working Nomads",
+"url": "https://www.workingnomads.com/api/exposed_jobs/",
+"kind": "json"
+},
+{
+"id": "j-arbeitnow",
+"tab": "jobs",
+"pf": [],
+"region": "eu",
+"name": "Arbeitnow",
+"url": "https://www.arbeitnow.com/api/job-board-api",
+"kind": "json"
+},
+{
+"id": "j-the-muse-se",
+"tab": "jobs",
+"pf": [],
+"region": "us",
+"name": "The Muse SE",
+"url": "https://www.themuse.com/api/public/jobs?page=1&category=Software%20Engineering",
+"kind": "json"
+},
+{
+"id": "j-the-muse-india",
+"tab": "jobs",
+"pf": [],
+"region": "in",
+"name": "The Muse India",
+"url": "https://www.themuse.com/api/public/jobs?page=1&location=Bengaluru%2C%20India",
+"kind": "json"
+},
+{
+"id": "j-the-muse-london",
+"tab": "jobs",
+"pf": [],
+"region": "uk",
+"name": "The Muse London",
+"url": "https://www.themuse.com/api/public/jobs?page=1&location=London%2C%20United%20Kingdom",
+"kind": "json"
+},
+{
+"id": "j-wwr-remote-programming-jobs",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "WWR remote-programming-jobs",
+"url": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+"kind": "rss"
+},
+{
+"id": "j-wwr-remote-full-stack-programming-jobs",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "WWR remote-full-stack-programming-jobs",
+"url": "https://weworkremotely.com/categories/remote-full-stack-programming-jobs.rss",
+"kind": "rss"
+},
+{
+"id": "j-wwr-remote-devops-sysadmin-jobs",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "WWR remote-devops-sysadmin-jobs",
+"url": "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs.rss",
+"kind": "rss"
+},
+{
+"id": "j-wwr-remote-design-jobs",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "WWR remote-design-jobs",
+"url": "https://weworkremotely.com/categories/remote-design-jobs.rss",
+"kind": "rss"
+},
+{
+"id": "j-wwr-remote-product-jobs",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "WWR remote-product-jobs",
+"url": "https://weworkremotely.com/categories/remote-product-jobs.rss",
+"kind": "rss"
+},
+{
+"id": "j-wwr-remote-sales-and-marketing-jobs",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "WWR remote-sales-and-marketing-jobs",
+"url": "https://weworkremotely.com/categories/remote-sales-and-marketing-jobs.rss",
+"kind": "rss"
+},
+{
+"id": "j-wwr-remote-management-and-finance-jobs",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "WWR remote-management-and-finance-jobs",
+"url": "https://weworkremotely.com/categories/remote-management-and-finance-jobs.rss",
+"kind": "rss"
+},
+{
+"id": "j-wwr-all",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "WWR all",
+"url": "https://weworkremotely.com/remote-jobs.rss",
+"kind": "rss"
+},
+{
+"id": "j-hn-who-is-hiring",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "HN Who is hiring",
+"url": "https://hnrss.org/whoishiring/jobs",
+"kind": "rss"
+},
+{
+"id": "j-hasjob",
+"tab": "jobs",
+"pf": [],
+"region": "in",
+"name": "Hasjob",
+"url": "https://hasjob.co/feed",
+"kind": "rss"
+},
+{
+"id": "j-foss-united-jobs",
+"tab": "jobs",
+"pf": [],
+"region": "in",
+"name": "FOSS United Jobs",
+"url": "https://fossunited.org/jobs/rss.xml",
+"kind": "rss"
+},
+{
+"id": "j-berlin-startup-jobs",
+"tab": "jobs",
+"pf": [],
+"region": "eu",
+"name": "Berlin Startup Jobs",
+"url": "https://berlinstartupjobs.com/feed/",
+"kind": "rss"
+},
+{
+"id": "j-jobspresso",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "Jobspresso",
+"url": "https://jobspresso.co/feed/?post_type=job_listing",
+"kind": "rss"
+},
+{
+"id": "j-real-work-from-anywhere",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "Real Work From Anywhere",
+"url": "https://www.realworkfromanywhere.com/rss.xml",
+"kind": "rss"
+},
+{
+"id": "j-nodesk",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "NoDesk",
+"url": "https://nodesk.co/remote-jobs/index.xml",
+"kind": "rss"
+},
+{
+"id": "j-guardian-jobs-it",
+"tab": "jobs",
+"pf": [],
+"region": "uk",
+"name": "Guardian Jobs IT",
+"url": "https://jobs.theguardian.com/jobsrss/?keywords=software%20engineer",
+"kind": "rss"
+},
+{
+"id": "j-eurojobs-eu-remote",
+"tab": "jobs",
+"pf": [],
+"region": "eu",
+"name": "EuroJobs EU Remote",
+"url": "https://euremotejobs.com/feed/?post_type=job_listing",
+"kind": "rss"
+},
+{
+"id": "j-remote.co",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "Remote.co",
+"url": "https://remote.co/remote-jobs/feed/",
+"kind": "rss"
+},
+{
+"id": "j-dailyremote",
+"tab": "jobs",
+"pf": [],
+"region": "remote",
+"name": "DailyRemote",
+"url": "https://dailyremote.com/remote-jobs.rss",
+"kind": "rss"
+},
+{
+"id": "j-wellfound-none",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "Wellfound none",
+"url": "https://wellfound.com/jobs.rss",
+"kind": "rss"
+},
+{
+"id": "j-gr-airbnb",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "airbnb",
+"kind": "greenhouse",
+"token": "airbnb"
+},
+{
+"id": "j-gr-stripe",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "stripe",
+"kind": "greenhouse",
+"token": "stripe"
+},
+{
+"id": "j-gr-figma",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "figma",
+"kind": "greenhouse",
+"token": "figma"
+},
+{
+"id": "j-gr-databricks",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "databricks",
+"kind": "greenhouse",
+"token": "databricks"
+},
+{
+"id": "j-gr-coinbase",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "coinbase",
+"kind": "greenhouse",
+"token": "coinbase"
+},
+{
+"id": "j-gr-robinhood",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "robinhood",
+"kind": "greenhouse",
+"token": "robinhood"
+},
+{
+"id": "j-gr-dropbox",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "dropbox",
+"kind": "greenhouse",
+"token": "dropbox"
+},
+{
+"id": "j-gr-pinterest",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "pinterest",
+"kind": "greenhouse",
+"token": "pinterest"
+},
+{
+"id": "j-gr-reddit",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "reddit",
+"kind": "greenhouse",
+"token": "reddit"
+},
+{
+"id": "j-gr-discord",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "discord",
+"kind": "greenhouse",
+"token": "discord"
+},
+{
+"id": "j-gr-cloudflare",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "cloudflare",
+"kind": "greenhouse",
+"token": "cloudflare"
+},
+{
+"id": "j-gr-datadog",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "datadog",
+"kind": "greenhouse",
+"token": "datadog"
+},
+{
+"id": "j-gr-mongodb",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mongodb",
+"kind": "greenhouse",
+"token": "mongodb"
+},
+{
+"id": "j-gr-elastic",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "elastic",
+"kind": "greenhouse",
+"token": "elastic"
+},
+{
+"id": "j-gr-gitlab",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "gitlab",
+"kind": "greenhouse",
+"token": "gitlab"
+},
+{
+"id": "j-gr-twilio",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "twilio",
+"kind": "greenhouse",
+"token": "twilio"
+},
+{
+"id": "j-gr-okta",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "okta",
+"kind": "greenhouse",
+"token": "okta"
+},
+{
+"id": "j-gr-instacart",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "instacart",
+"kind": "greenhouse",
+"token": "instacart"
+},
+{
+"id": "j-gr-lyft",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "lyft",
+"kind": "greenhouse",
+"token": "lyft"
+},
+{
+"id": "j-gr-gusto",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "gusto",
+"kind": "greenhouse",
+"token": "gusto"
+},
+{
+"id": "j-gr-brex",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "brex",
+"kind": "greenhouse",
+"token": "brex"
+},
+{
+"id": "j-gr-plaid",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "plaid",
+"kind": "greenhouse",
+"token": "plaid"
+},
+{
+"id": "j-gr-anthropic",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "anthropic",
+"kind": "greenhouse",
+"token": "anthropic"
+},
+{
+"id": "j-gr-scaleai",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "scaleai",
+"kind": "greenhouse",
+"token": "scaleai"
+},
+{
+"id": "j-gr-samsara",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "samsara",
+"kind": "greenhouse",
+"token": "samsara"
+},
+{
+"id": "j-gr-asana",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "asana",
+"kind": "greenhouse",
+"token": "asana"
+},
+{
+"id": "j-gr-airtable",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "airtable",
+"kind": "greenhouse",
+"token": "airtable"
+},
+{
+"id": "j-gr-duolingo",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "duolingo",
+"kind": "greenhouse",
+"token": "duolingo"
+},
+{
+"id": "j-gr-monzo",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "monzo",
+"kind": "greenhouse",
+"token": "monzo"
+},
+{
+"id": "j-gr-deliveroo",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "deliveroo",
+"kind": "greenhouse",
+"token": "deliveroo"
+},
+{
+"id": "j-gr-checkoutcom",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "checkoutcom",
+"kind": "greenhouse",
+"token": "checkoutcom"
+},
+{
+"id": "j-gr-gocardless",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "gocardless",
+"kind": "greenhouse",
+"token": "gocardless"
+},
+{
+"id": "j-gr-n26",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "n26",
+"kind": "greenhouse",
+"token": "n26"
+},
+{
+"id": "j-gr-celonis",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "celonis",
+"kind": "greenhouse",
+"token": "celonis"
+},
+{
+"id": "j-gr-contentful",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "contentful",
+"kind": "greenhouse",
+"token": "contentful"
+},
+{
+"id": "j-gr-sumup",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "sumup",
+"kind": "greenhouse",
+"token": "sumup"
+},
+{
+"id": "j-gr-postman",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "postman",
+"kind": "greenhouse",
+"token": "postman"
+},
+{
+"id": "j-gr-phonepe",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "phonepe",
+"kind": "greenhouse",
+"token": "phonepe"
+},
+{
+"id": "j-gr-browserstack",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "browserstack",
+"kind": "greenhouse",
+"token": "browserstack"
+},
+{
+"id": "j-gr-chargebee",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "chargebee",
+"kind": "greenhouse",
+"token": "chargebee"
+},
+{
+"id": "j-gr-innovaccer",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "innovaccer",
+"kind": "greenhouse",
+"token": "innovaccer"
+},
+{
+"id": "j-gr-rubrik",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "rubrik",
+"kind": "greenhouse",
+"token": "rubrik"
+},
+{
+"id": "j-gr-hubspotjobs",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "hubspotjobs",
+"kind": "greenhouse",
+"token": "hubspotjobs"
+},
+{
+"id": "j-gr-canonical",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "canonical",
+"kind": "greenhouse",
+"token": "canonical"
+},
+{
+"id": "j-gr-grammarly",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "grammarly",
+"kind": "greenhouse",
+"token": "grammarly"
+},
+{
+"id": "j-gr-toast",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "toast",
+"kind": "greenhouse",
+"token": "toast"
+},
+{
+"id": "j-gr-affirm",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "affirm",
+"kind": "greenhouse",
+"token": "affirm"
+},
+{
+"id": "j-gr-chime",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "chime",
+"kind": "greenhouse",
+"token": "chime"
+},
+{
+"id": "j-gr-squarespace",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "squarespace",
+"kind": "greenhouse",
+"token": "squarespace"
+},
+{
+"id": "j-gr-intercom",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "intercom",
+"kind": "greenhouse",
+"token": "intercom"
+},
+{
+"id": "j-gr-dbtlabsinc",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "dbtlabsinc",
+"kind": "greenhouse",
+"token": "dbtlabsinc"
+},
+{
+"id": "j-gr-hashicorp",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "hashicorp",
+"kind": "greenhouse",
+"token": "hashicorp"
+},
+{
+"id": "j-gr-vercel",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "vercel",
+"kind": "greenhouse",
+"token": "vercel"
+},
+{
+"id": "j-gr-netlify",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "netlify",
+"kind": "greenhouse",
+"token": "netlify"
+},
+{
+"id": "j-gr-fivetran",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "fivetran",
+"kind": "greenhouse",
+"token": "fivetran"
+},
+{
+"id": "j-gr-sentry",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "sentry",
+"kind": "greenhouse",
+"token": "sentry"
+},
+{
+"id": "j-gr-grafanalabs",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "grafanalabs",
+"kind": "greenhouse",
+"token": "grafanalabs"
+},
+{
+"id": "j-gr-newrelic",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "newrelic",
+"kind": "greenhouse",
+"token": "newrelic"
+},
+{
+"id": "j-gr-pagerduty",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "pagerduty",
+"kind": "greenhouse",
+"token": "pagerduty"
+},
+{
+"id": "j-gr-launchdarkly",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "launchdarkly",
+"kind": "greenhouse",
+"token": "launchdarkly"
+},
+{
+"id": "j-gr-mixpanel",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mixpanel",
+"kind": "greenhouse",
+"token": "mixpanel"
+},
+{
+"id": "j-gr-amplitude",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "amplitude",
+"kind": "greenhouse",
+"token": "amplitude"
+},
+{
+"id": "j-gr-hellofresh",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "hellofresh",
+"kind": "greenhouse",
+"token": "hellofresh"
+},
+{
+"id": "j-gr-getyourguide",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "getyourguide",
+"kind": "greenhouse",
+"token": "getyourguide"
+},
+{
+"id": "j-gr-babbel",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "babbel",
+"kind": "greenhouse",
+"token": "babbel"
+},
+{
+"id": "j-gr-personio",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "personio",
+"kind": "greenhouse",
+"token": "personio"
+},
+{
+"id": "j-gr-typeform",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "typeform",
+"kind": "greenhouse",
+"token": "typeform"
+},
+{
+"id": "j-gr-skyscanner",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "skyscanner",
+"kind": "greenhouse",
+"token": "skyscanner"
+},
+{
+"id": "j-gr-thoughtworks",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "thoughtworks",
+"kind": "greenhouse",
+"token": "thoughtworks"
+},
+{
+"id": "j-gr-groww",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "groww",
+"kind": "greenhouse",
+"token": "groww"
+},
+{
+"id": "j-gr-meesho",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "meesho",
+"kind": "greenhouse",
+"token": "meesho"
+},
+{
+"id": "j-gr-razorpaysoftwareprivatelimited",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "razorpaysoftwareprivatelimited",
+"kind": "greenhouse",
+"token": "razorpaysoftwareprivatelimited"
+},
+{
+"id": "j-gr-dreamsports",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "dreamsports",
+"kind": "greenhouse",
+"token": "dreamsports"
+},
+{
+"id": "j-gr-mindtickle",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mindtickle",
+"kind": "greenhouse",
+"token": "mindtickle"
+},
+{
+"id": "j-gr-moengage",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "moengage",
+"kind": "greenhouse",
+"token": "moengage"
+},
+{
+"id": "j-gr-atlan",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "atlan",
+"kind": "greenhouse",
+"token": "atlan"
+},
+{
+"id": "j-gr-hasura",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "hasura",
+"kind": "greenhouse",
+"token": "hasura"
+},
+{
+"id": "j-gr-sprinklr",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "sprinklr",
+"kind": "greenhouse",
+"token": "sprinklr"
+},
+{
+"id": "j-gr-zeta",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zeta",
+"kind": "greenhouse",
+"token": "zeta"
+},
+{
+"id": "j-gr-uber",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "uber",
+"kind": "greenhouse",
+"token": "uber"
+},
+{
+"id": "j-gr-spotify",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "spotify",
+"kind": "greenhouse",
+"token": "spotify"
+},
+{
+"id": "j-gr-mozilla",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mozilla",
+"kind": "greenhouse",
+"token": "mozilla"
+},
+{
+"id": "j-gr-wikimedia",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "wikimedia",
+"kind": "greenhouse",
+"token": "wikimedia"
+},
+{
+"id": "j-gr-remote",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "remote",
+"kind": "greenhouse",
+"token": "remote"
+},
+{
+"id": "j-gr-tripadvisor",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "tripadvisor",
+"kind": "greenhouse",
+"token": "tripadvisor"
+},
+{
+"id": "j-gr-wayfair",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "wayfair",
+"kind": "greenhouse",
+"token": "wayfair"
+},
+{
+"id": "j-gr-etsy",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "etsy",
+"kind": "greenhouse",
+"token": "etsy"
+},
+{
+"id": "j-gr-klaviyo",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "klaviyo",
+"kind": "greenhouse",
+"token": "klaviyo"
+},
+{
+"id": "j-gr-zscaler",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zscaler",
+"kind": "greenhouse",
+"token": "zscaler"
+},
+{
+"id": "j-gr-snowflakecomputing",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "snowflakecomputing",
+"kind": "greenhouse",
+"token": "snowflakecomputing"
+},
+{
+"id": "j-gr-confluent",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "confluent",
+"kind": "greenhouse",
+"token": "confluent"
+},
+{
+"id": "j-gr-nutanix",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "nutanix",
+"kind": "greenhouse",
+"token": "nutanix"
+},
+{
+"id": "j-gr-commvault",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "commvault",
+"kind": "greenhouse",
+"token": "commvault"
+},
+{
+"id": "j-gr-freshworks",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "freshworks",
+"kind": "greenhouse",
+"token": "freshworks"
+},
+{
+"id": "j-gr-paytm",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "paytm",
+"kind": "greenhouse",
+"token": "paytm"
+},
+{
+"id": "j-gr-swiggy",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "swiggy",
+"kind": "greenhouse",
+"token": "swiggy"
+},
+{
+"id": "j-gr-zomato",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zomato",
+"kind": "greenhouse",
+"token": "zomato"
+},
+{
+"id": "j-gr-nykaa",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "nykaa",
+"kind": "greenhouse",
+"token": "nykaa"
+},
+{
+"id": "j-gr-unacademy",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "unacademy",
+"kind": "greenhouse",
+"token": "unacademy"
+},
+{
+"id": "j-gr-cred",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "cred",
+"kind": "greenhouse",
+"token": "cred"
+},
+{
+"id": "j-gr-slicebank",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "slicebank",
+"kind": "greenhouse",
+"token": "slicebank"
+},
+{
+"id": "j-gr-jupiter",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "jupiter",
+"kind": "greenhouse",
+"token": "jupiter"
+},
+{
+"id": "j-gr-acko",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "acko",
+"kind": "greenhouse",
+"token": "acko"
+},
+{
+"id": "j-gr-urbancompany",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "urbancompany",
+"kind": "greenhouse",
+"token": "urbancompany"
+},
+{
+"id": "j-gr-lenskart",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "lenskart",
+"kind": "greenhouse",
+"token": "lenskart"
+},
+{
+"id": "j-gr-sharechat",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "sharechat",
+"kind": "greenhouse",
+"token": "sharechat"
+},
+{
+"id": "j-gr-dunzo",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "dunzo",
+"kind": "greenhouse",
+"token": "dunzo"
+},
+{
+"id": "j-gr-upgrad",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "upgrad",
+"kind": "greenhouse",
+"token": "upgrad"
+},
+{
+"id": "j-gr-physicswallah",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "physicswallah",
+"kind": "greenhouse",
+"token": "physicswallah"
+},
+{
+"id": "j-gr-zepto",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zepto",
+"kind": "greenhouse",
+"token": "zepto"
+},
+{
+"id": "j-gr-ola",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "ola",
+"kind": "greenhouse",
+"token": "ola"
+},
+{
+"id": "j-gr-juspay",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "juspay",
+"kind": "greenhouse",
+"token": "juspay"
+},
+{
+"id": "j-gr-setu",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "setu",
+"kind": "greenhouse",
+"token": "setu"
+},
+{
+"id": "j-gr-perfios",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "perfios",
+"kind": "greenhouse",
+"token": "perfios"
+},
+{
+"id": "j-gr-cleartax",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "cleartax",
+"kind": "greenhouse",
+"token": "cleartax"
+},
+{
+"id": "j-gr-zerodha",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zerodha",
+"kind": "greenhouse",
+"token": "zerodha"
+},
+{
+"id": "j-gr-smallcase",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "smallcase",
+"kind": "greenhouse",
+"token": "smallcase"
+},
+{
+"id": "j-gr-coindcx",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "coindcx",
+"kind": "greenhouse",
+"token": "coindcx"
+},
+{
+"id": "j-gr-khatabook",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "khatabook",
+"kind": "greenhouse",
+"token": "khatabook"
+},
+{
+"id": "j-gr-cars24",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "cars24",
+"kind": "greenhouse",
+"token": "cars24"
+},
+{
+"id": "j-gr-delhivery",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "delhivery",
+"kind": "greenhouse",
+"token": "delhivery"
+},
+{
+"id": "j-gr-rapido",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "rapido",
+"kind": "greenhouse",
+"token": "rapido"
+},
+{
+"id": "j-gr-ather",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "ather",
+"kind": "greenhouse",
+"token": "ather"
+},
+{
+"id": "j-gr-nobroker",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "nobroker",
+"kind": "greenhouse",
+"token": "nobroker"
+},
+{
+"id": "j-gr-oyo",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "oyo",
+"kind": "greenhouse",
+"token": "oyo"
+},
+{
+"id": "j-gr-makemytrip",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "makemytrip",
+"kind": "greenhouse",
+"token": "makemytrip"
+},
+{
+"id": "j-gr-policybazaar",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "policybazaar",
+"kind": "greenhouse",
+"token": "policybazaar"
+},
+{
+"id": "j-gr-pinelabs",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "pinelabs",
+"kind": "greenhouse",
+"token": "pinelabs"
+},
+{
+"id": "j-gr-bharatpe",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "bharatpe",
+"kind": "greenhouse",
+"token": "bharatpe"
+},
+{
+"id": "j-gr-mobikwik",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mobikwik",
+"kind": "greenhouse",
+"token": "mobikwik"
+},
+{
+"id": "j-gr-inmobi",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "inmobi",
+"kind": "greenhouse",
+"token": "inmobi"
+},
+{
+"id": "j-gr-glance",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "glance",
+"kind": "greenhouse",
+"token": "glance"
+},
+{
+"id": "j-gr-verloop",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "verloop",
+"kind": "greenhouse",
+"token": "verloop"
+},
+{
+"id": "j-gr-haptik",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "haptik",
+"kind": "greenhouse",
+"token": "haptik"
+},
+{
+"id": "j-gr-yellowai",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "yellowai",
+"kind": "greenhouse",
+"token": "yellowai"
+},
+{
+"id": "j-gr-observeai",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "observeai",
+"kind": "greenhouse",
+"token": "observeai"
+},
+{
+"id": "j-gr-uniphore",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "uniphore",
+"kind": "greenhouse",
+"token": "uniphore"
+},
+{
+"id": "j-gr-whatfix",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "whatfix",
+"kind": "greenhouse",
+"token": "whatfix"
+},
+{
+"id": "j-gr-darwinbox",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "darwinbox",
+"kind": "greenhouse",
+"token": "darwinbox"
+},
+{
+"id": "j-gr-leadsquared",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "leadsquared",
+"kind": "greenhouse",
+"token": "leadsquared"
+},
+{
+"id": "j-gr-capillarytech",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "capillarytech",
+"kind": "greenhouse",
+"token": "capillarytech"
+},
+{
+"id": "j-gr-freshtohome",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "freshtohome",
+"kind": "greenhouse",
+"token": "freshtohome"
+},
+{
+"id": "j-gr-licious",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "licious",
+"kind": "greenhouse",
+"token": "licious"
+},
+{
+"id": "j-gr-bigbasket",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "bigbasket",
+"kind": "greenhouse",
+"token": "bigbasket"
+},
+{
+"id": "j-gr-bookmyshow",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "bookmyshow",
+"kind": "greenhouse",
+"token": "bookmyshow"
+},
+{
+"id": "j-gr-dailyhunt",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "dailyhunt",
+"kind": "greenhouse",
+"token": "dailyhunt"
+},
+{
+"id": "j-gr-xendit",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "xendit",
+"kind": "greenhouse",
+"token": "xendit"
+},
+{
+"id": "j-gr-wise",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "wise",
+"kind": "greenhouse",
+"token": "wise"
+},
+{
+"id": "j-gr-revolut",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "revolut",
+"kind": "greenhouse",
+"token": "revolut"
+},
+{
+"id": "j-gr-bolt",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "bolt",
+"kind": "greenhouse",
+"token": "bolt"
+},
+{
+"id": "j-gr-wolt",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "wolt",
+"kind": "greenhouse",
+"token": "wolt"
+},
+{
+"id": "j-gr-trivago",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "trivago",
+"kind": "greenhouse",
+"token": "trivago"
+},
+{
+"id": "j-gr-zalando",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zalando",
+"kind": "greenhouse",
+"token": "zalando"
+},
+{
+"id": "j-gr-adyen",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "adyen",
+"kind": "greenhouse",
+"token": "adyen"
+},
+{
+"id": "j-gr-mollie",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mollie",
+"kind": "greenhouse",
+"token": "mollie"
+},
+{
+"id": "j-gr-booking",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "booking",
+"kind": "greenhouse",
+"token": "booking"
+},
+{
+"id": "j-gr-elevenlabs",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "elevenlabs",
+"kind": "greenhouse",
+"token": "elevenlabs"
+},
+{
+"id": "j-gr-mistralai",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mistralai",
+"kind": "greenhouse",
+"token": "mistralai"
+},
+{
+"id": "j-gr-synthesia",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "synthesia",
+"kind": "greenhouse",
+"token": "synthesia"
+},
+{
+"id": "j-gr-deepl",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "deepl",
+"kind": "greenhouse",
+"token": "deepl"
+},
+{
+"id": "j-gr-helsing",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "helsing",
+"kind": "greenhouse",
+"token": "helsing"
+},
+{
+"id": "j-gr-photoroom",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "photoroom",
+"kind": "greenhouse",
+"token": "photoroom"
+},
+{
+"id": "j-gr-alan",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "alan",
+"kind": "greenhouse",
+"token": "alan"
+},
+{
+"id": "j-gr-qonto",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "qonto",
+"kind": "greenhouse",
+"token": "qonto"
+},
+{
+"id": "j-gr-doctolib",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "doctolib",
+"kind": "greenhouse",
+"token": "doctolib"
+},
+{
+"id": "j-gr-backmarket",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "backmarket",
+"kind": "greenhouse",
+"token": "backmarket"
+},
+{
+"id": "j-gr-contentsquare",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "contentsquare",
+"kind": "greenhouse",
+"token": "contentsquare"
+},
+{
+"id": "j-gr-dataiku",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "dataiku",
+"kind": "greenhouse",
+"token": "dataiku"
+},
+{
+"id": "j-gr-algolia",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "algolia",
+"kind": "greenhouse",
+"token": "algolia"
+},
+{
+"id": "j-gr-mirakl",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mirakl",
+"kind": "greenhouse",
+"token": "mirakl"
+},
+{
+"id": "j-gr-ledger",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "ledger",
+"kind": "greenhouse",
+"token": "ledger"
+},
+{
+"id": "j-gr-blablacar",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "blablacar",
+"kind": "greenhouse",
+"token": "blablacar"
+},
+{
+"id": "j-gr-spendesk",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "spendesk",
+"kind": "greenhouse",
+"token": "spendesk"
+},
+{
+"id": "j-gr-pennylane",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "pennylane",
+"kind": "greenhouse",
+"token": "pennylane"
+},
+{
+"id": "j-gr-swile",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "swile",
+"kind": "greenhouse",
+"token": "swile"
+},
+{
+"id": "j-gr-malt",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "malt",
+"kind": "greenhouse",
+"token": "malt"
+},
+{
+"id": "j-gr-payfit",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "payfit",
+"kind": "greenhouse",
+"token": "payfit"
+},
+{
+"id": "j-gr-agicap",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "agicap",
+"kind": "greenhouse",
+"token": "agicap"
+},
+{
+"id": "j-le-palantir",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "palantir",
+"kind": "lever",
+"token": "palantir"
+},
+{
+"id": "j-le-spotify",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "spotify",
+"kind": "lever",
+"token": "spotify"
+},
+{
+"id": "j-le-netflix",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "netflix",
+"kind": "lever",
+"token": "netflix"
+},
+{
+"id": "j-le-meesho",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "meesho",
+"kind": "lever",
+"token": "meesho"
+},
+{
+"id": "j-le-cred",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "cred",
+"kind": "lever",
+"token": "cred"
+},
+{
+"id": "j-le-razorpay",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "razorpay",
+"kind": "lever",
+"token": "razorpay"
+},
+{
+"id": "j-le-zeta",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zeta",
+"kind": "lever",
+"token": "zeta"
+},
+{
+"id": "j-le-upgrad",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "upgrad",
+"kind": "lever",
+"token": "upgrad"
+},
+{
+"id": "j-le-khatabook",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "khatabook",
+"kind": "lever",
+"token": "khatabook"
+},
+{
+"id": "j-le-jupiter-money",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "jupiter-money",
+"kind": "lever",
+"token": "jupiter-money"
+},
+{
+"id": "j-le-highradius",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "highradius",
+"kind": "lever",
+"token": "highradius"
+},
+{
+"id": "j-le-plum",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "plum",
+"kind": "lever",
+"token": "plum"
+},
+{
+"id": "j-le-smallcase",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "smallcase",
+"kind": "lever",
+"token": "smallcase"
+},
+{
+"id": "j-le-rapido",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "rapido",
+"kind": "lever",
+"token": "rapido"
+},
+{
+"id": "j-le-zepto",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zepto",
+"kind": "lever",
+"token": "zepto"
+},
+{
+"id": "j-le-lenskart",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "lenskart",
+"kind": "lever",
+"token": "lenskart"
+},
+{
+"id": "j-le-sharechat",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "sharechat",
+"kind": "lever",
+"token": "sharechat"
+},
+{
+"id": "j-le-cars24",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "cars24",
+"kind": "lever",
+"token": "cars24"
+},
+{
+"id": "j-le-unacademy",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "unacademy",
+"kind": "lever",
+"token": "unacademy"
+},
+{
+"id": "j-le-groww",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "groww",
+"kind": "lever",
+"token": "groww"
+},
+{
+"id": "j-le-paytm",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "paytm",
+"kind": "lever",
+"token": "paytm"
+},
+{
+"id": "j-le-whatfix",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "whatfix",
+"kind": "lever",
+"token": "whatfix"
+},
+{
+"id": "j-le-darwinbox",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "darwinbox",
+"kind": "lever",
+"token": "darwinbox"
+},
+{
+"id": "j-le-kreditbee",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "kreditbee",
+"kind": "lever",
+"token": "kreditbee"
+},
+{
+"id": "j-le-mpl",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mpl",
+"kind": "lever",
+"token": "mpl"
+},
+{
+"id": "j-le-gojek",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "gojek",
+"kind": "lever",
+"token": "gojek"
+},
+{
+"id": "j-le-grab",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "grab",
+"kind": "lever",
+"token": "grab"
+},
+{
+"id": "j-le-mistral",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mistral",
+"kind": "lever",
+"token": "mistral"
+},
+{
+"id": "j-le-eventbrite",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "eventbrite",
+"kind": "lever",
+"token": "eventbrite"
+},
+{
+"id": "j-le-kraken",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "kraken",
+"kind": "lever",
+"token": "kraken"
+},
+{
+"id": "j-le-binance",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "binance",
+"kind": "lever",
+"token": "binance"
+},
+{
+"id": "j-le-wealthsimple",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "wealthsimple",
+"kind": "lever",
+"token": "wealthsimple"
+},
+{
+"id": "j-le-atlassian",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "atlassian",
+"kind": "lever",
+"token": "atlassian"
+},
+{
+"id": "j-le-shopify",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "shopify",
+"kind": "lever",
+"token": "shopify"
+},
+{
+"id": "j-le-plaid",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "plaid",
+"kind": "lever",
+"token": "plaid"
+},
+{
+"id": "j-le-outreach",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "outreach",
+"kind": "lever",
+"token": "outreach"
+},
+{
+"id": "j-le-box",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "box",
+"kind": "lever",
+"token": "box"
+},
+{
+"id": "j-le-zoox",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zoox",
+"kind": "lever",
+"token": "zoox"
+},
+{
+"id": "j-le-anduril",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "anduril",
+"kind": "lever",
+"token": "anduril"
+},
+{
+"id": "j-le-welocalize",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "welocalize",
+"kind": "lever",
+"token": "welocalize"
+},
+{
+"id": "j-le-toptal",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "toptal",
+"kind": "lever",
+"token": "toptal"
+},
+{
+"id": "j-le-swiggy",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "swiggy",
+"kind": "lever",
+"token": "swiggy"
+},
+{
+"id": "j-le-dream11",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "dream11",
+"kind": "lever",
+"token": "dream11"
+},
+{
+"id": "j-le-meeshotech",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "meeshotech",
+"kind": "lever",
+"token": "meeshotech"
+},
+{
+"id": "j-le-leadsquared",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "leadsquared",
+"kind": "lever",
+"token": "leadsquared"
+},
+{
+"id": "j-le-hackerrank",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "hackerrank",
+"kind": "lever",
+"token": "hackerrank"
+},
+{
+"id": "j-le-chargebee",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "chargebee",
+"kind": "lever",
+"token": "chargebee"
+},
+{
+"id": "j-le-browserstack",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "browserstack",
+"kind": "lever",
+"token": "browserstack"
+},
+{
+"id": "j-le-zomato",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zomato",
+"kind": "lever",
+"token": "zomato"
+},
+{
+"id": "j-le-dunzo",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "dunzo",
+"kind": "lever",
+"token": "dunzo"
+},
+{
+"id": "j-le-urbancompany",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "urbancompany",
+"kind": "lever",
+"token": "urbancompany"
+},
+{
+"id": "j-le-udaan",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "udaan",
+"kind": "lever",
+"token": "udaan"
+},
+{
+"id": "j-le-ola",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "ola",
+"kind": "lever",
+"token": "ola"
+},
+{
+"id": "j-le-juspay",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "juspay",
+"kind": "lever",
+"token": "juspay"
+},
+{
+"id": "j-le-perfios",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "perfios",
+"kind": "lever",
+"token": "perfios"
+},
+{
+"id": "j-le-clevertap",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "clevertap",
+"kind": "lever",
+"token": "clevertap"
+},
+{
+"id": "j-le-postman",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "postman",
+"kind": "lever",
+"token": "postman"
+},
+{
+"id": "j-le-freshworks",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "freshworks",
+"kind": "lever",
+"token": "freshworks"
+},
+{
+"id": "j-le-druva",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "druva",
+"kind": "lever",
+"token": "druva"
+},
+{
+"id": "j-as-openai",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "openai",
+"kind": "ashby",
+"token": "openai"
+},
+{
+"id": "j-as-notion",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "notion",
+"kind": "ashby",
+"token": "notion"
+},
+{
+"id": "j-as-ramp",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "ramp",
+"kind": "ashby",
+"token": "ramp"
+},
+{
+"id": "j-as-linear",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "linear",
+"kind": "ashby",
+"token": "linear"
+},
+{
+"id": "j-as-supabase",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "supabase",
+"kind": "ashby",
+"token": "supabase"
+},
+{
+"id": "j-as-perplexity",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "perplexity",
+"kind": "ashby",
+"token": "perplexity"
+},
+{
+"id": "j-as-elevenlabs",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "elevenlabs",
+"kind": "ashby",
+"token": "elevenlabs"
+},
+{
+"id": "j-as-cohere",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "cohere",
+"kind": "ashby",
+"token": "cohere"
+},
+{
+"id": "j-as-replit",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "replit",
+"kind": "ashby",
+"token": "replit"
+},
+{
+"id": "j-as-anysphere",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "anysphere",
+"kind": "ashby",
+"token": "anysphere"
+},
+{
+"id": "j-as-cursor",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "cursor",
+"kind": "ashby",
+"token": "cursor"
+},
+{
+"id": "j-as-posthog",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "posthog",
+"kind": "ashby",
+"token": "posthog"
+},
+{
+"id": "j-as-deel",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "deel",
+"kind": "ashby",
+"token": "deel"
+},
+{
+"id": "j-as-zapier",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zapier",
+"kind": "ashby",
+"token": "zapier"
+},
+{
+"id": "j-as-lattice",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "lattice",
+"kind": "ashby",
+"token": "lattice"
+},
+{
+"id": "j-as-vanta",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "vanta",
+"kind": "ashby",
+"token": "vanta"
+},
+{
+"id": "j-as-retool",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "retool",
+"kind": "ashby",
+"token": "retool"
+},
+{
+"id": "j-as-runwayml",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "runwayml",
+"kind": "ashby",
+"token": "runwayml"
+},
+{
+"id": "j-as-harvey",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "harvey",
+"kind": "ashby",
+"token": "harvey"
+},
+{
+"id": "j-as-mercury",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mercury",
+"kind": "ashby",
+"token": "mercury"
+},
+{
+"id": "j-as-rippling",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "rippling",
+"kind": "ashby",
+"token": "rippling"
+},
+{
+"id": "j-as-clickup",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "clickup",
+"kind": "ashby",
+"token": "clickup"
+},
+{
+"id": "j-as-modal",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "modal",
+"kind": "ashby",
+"token": "modal"
+},
+{
+"id": "j-as-sierra",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "sierra",
+"kind": "ashby",
+"token": "sierra"
+},
+{
+"id": "j-as-glean",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "glean",
+"kind": "ashby",
+"token": "glean"
+},
+{
+"id": "j-as-writer",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "writer",
+"kind": "ashby",
+"token": "writer"
+},
+{
+"id": "j-as-synthesia",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "synthesia",
+"kind": "ashby",
+"token": "synthesia"
+},
+{
+"id": "j-as-lovable",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "lovable",
+"kind": "ashby",
+"token": "lovable"
+},
+{
+"id": "j-as-n8n",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "n8n",
+"kind": "ashby",
+"token": "n8n"
+},
+{
+"id": "j-as-sarvam",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "sarvam",
+"kind": "ashby",
+"token": "sarvam"
+},
+{
+"id": "j-as-krutrim",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "krutrim",
+"kind": "ashby",
+"token": "krutrim"
+},
+{
+"id": "j-as-zepto",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "zepto",
+"kind": "ashby",
+"token": "zepto"
+},
+{
+"id": "j-as-atlan",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "atlan",
+"kind": "ashby",
+"token": "atlan"
+},
+{
+"id": "j-as-dub",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "dub",
+"kind": "ashby",
+"token": "dub"
+},
+{
+"id": "j-as-resend",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "resend",
+"kind": "ashby",
+"token": "resend"
+},
+{
+"id": "j-as-clay",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "clay",
+"kind": "ashby",
+"token": "clay"
+},
+{
+"id": "j-as-hex",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "hex",
+"kind": "ashby",
+"token": "hex"
+},
+{
+"id": "j-as-airbyte",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "airbyte",
+"kind": "ashby",
+"token": "airbyte"
+},
+{
+"id": "j-as-langchain",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "langchain",
+"kind": "ashby",
+"token": "langchain"
+},
+{
+"id": "j-as-pinecone",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "pinecone",
+"kind": "ashby",
+"token": "pinecone"
+},
+{
+"id": "j-as-weaviate",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "weaviate",
+"kind": "ashby",
+"token": "weaviate"
+},
+{
+"id": "j-as-huggingface",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "huggingface",
+"kind": "ashby",
+"token": "huggingface"
+},
+{
+"id": "j-as-mistral",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "mistral",
+"kind": "ashby",
+"token": "mistral"
+},
+{
+"id": "j-as-photoroom",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "photoroom",
+"kind": "ashby",
+"token": "photoroom"
+},
+{
+"id": "j-as-pennylane",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "pennylane",
+"kind": "ashby",
+"token": "pennylane"
+},
+{
+"id": "j-as-alan",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "alan",
+"kind": "ashby",
+"token": "alan"
+},
+{
+"id": "j-as-qonto",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "qonto",
+"kind": "ashby",
+"token": "qonto"
+},
+{
+"id": "j-sm-visa",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "Visa",
+"kind": "smartrecruiters",
+"token": "Visa"
+},
+{
+"id": "j-sm-servicenow",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "ServiceNow",
+"kind": "smartrecruiters",
+"token": "ServiceNow"
+},
+{
+"id": "j-sm-boschgroup",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "BoschGroup",
+"kind": "smartrecruiters",
+"token": "BoschGroup"
+},
+{
+"id": "j-sm-freshworks",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "Freshworks",
+"kind": "smartrecruiters",
+"token": "Freshworks"
+},
+{
+"id": "j-sm-canva",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "Canva",
+"kind": "smartrecruiters",
+"token": "Canva"
+},
+{
+"id": "j-sm-ubisoft2",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "Ubisoft2",
+"kind": "smartrecruiters",
+"token": "Ubisoft2"
+},
+{
+"id": "j-sm-ikea",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "IKEA",
+"kind": "smartrecruiters",
+"token": "IKEA"
+},
+{
+"id": "j-sm-wipro",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "Wipro",
+"kind": "smartrecruiters",
+"token": "Wipro"
+},
+{
+"id": "j-sm-infosys",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "Infosys",
+"kind": "smartrecruiters",
+"token": "Infosys"
+},
+{
+"id": "j-sm-skycanada",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "SkyCanada",
+"kind": "smartrecruiters",
+"token": "SkyCanada"
+},
+{
+"id": "j-sm-equinox",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "Equinox",
+"kind": "smartrecruiters",
+"token": "Equinox"
+},
+{
+"id": "j-sm-experian",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "Experian",
+"kind": "smartrecruiters",
+"token": "Experian"
+},
+{
+"id": "j-sm-aecom",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "AECOM",
+"kind": "smartrecruiters",
+"token": "AECOM"
+},
+{
+"id": "j-sm-mcdonalds",
+"tab": "jobs",
+"pf": [],
+"region": "",
+"name": "McDonalds",
+"kind": "smartrecruiters",
+"token": "McDonalds"
+}
+]
