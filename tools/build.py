@@ -30,7 +30,7 @@ LATE_SECS = 3 * 3600
 SUMMARY_LEN = 240
 JOB_DAYS = 30                         # openings first seen in the last 30 days
 JOB_CAP = 2500                        # most openings per group file
-STATE_VERSION = 1
+STATE_VERSION = 2
 report = []
 
 
