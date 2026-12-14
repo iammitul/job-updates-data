@@ -487,6 +487,45 @@ def board_smartrecruiters(token, name):
     return out
 
 
+WD_AGO = re.compile(r"(\d+)\+?\s+days?\s+ago", re.I)
+
+
+def board_workday(token, name):
+    """Workday career sites. token is "tenant|wdN|site". Reads the newest 100 postings."""
+    tenant, wd, site = token.split("|")
+    base = f"https://{tenant}.{wd}.myworkdayjobs.com"
+    out = []
+    for offset in range(0, 100, 20):
+        body = json.dumps({"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": ""}).encode()
+        req = urllib.request.Request(f"{base}/wday/cxs/{tenant}/{site}/jobs", data=body, method="POST",
+                                     headers={"Content-Type": "application/json", "Accept": "application/json",
+                                              "User-Agent": BROWSER_UA, "Accept-Language": "en-US"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            d = json.loads(r.read())
+        rows = d.get("jobPostings") or []
+        for r in rows:
+            posted = (r.get("postedOn") or "").lower()
+            if "today" in posted:
+                ago = 0
+            elif "yesterday" in posted:
+                ago = 1
+            else:
+                m = WD_AGO.search(posted)
+                ago = int(m.group(1)) if m else 30
+            path = r.get("externalPath") or ""
+            loc = r.get("locationsText") or ""
+            if re.match(r"^\d+ locations?$", loc, re.I):
+                loc = " ".join(r.get("bulletFields") or [])
+            j = norm_job("wd", f"{tenant}:{path.rsplit('_', 1)[-1] or hid(path)}", r.get("title"), name, loc,
+                         f"{base}/en-US/{site}{path}", posted=NOW - ago * DAY)
+            if j:
+                out.append(j)
+        if len(rows) < 20:
+            break
+        time.sleep(0.5)
+    return out
+
+
 COUNTRY_CODES = {"in": "India", "us": "United States", "gb": "United Kingdom", "uk": "United Kingdom",
                  "de": "Germany", "fr": "France", "nl": "Netherlands", "ie": "Ireland", "es": "Spain", "it": "Italy",
                  "pl": "Poland", "pt": "Portugal", "se": "Sweden", "dk": "Denmark", "fi": "Finland", "no": "Norway",
@@ -765,7 +804,8 @@ BOARDS = {
     "j-adzuna": (6, board_adzuna),
 }
 COMPANY_HOURS = 3
-ATS = {"greenhouse": board_greenhouse, "lever": board_lever, "ashby": board_ashby, "smartrecruiters": board_smartrecruiters}
+ATS = {"greenhouse": board_greenhouse, "lever": board_lever, "ashby": board_ashby, "smartrecruiters": board_smartrecruiters,
+       "workday": board_workday}
 
 
 def build_jobs(state, sources):

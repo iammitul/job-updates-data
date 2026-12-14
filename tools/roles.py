@@ -172,6 +172,9 @@ REMOTE_RE = re.compile(r"\b(?:remote|anywhere|worldwide|work from home|wfh|distr
 ANYWHERE_RE = re.compile(r"^\s*(?:remote|anywhere|worldwide|global|remote[ ,-]*(?:anywhere|worldwide|global))\s*$|"
                          r"\b(?:anywhere in the world|work from anywhere|worldwide|anywhere)\b", re.I)
 APAC_RE = re.compile(r"\b(?:apac|asia|asia[- ]pacific|south asia)\b", re.I)
+OTHER_ASIA_RE = re.compile(r"\b(?:singapore|australia|sydney|melbourne|japan|tokyo|hong kong|korea|seoul|philippines|manila|"
+                           r"indonesia|jakarta|malaysia|kuala lumpur|vietnam|thailand|bangkok|china|shanghai|beijing|"
+                           r"taiwan|taipei|new zealand|auckland|dubai|uae)\b", re.I)
 
 
 def place_of(location, remote_hint=False):
@@ -192,7 +195,7 @@ def place_of(location, remote_hint=False):
         # "Georgia" alone could be the country, "America" could be Latin America; keep it simple.
         if not re.search(r"\b(?:latin america|south america|latam)\b", loc, re.I) or re.search(r"\b(?:united states|usa|us)\b", loc, re.I):
             regions.add("us")
-    if APAC_RE.search(loc):
+    if (APAC_RE.search(loc) or re.search(r"\bsouth asia\b", loc, re.I)) and not OTHER_ASIA_RE.search(loc):
         regions.add("in")
     remote = bool(remote_hint or REMOTE_RE.search(loc))
     anywhere = remote and not regions and (not loc or bool(ANYWHERE_RE.search(loc)) or loc.lower() in ("remote", "remote job"))

@@ -658,5 +658,215 @@
 "ats": "greenhouse",
 "token": "typeform",
 "name": "Typeform"
+},
+{
+"ats": "workday",
+"token": "nvidia|wd5|NVIDIAExternalCareerSite",
+"name": "NVIDIA"
+},
+{
+"ats": "workday",
+"token": "salesforce|wd12|External_Career_Site",
+"name": "Salesforce"
+},
+{
+"ats": "workday",
+"token": "adobe|wd5|external_experienced",
+"name": "Adobe"
+},
+{
+"ats": "workday",
+"token": "intel|wd1|External",
+"name": "Intel"
+},
+{
+"ats": "workday",
+"token": "walmart|wd5|WalmartExternal",
+"name": "Walmart"
+},
+{
+"ats": "workday",
+"token": "paypal|wd1|jobs",
+"name": "PayPal"
+},
+{
+"ats": "workday",
+"token": "mastercard|wd1|CorporateCareers",
+"name": "Mastercard"
+},
+{
+"ats": "workday",
+"token": "dell|wd1|External",
+"name": "Dell"
+},
+{
+"ats": "workday",
+"token": "hp|wd5|ExternalCareerSite",
+"name": "HP"
+},
+{
+"ats": "workday",
+"token": "target|wd5|targetcareers",
+"name": "Target"
+},
+{
+"ats": "workday",
+"token": "workday|wd5|Workday",
+"name": "Workday"
+},
+{
+"ats": "workday",
+"token": "autodesk|wd1|Ext",
+"name": "Autodesk"
+},
+{
+"ats": "workday",
+"token": "crowdstrike|wd5|crowdstrikecareers",
+"name": "CrowdStrike"
+},
+{
+"ats": "workday",
+"token": "accenture|wd103|AccentureCareers",
+"name": "Accenture"
+},
+{
+"ats": "workday",
+"token": "ms|wd5|External",
+"name": "Morgan Stanley"
+},
+{
+"ats": "workday",
+"token": "citi|wd5|2",
+"name": "Citi"
+},
+{
+"ats": "workday",
+"token": "qualcomm|wd5|External",
+"name": "Qualcomm"
+},
+{
+"ats": "workday",
+"token": "amd|wd1|External",
+"name": "AMD"
+},
+{
+"ats": "workday",
+"token": "thomsonreuters|wd5|External_Career_Site",
+"name": "Thomson Reuters"
+},
+{
+"ats": "workday",
+"token": "blackrock|wd1|BlackRock_Professional",
+"name": "BlackRock"
+},
+{
+"ats": "workday",
+"token": "nike|wd1|nke",
+"name": "Nike"
+},
+{
+"ats": "workday",
+"token": "unilever|wd3|Unilever_Experienced_Careers",
+"name": "Unilever"
+},
+{
+"ats": "workday",
+"token": "expedia|wd5|search",
+"name": "Expedia Group"
+},
+{
+"ats": "workday",
+"token": "ghr|wd1|Lateral-US",
+"name": "Bank of America"
+},
+{
+"ats": "workday",
+"token": "wellsfargo|wd1|WellsFargoJobs",
+"name": "Wells Fargo"
+},
+{
+"ats": "workday",
+"token": "zendesk|wd1|zendesk",
+"name": "Zendesk"
+},
+{
+"ats": "workday",
+"token": "pwc|wd3|Global_Experienced_Careers",
+"name": "PwC"
+},
+{
+"ats": "workday",
+"token": "kpmg|wd3|KPMG_Careers",
+"name": "KPMG"
+},
+{
+"ats": "workday",
+"token": "deloitte|wd1|DTTL",
+"name": "Deloitte"
+},
+{
+"ats": "workday",
+"token": "ey|wd3|EY_Careers",
+"name": "EY"
+},
+{
+"ats": "workday",
+"token": "hsbc|wd3|external",
+"name": "HSBC"
+},
+{
+"ats": "workday",
+"token": "barclays|wd3|External_Career_Site_Barclays",
+"name": "Barclays"
+},
+{
+"ats": "workday",
+"token": "cisco|wd5|Cisco_Careers",
+"name": "Cisco"
+},
+{
+"ats": "workday",
+"token": "micron|wd1|External",
+"name": "Micron"
+},
+{
+"ats": "workday",
+"token": "ibm|wd1|IBM",
+"name": "IBM"
+},
+{
+"ats": "workday",
+"token": "oracle|wd1|External",
+"name": "Oracle"
+},
+{
+"ats": "workday",
+"token": "sap|wd3|SAPCareers",
+"name": "SAP"
+},
+{
+"ats": "workday",
+"token": "siemens|wd3|Siemens",
+"name": "Siemens"
+},
+{
+"ats": "workday",
+"token": "linkedin|wd1|jobs",
+"name": "LinkedIn"
+},
+{
+"ats": "workday",
+"token": "verizon|wd12|verizon-careers",
+"name": "Verizon"
+},
+{
+"ats": "workday",
+"token": "att|wd1|ATTGeneral",
+"name": "AT&T"
+},
+{
+"ats": "workday",
+"token": "capgemini|wd3|Capgemini",
+"name": "Capgemini"
 }
 ]
