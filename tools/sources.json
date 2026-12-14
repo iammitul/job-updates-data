@@ -1,0 +1,4097 @@
+[
+ {
+  "id": "n-techcrunch-ai",
+  "name": "TechCrunch AI",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://techcrunch.com/category/artificial-intelligence/",
+  "desc": "AI business and startup news",
+  "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-verge-ai",
+  "name": "The Verge AI",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.theverge.com/ai-artificial-intelligence",
+  "desc": "AI products and policy",
+  "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-mit-ai",
+  "name": "MIT Technology Review",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.technologyreview.com/topic/artificial-intelligence/",
+  "desc": "In-depth AI reporting",
+  "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-decoder",
+  "name": "THE DECODER",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://the-decoder.com",
+  "desc": "Daily AI news",
+  "url": "https://the-decoder.com/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-aim",
+  "name": "Analytics India Magazine",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://analyticsindiamag.com",
+  "desc": "AI and data news from India",
+  "url": "https://analyticsindiamag.com/feed/",
+  "pf": [
+   "ai",
+   "data"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-simonw",
+  "name": "Simon Willison",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://simonwillison.net",
+  "desc": "Hands-on notes on LLMs and tools",
+  "url": "https://simonwillison.net/atom/everything/",
+  "pf": [
+   "ai",
+   "dev"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-importai",
+  "name": "Import AI",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://jack-clark.net",
+  "desc": "Weekly AI research newsletter",
+  "url": "https://jack-clark.net/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-interconnects",
+  "name": "Interconnects",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.interconnects.ai",
+  "desc": "Open models and post-training",
+  "url": "https://www.interconnects.ai/feed",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-oneuseful",
+  "name": "One Useful Thing",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.oneusefulthing.org",
+  "desc": "AI at work, by Ethan Mollick",
+  "url": "https://www.oneusefulthing.org/feed",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-aheadofai",
+  "name": "Ahead of AI",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://magazine.sebastianraschka.com",
+  "desc": "LLM research explained",
+  "url": "https://magazine.sebastianraschka.com/feed",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-rundown",
+  "name": "The Rundown AI",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.therundown.ai",
+  "desc": "Daily AI newsletter",
+  "url": "https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-hf",
+  "name": "Hugging Face",
+  "tab": "news",
+  "group": "AI labs",
+  "home": "https://huggingface.co/blog",
+  "desc": "Open models and tools",
+  "url": "https://huggingface.co/blog/feed.xml",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "notproduct"
+ },
+ {
+  "id": "n-pragmatic",
+  "name": "The Pragmatic Engineer",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://newsletter.pragmaticengineer.com",
+  "desc": "Big tech, startups and the tech job market",
+  "url": "https://newsletter.pragmaticengineer.com/feed",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-infoq",
+  "name": "InfoQ",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.infoq.com",
+  "desc": "Software engineering news",
+  "url": "https://feed.infoq.com/",
+  "pf": [
+   "dev",
+   "cloud",
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-newstack",
+  "name": "The New Stack",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://thenewstack.io",
+  "desc": "Cloud native and developer news",
+  "url": "https://thenewstack.io/feed/",
+  "pf": [
+   "dev",
+   "cloud",
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-github",
+  "name": "GitHub Blog",
+  "tab": "news",
+  "group": "Platforms",
+  "home": "https://github.blog",
+  "desc": "News from GitHub",
+  "url": "https://github.blog/feed/",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "notproduct"
+ },
+ {
+  "id": "n-stackoverflow",
+  "name": "Stack Overflow Blog",
+  "tab": "news",
+  "group": "Platforms",
+  "home": "https://stackoverflow.blog",
+  "desc": "Developer culture and careers",
+  "url": "https://stackoverflow.blog/feed/",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-bytebytego",
+  "name": "ByteByteGo",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://blog.bytebytego.com",
+  "desc": "System design explained",
+  "url": "https://blog.bytebytego.com/feed",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-netflix",
+  "name": "Netflix TechBlog",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://netflixtechblog.com",
+  "desc": "How Netflix builds",
+  "url": "https://netflixtechblog.com/feed",
+  "pf": [
+   "dev",
+   "data",
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-meta-eng",
+  "name": "Meta Engineering",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://engineering.fb.com",
+  "desc": "How Meta builds",
+  "url": "https://engineering.fb.com/feed/",
+  "pf": [
+   "dev",
+   "ai",
+   "cloud"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-razorpay",
+  "name": "Razorpay Engineering",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://engineering.razorpay.com",
+  "desc": "Engineering at Razorpay",
+  "url": "https://engineering.razorpay.com/feed",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-zerodha",
+  "name": "Zerodha Tech",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://zerodha.tech",
+  "desc": "Engineering at Zerodha",
+  "url": "https://zerodha.tech/index.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-flipkart",
+  "name": "Flipkart Tech",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://blog.flipkart.tech",
+  "desc": "Engineering at Flipkart",
+  "url": "https://blog.flipkart.tech/feed",
+  "pf": [
+   "dev",
+   "data"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-fowler",
+  "name": "Martin Fowler",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://martinfowler.com",
+  "desc": "Software design and architecture",
+  "url": "https://martinfowler.com/feed.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-jsweekly",
+  "name": "JavaScript Weekly",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://javascriptweekly.com",
+  "desc": "Weekly JavaScript news",
+  "url": "https://cprss.s3.amazonaws.com/javascriptweekly.com.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-nodeweekly",
+  "name": "Node Weekly",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://nodeweekly.com",
+  "desc": "Weekly Node.js news",
+  "url": "https://cprss.s3.amazonaws.com/nodeweekly.com.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-androidweekly",
+  "name": "Android Weekly",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://androidweekly.net",
+  "desc": "Weekly Android news",
+  "url": "https://androidweekly.net/rss.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-iosdevweekly",
+  "name": "iOS Dev Weekly",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://iosdevweekly.com",
+  "desc": "Weekly iOS news",
+  "url": "https://iosdevweekly.com/issues.rss",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-infoworld",
+  "name": "InfoWorld",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.infoworld.com",
+  "desc": "Developer and IT news",
+  "url": "https://www.infoworld.com/feed/",
+  "pf": [
+   "dev",
+   "cloud",
+   "data"
+  ],
+  "rg": [],
+  "on": false,
+  "strict": true
+ },
+ {
+  "id": "n-register-sw",
+  "name": "The Register",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.theregister.com",
+  "desc": "Software and IT news, with bite",
+  "url": "https://www.theregister.com/software/headlines.atom",
+  "pf": [
+   "dev",
+   "cloud",
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "strict": true
+ },
+ {
+  "id": "n-refactoring",
+  "name": "Refactoring",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://refactoring.fm",
+  "desc": "Engineering leadership",
+  "url": "https://refactoring.fm/feed",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-kdnuggets",
+  "name": "KDnuggets",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.kdnuggets.com",
+  "desc": "Data science and ML",
+  "url": "https://www.kdnuggets.com/feed",
+  "pf": [
+   "data",
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-tds",
+  "name": "Towards Data Science",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://towardsdatascience.com",
+  "desc": "Data science articles",
+  "url": "https://towardsdatascience.com/feed/",
+  "pf": [
+   "data",
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-av",
+  "name": "Analytics Vidhya",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.analyticsvidhya.com",
+  "desc": "Data science from India",
+  "url": "https://www.analyticsvidhya.com/feed/",
+  "pf": [
+   "data",
+   "ai"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-dew",
+  "name": "Data Engineering Weekly",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://www.dataengineeringweekly.com",
+  "desc": "Weekly data engineering roundup",
+  "url": "https://www.dataengineeringweekly.com/feed",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-flowingdata",
+  "name": "FlowingData",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://flowingdata.com",
+  "desc": "Data visualization",
+  "url": "https://flowingdata.com/feed",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-databricks",
+  "name": "Databricks Blog",
+  "tab": "news",
+  "group": "Platforms",
+  "home": "https://www.databricks.com/blog",
+  "desc": "Data and AI platform news",
+  "url": "https://www.databricks.com/feed",
+  "pf": [
+   "data",
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "notproduct"
+ },
+ {
+  "id": "n-rbloggers",
+  "name": "R-bloggers",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.r-bloggers.com",
+  "desc": "R news and tutorials",
+  "url": "https://www.r-bloggers.com/feed/",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-aws",
+  "name": "AWS News Blog",
+  "tab": "news",
+  "group": "Cloud providers",
+  "home": "https://aws.amazon.com/blogs/aws/",
+  "desc": "AWS announcements",
+  "url": "https://aws.amazon.com/blogs/aws/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-gcloud",
+  "name": "Google Cloud Blog",
+  "tab": "news",
+  "group": "Cloud providers",
+  "home": "https://cloud.google.com/blog",
+  "desc": "Google Cloud news",
+  "url": "https://cloudblog.withgoogle.com/rss/",
+  "pf": [
+   "cloud",
+   "ai",
+   "data"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-azure",
+  "name": "Azure Blog",
+  "tab": "news",
+  "group": "Cloud providers",
+  "home": "https://azure.microsoft.com/blog",
+  "desc": "Microsoft Azure news",
+  "url": "https://azure.microsoft.com/en-us/blog/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-cncf",
+  "name": "CNCF",
+  "tab": "news",
+  "group": "Communities",
+  "home": "https://www.cncf.io/blog",
+  "desc": "Cloud native community",
+  "url": "https://www.cncf.io/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-k8s",
+  "name": "Kubernetes Blog",
+  "tab": "news",
+  "group": "Communities",
+  "home": "https://kubernetes.io/blog",
+  "desc": "Kubernetes project news",
+  "url": "https://kubernetes.io/feed.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-infoq-devops",
+  "name": "InfoQ DevOps",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.infoq.com/devops",
+  "desc": "DevOps news",
+  "url": "https://feed.infoq.com/Devops",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-sreweekly",
+  "name": "SRE Weekly",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://sreweekly.com",
+  "desc": "Weekly reliability roundup",
+  "url": "https://sreweekly.com/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-cloudnativenow",
+  "name": "Cloud Native Now",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://cloudnativenow.com",
+  "desc": "Kubernetes and containers",
+  "url": "https://cloudnativenow.com/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-lastweekaws",
+  "name": "Last Week in AWS",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.lastweekinaws.com",
+  "desc": "AWS, with sarcasm",
+  "url": "https://www.lastweekinaws.com/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-hashicorp",
+  "name": "HashiCorp Blog",
+  "tab": "news",
+  "group": "Platforms",
+  "home": "https://www.hashicorp.com/blog",
+  "desc": "Terraform, Vault and more",
+  "url": "https://www.hashicorp.com/blog/feed.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-cloudflare",
+  "name": "Cloudflare Blog",
+  "tab": "news",
+  "group": "Platforms",
+  "home": "https://blog.cloudflare.com",
+  "desc": "Network and edge",
+  "url": "https://blog.cloudflare.com/rss/",
+  "pf": [
+   "cloud",
+   "security"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "n-platformeng",
+  "name": "PlatformEngineering.org",
+  "tab": "news",
+  "group": "Communities",
+  "home": "https://platformengineering.org",
+  "desc": "Platform engineering",
+  "url": "https://platformengineering.org/blog/rss.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-etcio",
+  "name": "ETCIO",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://cio.economictimes.indiatimes.com",
+  "desc": "Enterprise tech in India",
+  "url": "https://cio.economictimes.indiatimes.com/rss/topstories",
+  "pf": [
+   "cloud",
+   "dev",
+   "ai"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-thn",
+  "name": "The Hacker News",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://thehackernews.com",
+  "desc": "Security news",
+  "url": "https://feeds.feedburner.com/TheHackersNews",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-bleeping",
+  "name": "BleepingComputer",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.bleepingcomputer.com",
+  "desc": "Breaches, malware and fixes",
+  "url": "https://www.bleepingcomputer.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-krebs",
+  "name": "Krebs on Security",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://krebsonsecurity.com",
+  "desc": "Investigative security reporting",
+  "url": "https://krebsonsecurity.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-darkreading",
+  "name": "Dark Reading",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.darkreading.com",
+  "desc": "Enterprise security",
+  "url": "https://www.darkreading.com/rss.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-securityweek",
+  "name": "SecurityWeek",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.securityweek.com",
+  "desc": "Security industry news",
+  "url": "https://www.securityweek.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-cisa",
+  "name": "CISA Advisories",
+  "tab": "news",
+  "group": "Agencies",
+  "home": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+  "desc": "Exploited flaws and alerts",
+  "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-etciso",
+  "name": "ETCISO",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://ciso.economictimes.indiatimes.com",
+  "desc": "Security news from India",
+  "url": "https://ciso.economictimes.indiatimes.com/rss/topstories",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tldrsec",
+  "name": "tl;dr sec",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://tldrsec.com",
+  "desc": "Weekly security newsletter",
+  "url": "https://tldrsec.com/feed.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-record",
+  "name": "The Record",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://therecord.media",
+  "desc": "Cybersecurity news",
+  "url": "https://therecord.media/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-schneier",
+  "name": "Schneier on Security",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.schneier.com",
+  "desc": "Security thinking",
+  "url": "https://www.schneier.com/feed/atom/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-sans",
+  "name": "SANS ISC",
+  "tab": "news",
+  "group": "Communities",
+  "home": "https://isc.sans.edu",
+  "desc": "Daily threat diaries",
+  "url": "https://isc.sans.edu/rssfeed_full.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-infosecmag",
+  "name": "Infosecurity Magazine",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.infosecurity-magazine.com",
+  "desc": "Security news",
+  "url": "https://www.infosecurity-magazine.com/rss/news/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-portswigger",
+  "name": "PortSwigger Research",
+  "tab": "news",
+  "group": "Research",
+  "home": "https://portswigger.net/research",
+  "desc": "Web security research",
+  "url": "https://portswigger.net/research/rss",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-projectzero",
+  "name": "Project Zero",
+  "tab": "news",
+  "group": "Research",
+  "home": "https://googleprojectzero.blogspot.com",
+  "desc": "Google's vulnerability research",
+  "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-csoonline",
+  "name": "CSO Online",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.csoonline.com",
+  "desc": "Security leadership",
+  "url": "https://www.csoonline.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-lenny",
+  "name": "Lenny's Newsletter",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.lennysnewsletter.com",
+  "desc": "Product, growth and careers",
+  "url": "https://www.lennysnewsletter.com/feed",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-svpg",
+  "name": "SVPG",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.svpg.com",
+  "desc": "Product leadership by Marty Cagan",
+  "url": "https://www.svpg.com/feed/",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-producttalk",
+  "name": "Product Talk",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.producttalk.org",
+  "desc": "Continuous discovery by Teresa Torres",
+  "url": "https://www.producttalk.org/feed/",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-productcompass",
+  "name": "The Product Compass",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.productcompass.pm",
+  "desc": "Product management, practical",
+  "url": "https://www.productcompass.pm/feed",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-aakash",
+  "name": "Aakash Gupta",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.news.aakashg.com",
+  "desc": "Product growth newsletter",
+  "url": "https://www.news.aakashg.com/feed",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-pichler",
+  "name": "Roman Pichler",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.romanpichler.com",
+  "desc": "Product strategy",
+  "url": "https://www.romanpichler.com/feed/",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-productcoalition",
+  "name": "Product Coalition",
+  "tab": "news",
+  "group": "Communities",
+  "home": "https://productcoalition.com",
+  "desc": "Community product writing",
+  "url": "https://productcoalition.com/feed",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-elenaverna",
+  "name": "Elena Verna",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.elenaverna.com",
+  "desc": "Growth and product-led growth",
+  "url": "https://www.elenaverna.com/feed",
+  "pf": [
+   "product",
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-intercom",
+  "name": "Intercom Blog",
+  "tab": "news",
+  "group": "Platforms",
+  "home": "https://www.intercom.com/blog",
+  "desc": "Product and customer service",
+  "url": "https://www.intercom.com/blog/feed/",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "filter": "notproduct"
+ },
+ {
+  "id": "n-smashing",
+  "name": "Smashing Magazine",
+  "tab": "news",
+  "group": "Magazines",
+  "home": "https://www.smashingmagazine.com",
+  "desc": "Web design and UX",
+  "url": "https://www.smashingmagazine.com/feed/",
+  "pf": [
+   "design",
+   "dev"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-uxcollective",
+  "name": "UX Collective",
+  "tab": "news",
+  "group": "Magazines",
+  "home": "https://uxdesign.cc",
+  "desc": "UX writing from designers",
+  "url": "https://uxdesign.cc/feed",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-nngroup",
+  "name": "Nielsen Norman Group",
+  "tab": "news",
+  "group": "Research",
+  "home": "https://www.nngroup.com",
+  "desc": "UX research and guidelines",
+  "url": "https://www.nngroup.com/feed/rss/",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-uxplanet",
+  "name": "UX Planet",
+  "tab": "news",
+  "group": "Magazines",
+  "home": "https://uxplanet.org",
+  "desc": "UX and UI articles",
+  "url": "https://uxplanet.org/feed",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-sidebar",
+  "name": "Sidebar",
+  "tab": "news",
+  "group": "Curated",
+  "home": "https://sidebar.io",
+  "desc": "Five design links a day",
+  "url": "https://sidebar.io/feed.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-csstricks",
+  "name": "CSS-Tricks",
+  "tab": "news",
+  "group": "Magazines",
+  "home": "https://css-tricks.com",
+  "desc": "CSS and front-end",
+  "url": "https://css-tricks.com/feed/",
+  "pf": [
+   "design",
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-fastco-design",
+  "name": "Fast Company Design",
+  "tab": "news",
+  "group": "Magazines",
+  "home": "https://www.fastcompany.com/co-design",
+  "desc": "Design business stories",
+  "url": "https://www.fastcompany.com/co-design/rss",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-creativebloq",
+  "name": "Creative Bloq",
+  "tab": "news",
+  "group": "Magazines",
+  "home": "https://www.creativebloq.com",
+  "desc": "Graphic design and tools",
+  "url": "https://www.creativebloq.com/feeds.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "strict": true
+ },
+ {
+  "id": "n-dsc",
+  "name": "Design Systems Collective",
+  "tab": "news",
+  "group": "Communities",
+  "home": "https://www.designsystemscollective.com",
+  "desc": "Design systems",
+  "url": "https://www.designsystemscollective.com/feed",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-codrops",
+  "name": "Codrops",
+  "tab": "news",
+  "group": "Magazines",
+  "home": "https://tympanus.net/codrops",
+  "desc": "Creative front-end",
+  "url": "https://tympanus.net/codrops/feed/",
+  "pf": [
+   "design",
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-bradfrost",
+  "name": "Brad Frost",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://bradfrost.com",
+  "desc": "Design systems thinking",
+  "url": "https://bradfrost.com/feed/",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-wdd",
+  "name": "Web Designer Depot",
+  "tab": "news",
+  "group": "Magazines",
+  "home": "https://webdesignerdepot.com",
+  "desc": "Web design news",
+  "url": "https://webdesignerdepot.com/feed/",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-sej",
+  "name": "Search Engine Journal",
+  "tab": "news",
+  "group": "Search and SEO",
+  "home": "https://www.searchenginejournal.com",
+  "desc": "SEO, PPC and AI search",
+  "url": "https://www.searchenginejournal.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-ser",
+  "name": "Search Engine Roundtable",
+  "tab": "news",
+  "group": "Search and SEO",
+  "home": "https://www.seroundtable.com",
+  "desc": "Daily search news",
+  "url": "http://feeds.seroundtable.com/SearchEngineRoundtable1",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-martech",
+  "name": "MarTech",
+  "tab": "news",
+  "group": "Marketing news",
+  "home": "https://martech.org",
+  "desc": "Marketing technology",
+  "url": "https://martech.org/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-marketingdive",
+  "name": "Marketing Dive",
+  "tab": "news",
+  "group": "Marketing news",
+  "home": "https://www.marketingdive.com",
+  "desc": "Brand and campaign news",
+  "url": "https://www.marketingdive.com/feeds/news/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-smt",
+  "name": "Social Media Today",
+  "tab": "news",
+  "group": "Social",
+  "home": "https://www.socialmediatoday.com",
+  "desc": "Platform updates for marketers",
+  "url": "https://www.socialmediatoday.com/feeds/news/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-digiday",
+  "name": "Digiday",
+  "tab": "news",
+  "group": "Marketing news",
+  "home": "https://digiday.com",
+  "desc": "Media and advertising",
+  "url": "https://digiday.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-brandequity",
+  "name": "ETBrandEquity",
+  "tab": "news",
+  "group": "Marketing news",
+  "home": "https://brandequity.economictimes.indiatimes.com",
+  "desc": "Marketing in India",
+  "url": "https://brandequity.economictimes.indiatimes.com/rss/topstories",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-adweek",
+  "name": "Adweek",
+  "tab": "news",
+  "group": "Marketing news",
+  "home": "https://www.adweek.com",
+  "desc": "Advertising news",
+  "url": "https://www.adweek.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-ahrefs",
+  "name": "Ahrefs Blog",
+  "tab": "news",
+  "group": "Search and SEO",
+  "home": "https://ahrefs.com/blog",
+  "desc": "SEO studies and guides",
+  "url": "https://ahrefs.com/blog/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-moz",
+  "name": "Moz Blog",
+  "tab": "news",
+  "group": "Search and SEO",
+  "home": "https://moz.com/blog",
+  "desc": "SEO research",
+  "url": "https://moz.com/feeds/blog.rss",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-hubspot",
+  "name": "HubSpot Marketing Blog",
+  "tab": "news",
+  "group": "Marketing news",
+  "home": "https://blog.hubspot.com/marketing",
+  "desc": "Inbound marketing",
+  "url": "https://blog.hubspot.com/marketing/rss.xml",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-ppcland",
+  "name": "PPC Land",
+  "tab": "news",
+  "group": "Ads",
+  "home": "https://ppc.land",
+  "desc": "Paid ads news",
+  "url": "https://ppc.land/rss/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "perDay": 3,
+  "strict": true
+ },
+ {
+  "id": "n-cfodive",
+  "name": "CFO Dive",
+  "tab": "news",
+  "group": "Finance news",
+  "home": "https://www.cfodive.com",
+  "desc": "News for finance leaders",
+  "url": "https://www.cfodive.com/feeds/news/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-cpapa",
+  "name": "CPA Practice Advisor",
+  "tab": "news",
+  "group": "Accounting",
+  "home": "https://www.cpapracticeadvisor.com",
+  "desc": "Accounting and tax practice",
+  "url": "https://www.cpapracticeadvisor.com/feed",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-accountancyage",
+  "name": "Accountancy Age",
+  "tab": "news",
+  "group": "Accounting",
+  "home": "https://www.accountancyage.com",
+  "desc": "UK accountancy news",
+  "url": "https://www.accountancyage.com/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-taxguru",
+  "name": "TaxGuru",
+  "tab": "news",
+  "group": "Accounting",
+  "home": "https://taxguru.in",
+  "desc": "Tax and CA updates for India",
+  "url": "https://taxguru.in/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none",
+  "perDay": 3
+ },
+ {
+  "id": "n-etbfsi",
+  "name": "ETBFSI",
+  "tab": "news",
+  "group": "Finance news",
+  "home": "https://bfsi.economictimes.indiatimes.com",
+  "desc": "Banking and fintech in India",
+  "url": "https://bfsi.economictimes.indiatimes.com/rss/topstories",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-finextra",
+  "name": "Finextra",
+  "tab": "news",
+  "group": "Fintech",
+  "home": "https://www.finextra.com",
+  "desc": "Fintech news",
+  "url": "https://www.finextra.com/rss/headlines.aspx",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "perDay": 3
+ },
+ {
+  "id": "n-fintechtimes",
+  "name": "The Fintech Times",
+  "tab": "news",
+  "group": "Fintech",
+  "home": "https://thefintechtimes.com",
+  "desc": "Fintech stories",
+  "url": "https://thefintechtimes.com/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-mintmoney",
+  "name": "Mint Money",
+  "tab": "news",
+  "group": "Finance news",
+  "home": "https://www.livemint.com/money",
+  "desc": "Money news from India",
+  "url": "https://www.livemint.com/rss/money",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-hrdive",
+  "name": "HR Dive",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://www.hrdive.com",
+  "desc": "HR news and policy",
+  "url": "https://www.hrdive.com/feeds/news/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-hrmorning",
+  "name": "HR Morning",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://www.hrmorning.com",
+  "desc": "HR compliance and practice",
+  "url": "https://www.hrmorning.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-ere",
+  "name": "ERE",
+  "tab": "news",
+  "group": "Recruiting",
+  "home": "https://www.ere.net",
+  "desc": "Recruiting and talent acquisition",
+  "url": "https://www.ere.net/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-bersin",
+  "name": "Josh Bersin",
+  "tab": "news",
+  "group": "Analysts",
+  "home": "https://joshbersin.com",
+  "desc": "HR technology and workforce",
+  "url": "https://joshbersin.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-hrgrapevine",
+  "name": "HR Grapevine",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://www.hrgrapevine.com",
+  "desc": "HR news from the UK",
+  "url": "https://www.hrgrapevine.com/rss",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-ethrworld",
+  "name": "ETHRWorld",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://hr.economictimes.indiatimes.com",
+  "desc": "HR and hiring in India",
+  "url": "https://hr.economictimes.indiatimes.com/rss/topstories",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-hrkatha",
+  "name": "HR Katha",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://www.hrkatha.com",
+  "desc": "HR news from India",
+  "url": "https://www.hrkatha.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none",
+  "perDay": 3
+ },
+ {
+  "id": "n-workology",
+  "name": "Workology",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://workology.com",
+  "desc": "HR and recruiting practice",
+  "url": "https://workology.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-tc-layoffs",
+  "name": "TechCrunch Layoffs",
+  "tab": "news",
+  "group": "Job market",
+  "home": "https://techcrunch.com/tag/layoffs/",
+  "desc": "Layoffs in tech",
+  "url": "https://techcrunch.com/tag/layoffs/feed/",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true,
+  "career": true,
+  "require": "."
+ },
+ {
+  "id": "n-ettech",
+  "name": "ET Tech",
+  "tab": "news",
+  "group": "Job market",
+  "home": "https://economictimes.indiatimes.com/tech",
+  "desc": "Tech hiring and layoffs in India",
+  "url": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-inc42",
+  "name": "Inc42",
+  "tab": "news",
+  "group": "Job market",
+  "home": "https://inc42.com",
+  "desc": "Startup jobs news in India",
+  "url": "https://inc42.com/feed/",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-yourstory",
+  "name": "YourStory",
+  "tab": "news",
+  "group": "Job market",
+  "home": "https://yourstory.com",
+  "desc": "Startup news in India",
+  "url": "https://yourstory.com/feed",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "career": true
+ },
+ {
+  "id": "n-etjobs",
+  "name": "ET Jobs",
+  "tab": "news",
+  "group": "Job market",
+  "home": "https://economictimes.indiatimes.com/jobs",
+  "desc": "Jobs and careers in India",
+  "url": "https://economictimes.indiatimes.com/jobs/rssfeeds/107115.cms",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-guardian-work",
+  "name": "Guardian Work & careers",
+  "tab": "news",
+  "group": "Job market",
+  "home": "https://www.theguardian.com/money/work-and-careers",
+  "desc": "Work and careers in the UK",
+  "url": "https://www.theguardian.com/money/work-and-careers/rss",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-sifted",
+  "name": "Sifted",
+  "tab": "news",
+  "group": "Job market",
+  "home": "https://sifted.eu",
+  "desc": "European startups",
+  "url": "https://sifted.eu/feed",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu",
+   "uk"
+  ],
+  "on": false,
+  "career": true
+ },
+ {
+  "id": "n-cnbc-work",
+  "name": "CNBC",
+  "tab": "news",
+  "group": "Job market",
+  "home": "https://www.cnbc.com",
+  "desc": "US business news",
+  "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false,
+  "career": true
+ },
+ {
+  "id": "n-bi",
+  "name": "Business Insider",
+  "tab": "news",
+  "group": "Job market",
+  "home": "https://www.businessinsider.com",
+  "desc": "US careers and companies",
+  "url": "https://feeds.businessinsider.com/custom/all",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false,
+  "career": true
+ },
+ {
+  "id": "t-chatgpt",
+  "name": "ChatGPT release notes",
+  "tab": "tools",
+  "group": "AI assistants",
+  "home": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+  "desc": "What changed in ChatGPT",
+  "url": "https://openai.com/products/release-notes/rss.xml",
+  "pf": [
+   "ai",
+   "product",
+   "marketing"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-openai",
+  "name": "OpenAI",
+  "tab": "tools",
+  "group": "AI labs",
+  "home": "https://openai.com/news",
+  "desc": "Model and product launches",
+  "url": "https://openai.com/news/rss.xml",
+  "pf": [
+   "ai",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-anthropic",
+  "name": "Anthropic",
+  "tab": "tools",
+  "group": "AI labs",
+  "home": "https://www.anthropic.com/news",
+  "desc": "Claude launches",
+  "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+  "pf": [
+   "ai",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-googleai",
+  "name": "Google AI",
+  "tab": "tools",
+  "group": "AI labs",
+  "home": "https://blog.google/technology/ai/",
+  "desc": "Gemini and Google AI launches",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-mistral",
+  "name": "Mistral AI",
+  "tab": "tools",
+  "group": "AI labs",
+  "home": "https://mistral.ai/news",
+  "desc": "Mistral launches",
+  "url": "https://mistral.ai/news/rss",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-cursor",
+  "name": "Cursor",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://cursor.com/changelog",
+  "desc": "AI code editor updates",
+  "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml",
+  "pf": [
+   "ai",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-ollama",
+  "name": "Ollama",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://ollama.com/blog",
+  "desc": "Run models locally",
+  "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_ollama.xml",
+  "pf": [
+   "ai",
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-producthunt",
+  "name": "Product Hunt",
+  "tab": "tools",
+  "group": "New launches",
+  "home": "https://www.producthunt.com",
+  "desc": "Today's new products",
+  "url": "https://www.producthunt.com/feed",
+  "pf": [
+   "ai",
+   "dev",
+   "product",
+   "design",
+   "marketing",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "perDay": 5
+ },
+ {
+  "id": "t-showhn",
+  "name": "Show HN",
+  "tab": "tools",
+  "group": "New launches",
+  "home": "https://news.ycombinator.com/show",
+  "desc": "Projects developers love",
+  "url": "https://hnrss.org/show?points=50",
+  "pf": [
+   "dev",
+   "ai",
+   "data",
+   "security",
+   "cloud"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "t-ghchangelog",
+  "name": "GitHub Changelog",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://github.blog/changelog/",
+  "desc": "New in GitHub",
+  "url": "https://github.blog/changelog/feed/",
+  "pf": [
+   "dev",
+   "cloud",
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "perDay": 3
+ },
+ {
+  "id": "t-vscode",
+  "name": "VS Code",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://code.visualstudio.com/updates",
+  "desc": "Editor releases",
+  "url": "https://code.visualstudio.com/feed.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-jetbrains",
+  "name": "JetBrains",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://blog.jetbrains.com",
+  "desc": "IDE and Kotlin releases",
+  "url": "https://blog.jetbrains.com/feed/",
+  "pf": [
+   "dev",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-androiddev",
+  "name": "Android Developers",
+  "tab": "tools",
+  "group": "Platforms",
+  "home": "https://android-developers.googleblog.com",
+  "desc": "Android SDK and tools",
+  "url": "https://android-developers.googleblog.com/feeds/posts/default",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-appledev",
+  "name": "Apple Developer News",
+  "tab": "tools",
+  "group": "Platforms",
+  "home": "https://developer.apple.com/news/",
+  "desc": "iOS SDK and App Store changes",
+  "url": "https://developer.apple.com/news/rss/news.rss",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-python",
+  "name": "Python Insider",
+  "tab": "tools",
+  "group": "Languages",
+  "home": "https://blog.python.org",
+  "desc": "Python releases",
+  "url": "https://blog.python.org/feeds/posts/default",
+  "pf": [
+   "dev",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-node",
+  "name": "Node.js",
+  "tab": "tools",
+  "group": "Languages",
+  "home": "https://nodejs.org/en/blog",
+  "desc": "Node.js releases",
+  "url": "https://nodejs.org/en/feed/blog.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "skip": "alpha|nightly|\\(Current\\)"
+ },
+ {
+  "id": "t-typescript",
+  "name": "TypeScript",
+  "tab": "tools",
+  "group": "Languages",
+  "home": "https://devblogs.microsoft.com/typescript/",
+  "desc": "TypeScript releases",
+  "url": "https://devblogs.microsoft.com/typescript/feed/",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-react",
+  "name": "React",
+  "tab": "tools",
+  "group": "Frameworks",
+  "home": "https://react.dev/blog",
+  "desc": "React releases",
+  "url": "https://react.dev/rss.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-nextjs",
+  "name": "Next.js",
+  "tab": "tools",
+  "group": "Frameworks",
+  "home": "https://nextjs.org/blog",
+  "desc": "Next.js releases",
+  "url": "https://nextjs.org/feed.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-kotlin",
+  "name": "Kotlin Blog",
+  "tab": "tools",
+  "group": "Languages",
+  "home": "https://blog.jetbrains.com/kotlin/",
+  "desc": "Kotlin releases",
+  "url": "https://blog.jetbrains.com/kotlin/feed/",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-rust",
+  "name": "Rust Blog",
+  "tab": "tools",
+  "group": "Languages",
+  "home": "https://blog.rust-lang.org",
+  "desc": "Rust releases",
+  "url": "https://blog.rust-lang.org/feed.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-go",
+  "name": "Go Blog",
+  "tab": "tools",
+  "group": "Languages",
+  "home": "https://go.dev/blog",
+  "desc": "Go releases",
+  "url": "https://go.dev/blog/feed.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-dotnet",
+  "name": ".NET Blog",
+  "tab": "tools",
+  "group": "Languages",
+  "home": "https://devblogs.microsoft.com/dotnet/",
+  "desc": ".NET releases",
+  "url": "https://devblogs.microsoft.com/dotnet/feed/",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-chromedev",
+  "name": "Chrome for Developers",
+  "tab": "tools",
+  "group": "Platforms",
+  "home": "https://developer.chrome.com/blog",
+  "desc": "New in Chrome",
+  "url": "https://developer.chrome.com/static/blog/feed.xml",
+  "pf": [
+   "dev",
+   "design"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "t-supabase",
+  "name": "Supabase",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://supabase.com/blog",
+  "desc": "Postgres platform updates",
+  "url": "https://supabase.com/rss.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-vercel",
+  "name": "Vercel",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://vercel.com/changelog",
+  "desc": "Vercel changelog",
+  "url": "https://vercel.com/atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "perDay": 3
+ },
+ {
+  "id": "t-postman",
+  "name": "Postman",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://blog.postman.com",
+  "desc": "API platform updates",
+  "url": "https://blog.postman.com/feed/",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-databricks",
+  "name": "Databricks",
+  "tab": "tools",
+  "group": "Data platforms",
+  "home": "https://www.databricks.com/blog",
+  "desc": "Databricks launches",
+  "url": "https://www.databricks.com/feed",
+  "pf": [
+   "data",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-snowflake",
+  "name": "Snowflake",
+  "tab": "tools",
+  "group": "Data platforms",
+  "home": "https://www.snowflake.com/blog",
+  "desc": "Snowflake launches",
+  "url": "https://www.snowflake.com/feed/",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-dbt",
+  "name": "dbt Labs",
+  "tab": "tools",
+  "group": "Data platforms",
+  "home": "https://www.getdbt.com/blog",
+  "desc": "dbt releases",
+  "url": "https://www.getdbt.com/blog/rss.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-powerbi",
+  "name": "Power BI",
+  "tab": "tools",
+  "group": "BI and analytics",
+  "home": "https://powerbi.microsoft.com/blog",
+  "desc": "Power BI updates",
+  "url": "https://powerbi.microsoft.com/en-us/blog/feed/",
+  "pf": [
+   "data",
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-fabric",
+  "name": "Microsoft Fabric",
+  "tab": "tools",
+  "group": "Data platforms",
+  "home": "https://blog.fabric.microsoft.com",
+  "desc": "Fabric updates",
+  "url": "https://blog.fabric.microsoft.com/en-us/blog/feed/",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-bigquery",
+  "name": "BigQuery release notes",
+  "tab": "tools",
+  "group": "Data platforms",
+  "home": "https://cloud.google.com/bigquery/docs/release-notes",
+  "desc": "BigQuery changes",
+  "url": "https://cloud.google.com/feeds/bigquery-release-notes.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-looker",
+  "name": "Looker release notes",
+  "tab": "tools",
+  "group": "BI and analytics",
+  "home": "https://cloud.google.com/looker/docs/release-notes",
+  "desc": "Looker changes",
+  "url": "https://cloud.google.com/feeds/looker-release-notes.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-duckdb",
+  "name": "DuckDB",
+  "tab": "tools",
+  "group": "Data platforms",
+  "home": "https://duckdb.org/news",
+  "desc": "DuckDB releases",
+  "url": "https://duckdb.org/feed.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-pandas",
+  "name": "pandas releases",
+  "tab": "tools",
+  "group": "Libraries",
+  "home": "https://pandas.pydata.org",
+  "desc": "New pandas versions",
+  "url": "https://github.com/pandas-dev/pandas/releases.atom",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "skip": "rc\\d|dev"
+ },
+ {
+  "id": "t-excel",
+  "name": "Microsoft Excel",
+  "tab": "tools",
+  "group": "Spreadsheets",
+  "home": "https://techcommunity.microsoft.com/category/excel/blog/excelblog",
+  "desc": "New in Excel",
+  "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=excelblog",
+  "pf": [
+   "finance",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-awsnew",
+  "name": "AWS What's New",
+  "tab": "tools",
+  "group": "Cloud providers",
+  "home": "https://aws.amazon.com/new/",
+  "desc": "Every AWS launch",
+  "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "perDay": 3
+ },
+ {
+  "id": "t-azureupdates",
+  "name": "Azure Updates",
+  "tab": "tools",
+  "group": "Cloud providers",
+  "home": "https://azure.microsoft.com/updates/",
+  "desc": "Azure launches and retirements",
+  "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "perDay": 3
+ },
+ {
+  "id": "t-gcpnotes",
+  "name": "Google Cloud release notes",
+  "tab": "tools",
+  "group": "Cloud providers",
+  "home": "https://cloud.google.com/release-notes",
+  "desc": "Google Cloud changes",
+  "url": "https://cloud.google.com/feeds/gcp-release-notes.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-k8s",
+  "name": "Kubernetes releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://kubernetes.io/releases/",
+  "desc": "New Kubernetes versions",
+  "url": "https://github.com/kubernetes/kubernetes/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "skip": "-(rc|alpha|beta)"
+ },
+ {
+  "id": "t-terraform",
+  "name": "Terraform releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://developer.hashicorp.com/terraform",
+  "desc": "New Terraform versions",
+  "url": "https://github.com/hashicorp/terraform/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "skip": "-(rc|alpha|beta)"
+ },
+ {
+  "id": "t-helm",
+  "name": "Helm releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://helm.sh",
+  "desc": "New Helm versions",
+  "url": "https://github.com/helm/helm/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "skip": "-(rc|alpha|beta)"
+ },
+ {
+  "id": "t-argocd",
+  "name": "Argo CD releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://argo-cd.readthedocs.io",
+  "desc": "New Argo CD versions",
+  "url": "https://github.com/argoproj/argo-cd/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "skip": "-(rc|alpha|beta)"
+ },
+ {
+  "id": "t-docker",
+  "name": "Docker",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://www.docker.com/blog/",
+  "desc": "Docker launches",
+  "url": "https://www.docker.com/feed/",
+  "pf": [
+   "cloud",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-grafana",
+  "name": "Grafana",
+  "tab": "tools",
+  "group": "Observability",
+  "home": "https://grafana.com/blog/",
+  "desc": "Grafana launches",
+  "url": "https://grafana.com/blog/index.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-datadog",
+  "name": "Datadog",
+  "tab": "tools",
+  "group": "Observability",
+  "home": "https://www.datadoghq.com/blog/",
+  "desc": "Datadog launches",
+  "url": "https://www.datadoghq.com/blog/index.xml",
+  "pf": [
+   "cloud",
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-burp",
+  "name": "Burp Suite",
+  "tab": "tools",
+  "group": "Security tools",
+  "home": "https://portswigger.net/burp/releases",
+  "desc": "Burp Suite releases",
+  "url": "https://portswigger.net/burp/releases/rss",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-kali",
+  "name": "Kali Linux",
+  "tab": "tools",
+  "group": "Security tools",
+  "home": "https://www.kali.org/blog/",
+  "desc": "Kali releases",
+  "url": "https://www.kali.org/rss.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-metasploit",
+  "name": "Metasploit",
+  "tab": "tools",
+  "group": "Security tools",
+  "home": "https://www.rapid7.com/blog/tag/metasploit/",
+  "desc": "New Metasploit modules",
+  "url": "https://www.rapid7.com/blog/tag/metasploit/rss/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-mssecurity",
+  "name": "Microsoft Security",
+  "tab": "tools",
+  "group": "Security platforms",
+  "home": "https://www.microsoft.com/security/blog",
+  "desc": "Defender, Sentinel and Entra",
+  "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-snyk",
+  "name": "Snyk",
+  "tab": "tools",
+  "group": "Security tools",
+  "home": "https://snyk.io/blog",
+  "desc": "Developer security",
+  "url": "https://snyk.io/blog/feed/",
+  "pf": [
+   "security",
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-tenable",
+  "name": "Tenable",
+  "tab": "tools",
+  "group": "Security tools",
+  "home": "https://www.tenable.com/blog",
+  "desc": "Exposure management",
+  "url": "https://www.tenable.com/blog/feed",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "t-ghidra",
+  "name": "Ghidra releases",
+  "tab": "tools",
+  "group": "Security tools",
+  "home": "https://ghidra-sre.org",
+  "desc": "Reverse engineering tool",
+  "url": "https://github.com/NationalSecurityAgency/ghidra/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-wazuh",
+  "name": "Wazuh releases",
+  "tab": "tools",
+  "group": "Security tools",
+  "home": "https://wazuh.com",
+  "desc": "Open source SIEM",
+  "url": "https://github.com/wazuh/wazuh/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "skip": "rc|RC|alpha|beta"
+ },
+ {
+  "id": "t-notion",
+  "name": "Notion",
+  "tab": "tools",
+  "group": "Product tools",
+  "home": "https://www.notion.com/releases",
+  "desc": "Notion releases",
+  "url": "https://www.notion.com/releases/rss.xml",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-linear",
+  "name": "Linear",
+  "tab": "tools",
+  "group": "Product tools",
+  "home": "https://linear.app/changelog",
+  "desc": "Linear changelog",
+  "url": "https://linear.app/rss/changelog.xml",
+  "pf": [
+   "product",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-posthog",
+  "name": "PostHog",
+  "tab": "tools",
+  "group": "Product tools",
+  "home": "https://posthog.com/blog",
+  "desc": "Product analytics",
+  "url": "https://posthog.com/rss.xml",
+  "pf": [
+   "product",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-figma",
+  "name": "Figma",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://www.figma.com/blog/",
+  "desc": "Figma news and launches",
+  "url": "https://www.figma.com/blog/feed/atom.xml",
+  "pf": [
+   "design",
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-figmanotes",
+  "name": "Figma release notes",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://www.figma.com/release-notes/",
+  "desc": "What changed in Figma",
+  "url": "https://www.figma.com/release-notes/feed/atom.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-webflow",
+  "name": "Webflow",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://webflow.com/blog",
+  "desc": "Webflow launches",
+  "url": "https://webflow.com/blog/rss.xml",
+  "pf": [
+   "design",
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-spline",
+  "name": "Spline",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://spline.design",
+  "desc": "3D design tool",
+  "url": "https://spline.design/blog/rss.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-googleads",
+  "name": "Google Ads & Commerce",
+  "tab": "tools",
+  "group": "Ad platforms",
+  "home": "https://blog.google/products/ads-commerce/",
+  "desc": "Google Ads launches",
+  "url": "https://blog.google/products/ads-commerce/rss/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-searchcentral",
+  "name": "Google Search Central",
+  "tab": "tools",
+  "group": "Search",
+  "home": "https://developers.google.com/search/blog",
+  "desc": "Search changes for site owners",
+  "url": "https://developers.google.com/search/blog/feed.xml",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-gmp",
+  "name": "Google Marketing Platform",
+  "tab": "tools",
+  "group": "Analytics",
+  "home": "https://blog.google/products/marketingplatform/",
+  "desc": "GA4 and marketing tools",
+  "url": "https://blog.google/products/marketingplatform/rss/",
+  "pf": [
+   "marketing",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-youtube",
+  "name": "YouTube Official Blog",
+  "tab": "tools",
+  "group": "Social platforms",
+  "home": "https://blog.youtube",
+  "desc": "YouTube features for creators",
+  "url": "https://blog.youtube/rss/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-meta",
+  "name": "Meta Newsroom",
+  "tab": "tools",
+  "group": "Social platforms",
+  "home": "https://about.fb.com/news/",
+  "desc": "Facebook, Instagram and WhatsApp launches",
+  "url": "https://about.fb.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-semrush",
+  "name": "Semrush News",
+  "tab": "tools",
+  "group": "SEO tools",
+  "home": "https://www.semrush.com/news/",
+  "desc": "Semrush launches",
+  "url": "https://www.semrush.com/news/rss/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-yoast",
+  "name": "Yoast",
+  "tab": "tools",
+  "group": "SEO tools",
+  "home": "https://yoast.com/blog/",
+  "desc": "Yoast SEO releases",
+  "url": "https://yoast.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-buffer",
+  "name": "Buffer",
+  "tab": "tools",
+  "group": "Social tools",
+  "home": "https://buffer.com/resources",
+  "desc": "Social media tools",
+  "url": "https://buffer.com/resources/rss/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "t-xero",
+  "name": "Xero",
+  "tab": "tools",
+  "group": "Accounting software",
+  "home": "https://www.xero.com/blog/",
+  "desc": "Xero updates",
+  "url": "https://www.xero.com/blog/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-zohobooks",
+  "name": "Zoho Books",
+  "tab": "tools",
+  "group": "Accounting software",
+  "home": "https://www.zoho.com/books/blog/",
+  "desc": "Zoho Books updates",
+  "url": "https://www.zoho.com/books/blog/feed",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-tally",
+  "name": "TallyPrime",
+  "tab": "tools",
+  "group": "Accounting software",
+  "home": "https://tallysolutions.com/blog/",
+  "desc": "Tally updates for India",
+  "url": "https://tallysolutions.com/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-stripe",
+  "name": "Stripe",
+  "tab": "tools",
+  "group": "Payments",
+  "home": "https://stripe.com/blog",
+  "desc": "Stripe launches",
+  "url": "https://stripe.com/blog/feed.rss",
+  "pf": [
+   "finance",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-deel",
+  "name": "Deel",
+  "tab": "tools",
+  "group": "HR software",
+  "home": "https://www.deel.com/blog/",
+  "desc": "Global payroll and hiring",
+  "url": "https://www.deel.com/blog/rss.xml",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-keka",
+  "name": "Keka",
+  "tab": "tools",
+  "group": "HR software",
+  "home": "https://www.keka.com/blog",
+  "desc": "HR software from India",
+  "url": "https://www.keka.com/feed",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-zoho",
+  "name": "Zoho",
+  "tab": "tools",
+  "group": "Business software",
+  "home": "https://www.zoho.com/blog/",
+  "desc": "Zoho launches",
+  "url": "https://www.zoho.com/blog/feed",
+  "pf": [
+   "hr",
+   "finance",
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "filter": "product"
+ },
+ {
+  "id": "l-classcentral",
+  "name": "Class Central",
+  "tab": "learn",
+  "group": "Course news",
+  "home": "https://www.classcentral.com/report/",
+  "desc": "Free and new online courses",
+  "url": "https://www.classcentral.com/report/feed/",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-coursera",
+  "name": "Coursera Blog",
+  "tab": "learn",
+  "group": "Course news",
+  "home": "https://blog.coursera.org",
+  "desc": "New Coursera courses and certificates",
+  "url": "https://blog.coursera.org/feed/",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-growgoogle",
+  "name": "Grow with Google",
+  "tab": "learn",
+  "group": "Course news",
+  "home": "https://grow.google",
+  "desc": "Google career certificates",
+  "url": "https://blog.google/outreach-initiatives/grow-with-google/rss/",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "l-futurelearn",
+  "name": "FutureLearn",
+  "tab": "learn",
+  "group": "Course news",
+  "home": "https://www.futurelearn.com",
+  "desc": "Online courses from UK universities",
+  "url": "https://www.futurelearn.com/info/feed",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false
+ },
+ {
+  "id": "l-freecodecamp",
+  "name": "freeCodeCamp",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.freecodecamp.org/news/",
+  "desc": "Free tutorials and full courses",
+  "url": "https://www.freecodecamp.org/news/rss/",
+  "pf": [
+   "dev",
+   "ai",
+   "data",
+   "cloud",
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-fcc-yt",
+  "name": "freeCodeCamp on YouTube",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.youtube.com/@freecodecamp",
+  "desc": "Free full-length courses",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8butISFwT-Wl7EV0hUK0BQ",
+  "pf": [
+   "dev",
+   "ai",
+   "data",
+   "cloud",
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-simplilearn-yt",
+  "name": "Simplilearn on YouTube",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.youtube.com/@SimplilearnOfficial",
+  "desc": "Full courses and roadmaps",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsvqVGtbbyHaMoevxPAq9Fg",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "free": true,
+  "require": "full course|course|tutorial|roadmap|for beginners|interview|certification|explained|crash course"
+ },
+ {
+  "id": "l-greatlearning-yt",
+  "name": "Great Learning on YouTube",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.youtube.com/@GreatLearningOfficial",
+  "desc": "Free courses",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCObs0kLIrDjX2LLSybqNaEA",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "free": true
+ },
+ {
+  "id": "l-edureka-yt",
+  "name": "edureka! on YouTube",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.youtube.com/@edurekaIN",
+  "desc": "Tutorials and explainers",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkw4JCwteGrDHIsyIIKo4tQ",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "free": true
+ },
+ {
+  "id": "l-intellipaat-yt",
+  "name": "Intellipaat on YouTube",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.youtube.com/@Intellipaat",
+  "desc": "Full courses",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCktnahuRFYIBtNnKT5IYyg",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "free": true,
+  "require": "full course|course|tutorial|for beginners|interview"
+ },
+ {
+  "id": "l-fastai",
+  "name": "fast.ai",
+  "tab": "learn",
+  "group": "AI learning",
+  "home": "https://www.fast.ai",
+  "desc": "Practical deep learning",
+  "url": "https://www.fast.ai/index.xml",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-deeplearningai-yt",
+  "name": "DeepLearning.AI on YouTube",
+  "tab": "learn",
+  "group": "AI learning",
+  "home": "https://www.youtube.com/@Deeplearningai",
+  "desc": "Short courses and talks",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcIXc5mJsHVYTZR1maL5l9w",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-karpathy",
+  "name": "Andrej Karpathy",
+  "tab": "learn",
+  "group": "AI learning",
+  "home": "https://www.youtube.com/@AndrejKarpathy",
+  "desc": "Deep dives into LLMs",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-krishnaik",
+  "name": "Krish Naik",
+  "tab": "learn",
+  "group": "AI learning",
+  "home": "https://www.youtube.com/@krishnaik06",
+  "desc": "Data science and GenAI lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNU_lfiiWBdtULKOw6X0Dig",
+  "pf": [
+   "ai",
+   "data"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "l-googledev-yt",
+  "name": "Google for Developers",
+  "tab": "learn",
+  "group": "Developer learning",
+  "home": "https://www.youtube.com/@GoogleDevelopers",
+  "desc": "Google dev tutorials",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
+  "pf": [
+   "dev",
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "free": true
+ },
+ {
+  "id": "l-traversy",
+  "name": "Traversy Media",
+  "tab": "learn",
+  "group": "Developer learning",
+  "home": "https://www.youtube.com/@TraversyMedia",
+  "desc": "Web development courses",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC29ju8bIPH5as8OGnQzwJyA",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "l-telusko",
+  "name": "Telusko",
+  "tab": "learn",
+  "group": "Developer learning",
+  "home": "https://www.youtube.com/@Telusko",
+  "desc": "Java, Python and Spring",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC59K-uG2A5ogwIrHw4bmlEg",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "l-codewithharry",
+  "name": "CodeWithHarry",
+  "tab": "learn",
+  "group": "Developer learning",
+  "home": "https://www.youtube.com/@CodeWithHarry",
+  "desc": "Coding courses in Hindi",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeVMnSShP_Iviwkknt83cww",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "l-hitesh",
+  "name": "Hitesh Choudhary",
+  "tab": "learn",
+  "group": "Developer learning",
+  "home": "https://www.youtube.com/@HiteshCodeLab",
+  "desc": "Full stack and JavaScript",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXgGY0wkgOzynnHvSEVmE3A",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "l-kunal",
+  "name": "Kunal Kushwaha",
+  "tab": "learn",
+  "group": "Developer learning",
+  "home": "https://www.youtube.com/@KunalKushwaha",
+  "desc": "DSA, DevOps and open source",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBGOUQHNNtNGcGzVq5rIXjw",
+  "pf": [
+   "dev",
+   "cloud"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "free": true
+ },
+ {
+  "id": "l-apnacollege",
+  "name": "Apna College",
+  "tab": "learn",
+  "group": "Developer learning",
+  "home": "https://www.youtube.com/@ApnaCollegeOfficial",
+  "desc": "Placement prep and coding",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBwmMxybNva6P_5VmxjzwqA",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "l-msdev-yt",
+  "name": "Microsoft Developer",
+  "tab": "learn",
+  "group": "Developer learning",
+  "home": "https://www.youtube.com/@MicrosoftDeveloper",
+  "desc": "Microsoft dev tutorials",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsMica-v34Irf9KVTh6xx-g",
+  "pf": [
+   "dev",
+   "cloud",
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "free": true
+ },
+ {
+  "id": "l-statquest",
+  "name": "StatQuest",
+  "tab": "learn",
+  "group": "Data learning",
+  "home": "https://www.youtube.com/@statquest",
+  "desc": "Statistics and ML, clearly explained",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtYLUTtgS3k1Fg4y5tAhLbw",
+  "pf": [
+   "data",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-alexanalyst",
+  "name": "Alex The Analyst",
+  "tab": "learn",
+  "group": "Data learning",
+  "home": "https://www.youtube.com/@AlexTheAnalyst",
+  "desc": "Data analyst skills",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7cs8q-gJRlGwj4A8OmCmXg",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "l-leila",
+  "name": "Leila Gharani",
+  "tab": "learn",
+  "group": "Data learning",
+  "home": "https://www.youtube.com/@LeilaGharani",
+  "desc": "Excel and Power BI",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJtUOos_MwJa_Ewii-R3cJA",
+  "pf": [
+   "data",
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-chandoo",
+  "name": "Chandoo",
+  "tab": "learn",
+  "group": "Data learning",
+  "home": "https://chandoo.org",
+  "desc": "Excel and Power BI lessons",
+  "url": "https://chandoo.org/wp/feed/",
+  "pf": [
+   "data",
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-awstc",
+  "name": "AWS Training and Certification",
+  "tab": "learn",
+  "group": "Cloud learning",
+  "home": "https://aws.amazon.com/training/",
+  "desc": "New AWS courses and exams",
+  "url": "https://aws.amazon.com/blogs/training-and-certification/feed/",
+  "pf": [
+   "cloud",
+   "ai",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-gctraining",
+  "name": "Google Cloud training",
+  "tab": "learn",
+  "group": "Cloud learning",
+  "home": "https://cloud.google.com/learn/training",
+  "desc": "Google Cloud courses and exams",
+  "url": "https://cloudblog.withgoogle.com/topics/training-certifications/rss/",
+  "pf": [
+   "cloud",
+   "ai",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-kodekloud",
+  "name": "KodeKloud",
+  "tab": "learn",
+  "group": "Cloud learning",
+  "home": "https://kodekloud.com/blog",
+  "desc": "DevOps lessons",
+  "url": "https://kodekloud.com/blog/rss/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-nana",
+  "name": "TechWorld with Nana",
+  "tab": "learn",
+  "group": "Cloud learning",
+  "home": "https://www.youtube.com/@TechWorldwithNana",
+  "desc": "DevOps courses",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdngmbVKX1Tgre699-XLlUA",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-abhishek",
+  "name": "Abhishek Veeramalla",
+  "tab": "learn",
+  "group": "Cloud learning",
+  "home": "https://www.youtube.com/@AbhishekVeeramalla",
+  "desc": "DevOps from zero",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnnQ3ybuyFdzvgv2Ky5jnAA",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-whizlabs",
+  "name": "Whizlabs",
+  "tab": "learn",
+  "group": "Cloud learning",
+  "home": "https://www.whizlabs.com/blog/",
+  "desc": "Certification guides",
+  "url": "https://www.whizlabs.com/blog/feed/",
+  "pf": [
+   "cloud",
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "learn": "all"
+ },
+ {
+  "id": "l-networkchuck",
+  "name": "NetworkChuck",
+  "tab": "learn",
+  "group": "Security learning",
+  "home": "https://www.youtube.com/@NetworkChuck",
+  "desc": "Hacking, networking and Linux",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "pf": [
+   "security",
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-bombal",
+  "name": "David Bombal",
+  "tab": "learn",
+  "group": "Security learning",
+  "home": "https://www.youtube.com/@davidbombal",
+  "desc": "Ethical hacking lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7WmQ_U4GB3K51Od9QvM0w",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-hammond",
+  "name": "John Hammond",
+  "tab": "learn",
+  "group": "Security learning",
+  "home": "https://www.youtube.com/@_JohnHammond",
+  "desc": "Malware and CTF walkthroughs",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVeW9qkBjo3zosnqUbG7CFw",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-productschool",
+  "name": "Product School",
+  "tab": "learn",
+  "group": "Product learning",
+  "home": "https://www.youtube.com/@ProductSchool",
+  "desc": "Lessons from product leaders",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6hlQ0x6kPbAGjYkoz53cvA",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-lennypod",
+  "name": "Lenny's Podcast",
+  "tab": "learn",
+  "group": "Product learning",
+  "home": "https://www.youtube.com/@LennysPodcast",
+  "desc": "Interviews with product leaders",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6t1O76G0jYXOAoYCm153dA",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-idf",
+  "name": "Interaction Design Foundation",
+  "tab": "learn",
+  "group": "Design learning",
+  "home": "https://www.interaction-design.org",
+  "desc": "UX courses and guides",
+  "url": "https://www.interaction-design.org/rss/site_news.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-figma-yt",
+  "name": "Figma on YouTube",
+  "tab": "learn",
+  "group": "Design learning",
+  "home": "https://www.youtube.com/@Figma",
+  "desc": "Figma tutorials",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQsVmhSa4X-G3lHlUtejzLA",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-flux",
+  "name": "Flux Academy",
+  "tab": "learn",
+  "group": "Design learning",
+  "home": "https://www.youtube.com/@FluxAcademy",
+  "desc": "Web design lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7dywl5wDxTu1RM3eJ_h9Q",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-ahrefs-yt",
+  "name": "Ahrefs on YouTube",
+  "tab": "learn",
+  "group": "Marketing learning",
+  "home": "https://www.youtube.com/@AhrefsCom",
+  "desc": "SEO lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWquNQV8Y0_defMKnGKrFOQ",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-neilpatel-yt",
+  "name": "Neil Patel on YouTube",
+  "tab": "learn",
+  "group": "Marketing learning",
+  "home": "https://www.youtube.com/@neilpatel",
+  "desc": "Marketing tips",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl-Zrl0QhF66lu1aGXaTbfw",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "l-rachana",
+  "name": "CA Rachana Ranade",
+  "tab": "learn",
+  "group": "Finance learning",
+  "home": "https://www.youtube.com/@CARachanaRanade",
+  "desc": "Finance and markets, simply",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCe3qdG0A_gr-sEdat5y2twQ",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none",
+  "free": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-aihr",
+  "name": "AIHR",
+  "tab": "learn",
+  "group": "HR learning",
+  "home": "https://www.aihr.com",
+  "desc": "HR courses and certificates",
+  "url": "https://www.aihr.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "j-companies",
+  "name": "Company career pages",
+  "tab": "jobs",
+  "group": "Employers",
+  "home": "",
+  "desc": "Openings straight from employers' own career pages",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-remotive",
+  "name": "Remotive",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://remotive.com",
+  "desc": "Remote jobs",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-remoteok",
+  "name": "Remote OK",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://remoteok.com",
+  "desc": "Remote jobs",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-himalayas",
+  "name": "Himalayas",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://himalayas.app",
+  "desc": "Remote jobs with salaries",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-jobicy",
+  "name": "Jobicy",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://jobicy.com",
+  "desc": "Remote jobs by region",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-wwr",
+  "name": "We Work Remotely",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://weworkremotely.com",
+  "desc": "Remote jobs",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-workingnomads",
+  "name": "Working Nomads",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://www.workingnomads.com",
+  "desc": "Remote jobs",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-rwfa",
+  "name": "Real Work From Anywhere",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://www.realworkfromanywhere.com",
+  "desc": "Remote jobs open worldwide",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-jobspresso",
+  "name": "Jobspresso",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://jobspresso.co",
+  "desc": "Remote jobs",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-nodesk",
+  "name": "NoDesk",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://nodesk.co",
+  "desc": "Remote jobs",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-hn",
+  "name": "Hacker News: Who is hiring",
+  "tab": "jobs",
+  "group": "Communities",
+  "home": "https://news.ycombinator.com/jobs",
+  "desc": "Monthly hiring thread",
+  "url": "",
+  "pf": [
+   "dev",
+   "ai",
+   "data",
+   "cloud",
+   "security",
+   "product",
+   "design"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-hasjob",
+  "name": "Hasjob",
+  "tab": "jobs",
+  "group": "India",
+  "home": "https://hasjob.co",
+  "desc": "Startup jobs in India",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-arbeitnow",
+  "name": "Arbeitnow",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://www.arbeitnow.com",
+  "desc": "Jobs in Germany and Europe",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-berlinstartupjobs",
+  "name": "Berlin Startup Jobs",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://berlinstartupjobs.com",
+  "desc": "Startup jobs in Berlin",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-adzuna",
+  "name": "Adzuna",
+  "tab": "jobs",
+  "group": "Job search engines",
+  "home": "https://www.adzuna.com",
+  "desc": "Jobs in India, UK, Europe and the US",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ }
+]

@@ -1,0 +1,928 @@
+"""Builds the sample lists: openings, news, tool updates and learning posts, one file per group.
+
+Usage: python3 tools/build.py <previous output dir> <output dir>
+
+Every run reads what the sources publish now and merges it with the previous output, so a
+post stays for a few days after it leaves its source's feed and an opening stays until its
+board drops it. Only titles, a short summary and links are kept; the full page stays on the
+publisher's or employer's site.
+"""
+import sys, os, re, json, time, html, hashlib, calendar, urllib.request, urllib.parse, urllib.error
+import html.entities as HE
+import concurrent.futures as cf
+import feedparser
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import roles
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+PREV, OUT = sys.argv[1:3]
+NOW = int(time.time())
+DAY = 86400
+UA = "Mozilla/5.0 (compatible; list-builder/1.0)"
+BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+KEEP_DAYS = {"news": 5, "tools": 14, "learn": 21}
+QUIET_MIN, QUIET_FLOOR_DAYS = 2, 45   # a quiet source still shows its latest 2 posts from the last 45 days
+PER_DAY = 3                           # posts a day per source at "Normal"; a source can set perDay
+MAX_PER_DAY = 10                      # the most any reader can pick ("More")
+LATE_SECS = 3 * 3600
+SUMMARY_LEN = 240
+JOB_DAYS = 21                         # openings first seen in the last 3 weeks
+JOB_CAP = 2500                        # most openings per group file
+STATE_VERSION = 1
+report = []
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def load(path, default):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def save(name, data):
+    path = os.path.join(OUT, name)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as f:
+        json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+
+
+def get(url, accept="*/*", ua=UA, timeout=25, headers=None):
+    h = {"User-Agent": ua, "Accept": accept, "Accept-Language": "en"}
+    h.update(headers or {})
+    with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
+        return r.read()
+
+
+def get_json(url, **kw):
+    return json.loads(get(url, accept="application/json", **kw))
+
+
+TAG = re.compile(r"<[^>]+>")
+JUNK = re.compile(r"\s*(The post .{0,200} appeared first on .{0,80}\.?|Read more.*|Continue reading.*|\[…\]|\[\.\.\.\])\s*$", re.I)
+IMG = re.compile(r"<img[^>]+src=[\"'](https?://[^\"']+)[\"']", re.I)
+
+
+def text(s):
+    s = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", s or "")
+    s = TAG.sub(" ", s)
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()
+
+
+def trim(s, n=SUMMARY_LEN):
+    s = s or ""
+    if len(s) <= n:
+        return s
+    return s[:n].rsplit(" ", 1)[0].rstrip(",;:-(") + "…"
+
+
+def canon(u):
+    p = urllib.parse.urlsplit(u.strip())
+    q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+         if not k.lower().startswith(("utm_", "ref", "fbclid", "gclid", "mc_", "source"))]
+    return urllib.parse.urlunsplit(((p.scheme or "https").lower(), p.netloc.lower(), p.path, urllib.parse.urlencode(q), ""))
+
+
+def hid(s):
+    return hashlib.sha1(s.encode()).hexdigest()[:14]
+
+
+def title_key(t):
+    t = (t or "").lower().translate(str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"'}))
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+def iso_ts(s):
+    """Seconds for an ISO date or datetime string, or None."""
+    if not s:
+        return None
+    if isinstance(s, (int, float)):
+        return int(s / 1000) if s > 10**11 else int(s)
+    s = str(s).strip()
+    for fmt in ("%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
+        try:
+            return calendar.timegm(time.strptime(s[:19] if "T" in fmt or " " in fmt else s[:10], fmt))
+        except Exception:
+            pass
+    try:
+        parsed = feedparser._parse_date(s)
+        if parsed:
+            return calendar.timegm(parsed)
+    except Exception:
+        pass
+    return None
+
+
+# ================================================================ feeds
+
+XML_ENT = {"amp", "lt", "gt", "quot", "apos"}
+
+
+def clean_xml(raw):
+    """Some feeds use HTML entities or stray bytes that strict XML parsers reject."""
+    t = raw.decode("utf-8", "replace")
+    i = t.find("<")
+    t = t[i:] if i > 0 else t
+    t = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", t)
+    t = re.sub(r"&([A-Za-z][A-Za-z0-9]*);", lambda m: m.group(0) if m.group(1) in XML_ENT else
+               (f"&#{HE.name2codepoint[m.group(1)]};" if m.group(1) in HE.name2codepoint else ""), t)
+    t = re.sub(r"&(?!#?\w+;)", "&amp;", t)
+    return t.encode("utf-8")
+
+
+def fetch_feed(url):
+    err = None
+    for ua in (UA, BROWSER_UA):
+        try:
+            raw = get(url, "application/rss+xml, application/atom+xml, application/xml, text/xml, */*", ua)
+            p = feedparser.parse(raw)
+            if not p.entries:
+                p = feedparser.parse(clean_xml(raw))
+            if p.entries:
+                return p.entries, None
+            err = "no entries"
+        except Exception as ex:
+            err = f"{type(ex).__name__}: {str(ex)[:120]}"
+    return [], err
+
+
+def when(e):
+    for k in ("published_parsed", "updated_parsed", "created_parsed"):
+        t = e.get(k)
+        if t:
+            return min(calendar.timegm(t), NOW)
+    return None
+
+
+def good_image(u):
+    if not u or not u.startswith("http"):
+        return False
+    low = u.lower()
+    return not any(x in low for x in ("pixel", "1x1", "feedburner", "gravatar", "emoji", ".svg", "spacer"))
+
+
+def image(e):
+    for k in ("media_thumbnail", "media_content"):
+        for m in e.get(k) or []:
+            u = m.get("url")
+            if good_image(u) and m.get("medium") in (None, "image"):
+                return u
+    for l in e.get("links") or []:
+        if l.get("rel") == "enclosure" and (l.get("type") or "").startswith("image") and good_image(l.get("href")):
+            return l.get("href")
+    for blob in [e.get("summary") or ""] + [c.get("value") or "" for c in e.get("content") or []]:
+        m = IMG.search(blob)
+        if m and good_image(m.group(1)):
+            return m.group(1)
+    return None
+
+
+# Vendor blogs mix launches with guides, case studies and events. "product" keeps launches.
+LAUNCH_RE = re.compile(r"\b(introduc\w*|launch\w*|now available|available (?:now|today|in|on|to|for)|rolling out|rolls out|"
+                       r"general(?:ly)? availab\w*|\bga\b|unveil\w*|announc\w*|releas\w*|new|now (?:in|supports?|with|lets|has)|"
+                       r"is here|are here|coming to|preview|beta|update[sd]?|what'?s new|v?\d+\.\d+|version|adds?|"
+                       r"meet|ships?|expand\w*|upgrade\w*|feature\w*|integration)\b", re.I)
+STORY_RE = re.compile(r"(^(how|why|what|when|where|who|inside|behind|lessons|a look|\d+ (?:ways|tips|reasons|best))\b)|"
+                      r"\b(case study|customer story|guide|tips|webinar|podcast|interview|explained|best practices|"
+                      r"how to|tutorial|checklist|template|ebook|report finds|survey)\b", re.I)
+COMPANY_RE = re.compile(r"\b(raises|funding|series [a-f]|acquires|acquisition|ipo|earnings|appoints|lawsuit|partners? with)\b", re.I)
+
+
+def is_launch(title):
+    if COMPANY_RE.search(title) or STORY_RE.search(title):
+        return False
+    return bool(LAUNCH_RE.search(title))
+
+
+# Learning posts: courses, tutorials, certifications, free classes.
+LEARN_RE = re.compile(r"\b(courses?|tutorials?|full course|crash course|bootcamp|certificat\w*|certified|exam|"
+                      r"learn\w*|lessons?|beginners?|step[- ]by[- ]step|explained|roadmap|guide|how to|"
+                      r"masterclass|workshop|hands-on|from scratch|build (?:a|an|your)|project|interview|"
+                      r"curriculum|syllabus|classes?|study|training|upskill\w*|skills?|free)\b", re.I)
+FREE_RE = re.compile(r"\b(free|no[- ]cost|at no charge|audit for free|open course|youtube)\b", re.I)
+PAID_RE = re.compile(r"\b(\$\d|₹\s?\d|€\s?\d|£\s?\d|paid|subscription|enroll now|tuition|fee|discount|deal|% off|coupon)\b", re.I)
+SPAM_RE = re.compile(r"casino|roulette|betting|gambl|porn|nsfw|crypto pump|airdrop|loan offer", re.I)
+DEALS_RE = re.compile(r"\b(deals?|% off|discount|black friday|cyber monday|sale|coupon|gift guide|price drop)\b", re.I)
+
+
+def groups_of(src, title, summary):
+    """The groups a post belongs to, or [] to drop it."""
+    blob = f"{title} {summary or ''}"
+    allowed = roles.GROUP_IDS if "all" in src["pf"] else src["pf"]
+    if src.get("career"):
+        if not roles.CAREER_RE.search(title):
+            return []
+        hit = roles.topics_for(blob, allowed)
+        # General job-market news (layoffs, hiring, pay) matters to every group, and always to HR.
+        out = hit or list(allowed)
+        if "hr" in roles.GROUP_IDS and "hr" not in out:
+            out.append("hr")
+        return out
+    if src.get("topic") == "none" and "all" not in src["pf"]:
+        return list(allowed)
+    check = title if src.get("strict") else blob
+    return roles.topics_for(check, allowed)
+
+
+def passes(src, tab, title, summary, link):
+    blob = f"{title} {summary or ''}"
+    if SPAM_RE.search(blob):
+        return False
+    if "/shorts/" in (link or ""):
+        return False
+    if src.get("require") and not re.search(src["require"], blob, re.I):
+        return False
+    if src.get("skip") and re.search(src["skip"], title, re.I):
+        return False
+    if src.get("filter") == "product" and not is_launch(title):
+        return False
+    if src.get("filter") == "notproduct" and is_launch(title) and not STORY_RE.search(title):
+        return False
+    if tab == "learn" and src.get("learn") != "all" and not LEARN_RE.search(blob):
+        return False
+    if tab in ("news", "learn") and DEALS_RE.search(title) and src.get("deals") != "keep":
+        return False
+    return True
+
+
+def posts_from(src, tab, entries):
+    out = []
+    for e in entries[:src.get("max", 40)]:
+        link, title = e.get("link"), text(e.get("title"))
+        if not link or not title:
+            continue
+        raw = text(e.get("summary") or "")
+        if not raw and e.get("media_description"):
+            raw = text(e.get("media_description"))
+        summary = "" if src.get("nosummary") else trim(JUNK.sub("", raw))
+        if summary and summary.lower().rstrip("…").strip() in title.lower():
+            summary = ""
+        if not passes(src, tab, title, summary, link):
+            continue
+        pf = groups_of(src, title, summary)
+        if not pf:
+            continue
+        it = {"id": hid(canon(link)), "src": src["id"], "t": title, "s": summary, "u": link,
+              "img": image(e), "ts": when(e), "pf": pf}
+        if tab == "learn":
+            blob = f"{title} {summary}"
+            if src.get("free") or (FREE_RE.search(blob) and not PAID_RE.search(blob)):
+                it["free"] = 1
+        if "youtube.com" in link and not it["img"]:
+            m = re.search(r"[?&]v=([\w-]{6,})", link)
+            if m:
+                it["img"] = f"https://i.ytimg.com/vi/{m.group(1)}/hqdefault.jpg"
+        out.append(it)
+    return out
+
+
+def day_ranks(items, prev_dr):
+    """Rank within each source's day (1 = first seen). Readers see the top perDay."""
+    groups = {}
+    for it in items:
+        groups.setdefault((it["src"], time.strftime("%Y-%m-%d", time.gmtime(it["ts"]))), []).append(it)
+    out = []
+    for group in groups.values():
+        taken = set()
+        for it in group:
+            r = prev_dr.get(it["id"])
+            if r and r not in taken:
+                it["dr"] = r
+                taken.add(r)
+            else:
+                it.pop("dr", None)
+        free = (r for r in range(1, 1000) if r not in taken)
+        for it in sorted((i for i in group if "dr" not in i), key=lambda i: (i.get("seen") or 0, i["ts"] or 0)):
+            it["dr"] = next(free)
+        out += [i for i in group if i["dr"] <= MAX_PER_DAY]
+    return sorted(out, key=lambda i: i["ts"], reverse=True)
+
+
+def build_posts(tab, sources, fetched, prev_items):
+    """Posts for one tab across all groups. Each post carries the groups it belongs to."""
+    prev = {i["id"]: i for i in prev_items}
+    merged = {}
+    base_cut = NOW - KEEP_DAYS[tab] * DAY
+    for src in sources:
+        entries, err = fetched.get(src["id"], ([], "not fetched"))
+        kept = 0
+        for it in sorted(posts_from(src, tab, entries), key=lambda i: -(i["ts"] or 0)):
+            if it["id"] in merged:
+                continue
+            old = prev.get(it["id"])
+            it["seen"] = old["seen"] if old else NOW
+            if it["ts"] is None:
+                it["ts"] = it["seen"]
+            if not old and it["ts"] < base_cut:
+                it["seen"] = it["ts"]          # a backfilled older post is filed by its own date
+            if it["ts"] >= base_cut or (kept < QUIET_MIN and it["ts"] >= NOW - QUIET_FLOOR_DAYS * DAY):
+                merged[it["id"]] = it
+                kept += 1
+        src["_kept"] = kept
+    by_id = {s["id"]: s for s in sources}
+    for pid, it in prev.items():
+        if pid in merged or it["src"] not in by_id or it["ts"] < NOW - QUIET_FLOOR_DAYS * DAY:
+            continue
+        if it["ts"] < base_cut and it["seen"] < base_cut:
+            # Old posts stay only as a quiet source's latest two; the fresh fetch decides that.
+            continue
+        merged[pid] = it
+    # One post under two links from the same source: keep the first.
+    first = {}
+    for it in sorted(merged.values(), key=lambda i: (i.get("seen") or 0, i["id"])):
+        k = (it["src"], title_key(it["t"]))
+        if k in first:
+            del merged[it["id"]]
+        else:
+            first[k] = it
+    for it in merged.values():
+        if it["seen"] > it["ts"] + LATE_SECS:
+            it["seen"] = it["ts"] + LATE_SECS
+    items = day_ranks(list(merged.values()), {i["id"]: i.get("dr") for i in prev.values()})
+    for i in items:
+        for k in ("img", "s"):
+            if not i.get(k):
+                i.pop(k, None)
+    return items
+
+
+# ================================================================ openings
+
+def norm_job(board, jid, title, company, location, url, posted=None, remote=False, salary=None, raw_type="",
+             logo=None, extra_place=""):
+    title = text(title)[:140]
+    company = text(company)[:80]
+    if not title or not company or not url:
+        return None
+    pf = roles.groups_for_title(title)
+    if not pf:
+        return None
+    loc = text(location)[:120]
+    rg, rm, aw = roles.place_of(f"{loc} {extra_place}".strip(), remote_hint=remote)
+    if not rg and not aw:
+        # A city we do not cover. A title like "Engineer (London)" can still tell.
+        rg2, rm2, _ = roles.place_of(title)
+        rg = rg2
+        rm = rm or rm2
+    if not rg and not aw:
+        return None
+    j = {"id": f"{board}:{jid}", "t": title, "c": company, "ck": re.sub(r"[^a-z0-9]+", "", company.lower())[:40],
+         "l": loc or ("Remote" if rm else ""), "rg": rg, "u": url, "pf": pf, "lv": roles.level_of(title)}
+    if rm:
+        j["rm"] = 1
+    if aw:
+        j["aw"] = 1
+    ty = roles.type_of(title, raw_type)
+    if ty:
+        j["ty"] = ty
+    if salary:
+        j["sal"] = salary[:40]
+    if posted:
+        j["ts"] = posted
+    return j
+
+
+CUR = {"USD": "$", "EUR": "€", "GBP": "£", "INR": "₹", "CAD": "CA$", "AUD": "A$"}
+
+
+def money(lo, hi, cur="USD", period=""):
+    def fmt(v):
+        if v is None:
+            return None
+        v = float(v)
+        if cur == "INR" and v >= 100000:
+            return f"{v / 100000:.0f}L" if v < 10000000 else f"{v / 10000000:.1f}Cr"
+        if v >= 1000:
+            return f"{v / 1000:.0f}K"
+        return f"{v:.0f}"
+    a, b = fmt(lo), fmt(hi)
+    if not a and not b:
+        return None
+    sym = CUR.get((cur or "USD").upper(), (cur or "") + " ")
+    per = {"hourly": "/hr", "hour": "/hr", "monthly": "/mo", "month": "/mo"}.get((period or "").lower(), "")
+    if a and b and a != b:
+        return f"{sym}{a}–{sym}{b}{per}"
+    return f"{sym}{a or b}{per}"
+
+
+def board_greenhouse(token, name):
+    d = get_json(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs")
+    out = []
+    for r in d.get("jobs", []):
+        j = norm_job("gh", f"{token}:{r['id']}", r.get("title"), name or r.get("company_name") or token,
+                     (r.get("location") or {}).get("name"), r.get("absolute_url"),
+                     posted=iso_ts(r.get("first_published") or r.get("updated_at")))
+        if j:
+            out.append(j)
+    return out
+
+
+def board_lever(token, name):
+    rows = None
+    for host in ("api.lever.co", "api.eu.lever.co"):
+        try:
+            rows = get_json(f"https://{host}/v0/postings/{token}?mode=json")
+            if rows:
+                break
+        except urllib.error.HTTPError:
+            continue
+    out = []
+    for r in rows or []:
+        cat = r.get("categories") or {}
+        sal = None
+        sr = r.get("salaryRange") or {}
+        if sr.get("min") or sr.get("max"):
+            sal = money(sr.get("min"), sr.get("max"), sr.get("currency") or "USD", sr.get("interval", "").replace("per-", ""))
+        loc = cat.get("location") or ", ".join(cat.get("allLocations") or [])
+        j = norm_job("lv", f"{token}:{r['id']}", r.get("text"), name, loc, r.get("hostedUrl"),
+                     posted=iso_ts(r.get("createdAt")), remote=(r.get("workplaceType") == "remote"),
+                     salary=sal, raw_type=cat.get("commitment") or "")
+        if j:
+            out.append(j)
+    return out
+
+
+def board_ashby(token, name):
+    d = get_json(f"https://api.ashbyhq.com/posting-api/job-board/{token}?includeCompensation=true")
+    out = []
+    for r in d.get("jobs", []):
+        if r.get("isListed") is False:
+            continue
+        locs = [r.get("location") or ""] + [(s.get("location") or "") for s in r.get("secondaryLocations") or []]
+        sal = ((r.get("compensation") or {}).get("compensationTierSummary") or "").split("•")[0].strip() or None
+        j = norm_job("ab", f"{token}:{r['id']}", r.get("title"), name, ", ".join(x for x in locs if x),
+                     r.get("jobUrl"), posted=iso_ts(r.get("publishedAt")), remote=bool(r.get("isRemote")),
+                     salary=sal, raw_type=r.get("employmentType") or "")
+        if j:
+            out.append(j)
+    return out
+
+
+def board_smartrecruiters(token, name):
+    d = get_json(f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100")
+    out = []
+    for r in d.get("content", []):
+        loc = r.get("location") or {}
+        place = ", ".join(x for x in [loc.get("city"), loc.get("region"), loc.get("country")] if x)
+        if loc.get("country"):
+            place += f" ({loc.get('country').upper()})"
+        url = f"https://jobs.smartrecruiters.com/{token}/{r['id']}"
+        j = norm_job("sr", f"{token}:{r['id']}", r.get("name"), name, place, url,
+                     posted=iso_ts(r.get("releasedDate")), remote=bool(loc.get("remote")),
+                     raw_type=(r.get("typeOfEmployment") or {}).get("label") or "")
+        if j:
+            out.append(j)
+    return out
+
+
+COUNTRY_CODES = {"in": "India", "us": "United States", "gb": "United Kingdom", "uk": "United Kingdom",
+                 "de": "Germany", "fr": "France", "nl": "Netherlands", "ie": "Ireland", "es": "Spain"}
+
+
+def fix_country(s):
+    s = (s or "").strip()
+    if re.fullmatch(r"\(?[A-Z]{2}\)?", s):
+        return COUNTRY_CODES.get(s.strip("()").lower(), s)
+    return s
+
+
+def board_remotive():
+    d = get_json("https://remotive.com/api/remote-jobs")
+    out = []
+    for r in d.get("jobs", []):
+        j = norm_job("rt", r["id"], r.get("title"), r.get("company_name"), r.get("candidate_required_location") or "Worldwide",
+                     r.get("url"), posted=iso_ts(r.get("publication_date")), remote=True,
+                     salary=(r.get("salary") or None), raw_type=r.get("job_type") or "")
+        if j:
+            out.append(j)
+    return out
+
+
+def board_remoteok():
+    rows = get_json("https://remoteok.com/api", ua=BROWSER_UA)
+    out = []
+    for r in rows if isinstance(rows, list) else []:
+        if not isinstance(r, dict) or not r.get("position"):
+            continue
+        sal = money(r.get("salary_min") or None, r.get("salary_max") or None) if (r.get("salary_min") or r.get("salary_max")) else None
+        j = norm_job("ro", r.get("id"), r.get("position"), r.get("company"), r.get("location") or "Worldwide",
+                     r.get("url") or f"https://remoteok.com/remote-jobs/{r.get('id')}", posted=iso_ts(r.get("epoch") or r.get("date")),
+                     remote=True, salary=sal)
+        if j:
+            out.append(j)
+    return out
+
+
+def board_himalayas():
+    out, seen = [], set()
+    for off in range(0, 100, 20):
+        try:
+            d = get_json(f"https://himalayas.app/jobs/api?limit=20&offset={off}")
+        except Exception:
+            break
+        for r in d.get("jobs", []):
+            key = r.get("guid") or r.get("applicationLink")
+            if not key or key in seen:
+                continue
+            seen.add(key)
+            restr = r.get("locationRestrictions") or []
+            loc = ", ".join(restr) if restr else "Worldwide"
+            sal = money(r.get("minSalary"), r.get("maxSalary"), r.get("currency") or "USD", r.get("salaryPeriod")) \
+                if (r.get("minSalary") or r.get("maxSalary")) else None
+            j = norm_job("hm", hid(key), r.get("title"), r.get("companyName"), loc, r.get("applicationLink") or key,
+                         posted=iso_ts(r.get("pubDate")), remote=True, salary=sal, raw_type=r.get("employmentType") or "")
+            if j:
+                out.append(j)
+        time.sleep(1.0)
+    return out
+
+
+JOBICY_GEO = {"usa": "United States", "uk": "United Kingdom", "europe": "Europe", "emea": "EMEA", "apac": "APAC",
+              "india": "India", "anywhere": "Worldwide", "worldwide": "Worldwide"}
+
+
+def board_jobicy():
+    out, seen = [], set()
+    for geo in ("", "india", "usa", "uk", "europe"):
+        url = "https://jobicy.com/api/v2/remote-jobs?count=100" if not geo else f"https://jobicy.com/api/v2/remote-jobs?count=50&geo={geo}"
+        try:
+            d = get_json(url)
+        except Exception:
+            continue
+        for r in d.get("jobs", []):
+            if r["id"] in seen:
+                continue
+            seen.add(r["id"])
+            g = r.get("jobGeo") or ""
+            loc = JOBICY_GEO.get(g.lower(), g) or "Worldwide"
+            lo = r.get("salaryMin") or r.get("annualSalaryMin")
+            hi = r.get("salaryMax") or r.get("annualSalaryMax")
+            sal = money(lo, hi, r.get("salaryCurrency") or "USD", r.get("salaryPeriod")) if (lo or hi) else None
+            j = norm_job("jc", r["id"], html.unescape(r.get("jobTitle") or ""), html.unescape(r.get("companyName") or ""), loc,
+                         r.get("url"), posted=iso_ts(r.get("pubDate")), remote=True, salary=sal,
+                         raw_type=" ".join(r.get("jobType") or []))
+            if j:
+                out.append(j)
+        time.sleep(1.0)
+    return out
+
+
+def board_workingnomads():
+    rows = get_json("https://www.workingnomads.com/api/exposed_jobs/")
+    out = []
+    for r in rows if isinstance(rows, list) else []:
+        j = norm_job("wn", hid(r.get("url") or r.get("title", "")), r.get("title"), r.get("company_name"),
+                     r.get("location") or "Worldwide", r.get("url"), posted=iso_ts(r.get("pub_date")), remote=True)
+        if j:
+            out.append(j)
+    return out
+
+
+def board_arbeitnow():
+    out = []
+    for page in (1, 2):
+        try:
+            d = get_json(f"https://www.arbeitnow.com/api/job-board-api?page={page}")
+        except Exception:
+            break
+        for r in d.get("data", []):
+            j = norm_job("an", r.get("slug"), r.get("title"), r.get("company_name"),
+                         f"{r.get('location') or ''}, Germany" if r.get("location") and "germany" not in (r.get("location") or "").lower() else r.get("location"),
+                         r.get("url"), posted=iso_ts(r.get("created_at")), remote=bool(r.get("remote")),
+                         raw_type=" ".join(r.get("job_types") or []))
+            if j:
+                out.append(j)
+    return out
+
+
+WWR_CATS = ["remote-full-stack-programming-jobs", "remote-back-end-programming-jobs", "remote-front-end-programming-jobs",
+            "remote-devops-sysadmin-jobs", "remote-design-jobs", "remote-product-jobs", "remote-sales-and-marketing-jobs",
+            "remote-management-and-finance-jobs"]
+
+
+def board_wwr():
+    out, seen = [], set()
+    for cat in WWR_CATS:
+        entries, err = fetch_feed(f"https://weworkremotely.com/categories/{cat}.rss")
+        for e in entries:
+            link = e.get("link")
+            if not link or link in seen:
+                continue
+            seen.add(link)
+            t = text(e.get("title"))
+            company, _, title = t.partition(":")
+            if not title:
+                continue
+            region = text(e.get("region") or "") or "Anywhere in the World"
+            j = norm_job("ww", hid(link), title.strip(), company.strip(), region, link, posted=when(e), remote=True)
+            if j:
+                out.append(j)
+    return out
+
+
+AT_RE = re.compile(r"^(.*?)\s+(?:at|@)\s+([^()]+?)(?:\s*\((.*?)\))?\s*$", re.I)
+
+
+def board_rss_at(code, url, default_place, remote):
+    """Feeds whose titles read "Title at Company" or "Title // Company"."""
+    entries, err = fetch_feed(url)
+    if err and not entries:
+        raise RuntimeError(err)
+    out = []
+    for e in entries:
+        t, link = text(e.get("title")), e.get("link")
+        if not t or not link:
+            continue
+        if "//" in t:
+            title, _, company = t.partition("//")
+            place = default_place
+        else:
+            m = AT_RE.match(t)
+            if not m:
+                continue
+            title, company, place = m.group(1), m.group(2), m.group(3) or default_place
+        summary = text(e.get("summary") or "")[:400]
+        j = norm_job(code, hid(link), title.strip(), company.strip(), place, link, posted=when(e),
+                     remote=remote or bool(roles.REMOTE_RE.search(place or "")), extra_place=summary[:200] if not remote else "")
+        if j:
+            out.append(j)
+    return out
+
+
+def board_hasjob():
+    entries, err = fetch_feed("https://hasjob.co/feed")
+    if err and not entries:
+        raise RuntimeError(err)
+    out = []
+    for e in entries:
+        t, link = text(e.get("title")), e.get("link")
+        summ = text(e.get("summary") or "")
+        m = re.match(r"^(.*?)\s+at\s+(.*)$", t)
+        title, company = (m.group(1), m.group(2)) if m else (t, (e.get("author") or "Startup"))
+        loc = text(e.get("location") or "") or (re.search(r"\b(Bangalore|Bengaluru|Mumbai|Pune|Delhi|Gurgaon|Hyderabad|Chennai|Noida|Remote)\b", summ, re.I) or [None])[0] or "India"
+        j = norm_job("hj", hid(link), title, company, f"{loc}, India" if "india" not in loc.lower() else loc, link,
+                     posted=when(e), remote=bool(re.search(r"remote", f"{t} {loc}", re.I)))
+        if j:
+            out.append(j)
+    return out
+
+
+def board_hn():
+    """Hacker News "Who is hiring": the first line of each post reads Company | Role | Place | ..."""
+    entries, err = fetch_feed("https://hnrss.org/whoishiring/jobs?count=100")
+    if err and not entries:
+        raise RuntimeError(err)
+    out = []
+    for e in entries:
+        body = text(e.get("summary") or "")
+        first = body.split("  ")[0][:300]
+        parts = [p.strip() for p in re.split(r"\s+\|\s+", first) if p.strip()]
+        if len(parts) < 3:
+            continue
+        company = parts[0][:60]
+        role = next((p for p in parts[1:] if roles.groups_for_title(p)), None)
+        if not role:
+            continue
+        place = " ".join(p for p in parts[1:] if p != role)
+        link = e.get("link")
+        j = norm_job("hn", hid(link), role, company, place, link, posted=when(e),
+                     remote=bool(roles.REMOTE_RE.search(place)))
+        if j:
+            out.append(j)
+    return out
+
+
+ADZUNA = {"in": "India", "gb": "United Kingdom", "us": "United States", "de": "Germany", "nl": "Netherlands"}
+ADZUNA_WHAT = {"ai": "machine learning engineer", "dev": "software engineer", "data": "data analyst OR data scientist",
+               "cloud": "devops engineer", "security": "security engineer", "product": "product manager",
+               "design": "ux designer", "marketing": "digital marketing", "finance": "accountant OR financial analyst",
+               "hr": "recruiter OR hr"}
+
+
+def board_adzuna():
+    app_id, key = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
+    if not app_id or not key:
+        raise RuntimeError("no key")
+    out = []
+    for cc, country in ADZUNA.items():
+        for g, what in ADZUNA_WHAT.items():
+            q = urllib.parse.urlencode({"app_id": app_id, "app_key": key, "results_per_page": 50, "what_or": what.replace(" OR ", " "),
+                                        "max_days_old": 2, "sort_by": "date", "content-type": "application/json"})
+            try:
+                d = get_json(f"https://api.adzuna.com/v1/api/jobs/{cc}/search/1?{q}")
+            except Exception as ex:
+                log("adzuna", cc, g, ex)
+                continue
+            for r in d.get("results", []):
+                loc = (r.get("location") or {}).get("display_name") or country
+                if country.lower() not in loc.lower():
+                    loc = f"{loc}, {country}"
+                cur = {"in": "INR", "gb": "GBP", "us": "USD"}.get(cc, "EUR")
+                sal = money(r.get("salary_min"), r.get("salary_max"), cur) if r.get("salary_is_predicted") in ("0", 0) and r.get("salary_min") else None
+                j = norm_job("az", r.get("id"), r.get("title"), (r.get("company") or {}).get("display_name"), loc,
+                             r.get("redirect_url"), posted=iso_ts(r.get("created")), salary=sal,
+                             raw_type=r.get("contract_time") or "")
+                if j:
+                    out.append(j)
+            time.sleep(1.2)
+    return out
+
+
+# Each board: how often to read it (hours), and the function.
+BOARDS = {
+    "j-remotive": (6, board_remotive),
+    "j-remoteok": (3, board_remoteok),
+    "j-himalayas": (2, board_himalayas),
+    "j-jobicy": (2, board_jobicy),
+    "j-wwr": (1, board_wwr),
+    "j-workingnomads": (3, board_workingnomads),
+    "j-arbeitnow": (3, board_arbeitnow),
+    "j-rwfa": (1, lambda: board_rss_at("rw", "https://www.realworkfromanywhere.com/rss.xml", "Worldwide", True)),
+    "j-jobspresso": (2, lambda: board_rss_at("jp", "https://jobspresso.co/feed/?post_type=job_listing", "Worldwide", True)),
+    "j-nodesk": (2, lambda: board_rss_at("nd", "https://nodesk.co/remote-jobs/index.xml", "Worldwide", True)),
+    "j-berlinstartupjobs": (3, lambda: board_rss_at("bs", "https://berlinstartupjobs.com/feed/", "Berlin, Germany", False)),
+    "j-hasjob": (2, board_hasjob),
+    "j-hn": (2, board_hn),
+    "j-adzuna": (6, board_adzuna),
+}
+COMPANY_HOURS = 3
+ATS = {"greenhouse": board_greenhouse, "lever": board_lever, "ashby": board_ashby, "smartrecruiters": board_smartrecruiters}
+
+
+def build_jobs(state, sources):
+    """Reads the boards that are due, keeps the rest from the last run, and returns every open job."""
+    boards = state.setdefault("boards", {})
+    companies = load(os.path.join(HERE, "companies.json"), [])
+    live_ids = {s["id"] for s in sources if s["tab"] == "jobs"}
+    tasks = {}
+    for c in companies:
+        key = f"co:{c['ats']}:{c['token']}"
+        st = boards.get(key) or {}
+        if NOW - st.get("at", 0) >= COMPANY_HOURS * 3600 - 300:
+            tasks[key] = (lambda c=c: ATS[c["ats"]](c["token"], c.get("name")))
+    for sid, (hours, fn) in BOARDS.items():
+        if sid not in live_ids:
+            continue
+        st = boards.get(sid) or {}
+        if NOW - st.get("at", 0) >= hours * 3600 - 300:
+            tasks[sid] = fn
+    results = {}
+    with cf.ThreadPoolExecutor(10) as pool:
+        futs = {pool.submit(fn): key for key, fn in tasks.items()}
+        for f in cf.as_completed(futs):
+            key = futs[f]
+            try:
+                results[key] = (f.result(), None)
+            except Exception as ex:
+                results[key] = (None, f"{type(ex).__name__}: {str(ex)[:120]}")
+    for key, (jobs, err) in results.items():
+        st = boards.setdefault(key, {})
+        st["err"] = err
+        if jobs is not None:
+            st["at"] = NOW
+            st["ok"] = NOW
+            st["jobs"] = jobs
+            st["n"] = len(jobs)
+    # Forget boards that were removed.
+    keep = {f"co:{c['ats']}:{c['token']}" for c in companies} | live_ids
+    for key in [k for k in boards if k not in keep]:
+        del boards[key]
+
+    known = state.setdefault("jobs_seen", {})      # job id -> first time we saw it
+    first_run = not known
+    out = {}
+    for key, st in boards.items():
+        sid = "j-companies" if key.startswith("co:") else key
+        new_board = st.get("first") is None and st.get("jobs") is not None
+        if new_board:
+            st["first"] = NOW
+        for j in st.get("jobs") or []:
+            jid = j["id"]
+            if jid not in known:
+                # Jobs already open when a board is first read are not new: file them by their own date.
+                if first_run or new_board:
+                    known[jid] = min(j.get("ts") or 0, NOW) or 1
+                else:
+                    known[jid] = NOW
+            j2 = dict(j)
+            j2["src"] = sid
+            j2["seen"] = known[jid]
+            if not j2.get("ts"):
+                j2["ts"] = j2["seen"]
+            j2["ts"] = min(j2["ts"], NOW)
+            if j2["seen"] > j2["ts"] + LATE_SECS and j2["ts"] > 1:
+                j2["seen"] = j2["ts"] + LATE_SECS
+            out[jid] = j2
+    # Drop ids no board lists any more, so the memory does not grow forever.
+    for jid in [k for k in known if k not in out]:
+        del known[jid]
+    # The same opening on a company board and an aggregator: keep the company board's copy.
+    best = {}
+    for j in sorted(out.values(), key=lambda j: (j["src"] != "j-companies", j["seen"])):
+        k = (j["ck"], title_key(j["t"]), tuple(j["rg"]))
+        if k not in best:
+            best[k] = j
+    jobs = [j for j in best.values() if j["seen"] >= NOW - JOB_DAYS * DAY]
+    jobs.sort(key=lambda j: (j["seen"], j["ts"]), reverse=True)
+    return jobs
+
+
+# ================================================================ main
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    sources = load(os.path.join(HERE, "sources.json"), [])
+    state = load(os.path.join(PREV, "state.json"), {})
+    if state.get("v") != STATE_VERSION:
+        state = {"v": STATE_VERSION}
+
+    feed_sources = [s for s in sources if s["tab"] != "jobs"]
+    by_url, fetched = {}, {}
+    with cf.ThreadPoolExecutor(16) as pool:
+        futs = {}
+        for s in feed_sources:
+            key = json.dumps(s["url"])
+            if key not in futs:
+                futs[key] = pool.submit(fetch_feed, s["url"])
+        for key, f in futs.items():
+            by_url[key] = f.result()
+    for s in feed_sources:
+        fetched[s["id"]] = by_url[json.dumps(s["url"])]
+
+    prev_all = load(os.path.join(PREV, "all.json"), {})
+    tabs = {}
+    for tab in ("news", "tools", "learn"):
+        tabs[tab] = build_posts(tab, [s for s in feed_sources if s["tab"] == tab], fetched, prev_all.get(tab, []))
+    jobs = build_jobs(state, sources)
+
+    # One file per group: everything a reader of that group needs.
+    for g in roles.GROUP_IDS:
+        data = {"updated": NOW, "pf": g}
+        for tab, items in tabs.items():
+            data[tab] = [{k: v for k, v in i.items() if k != "pf"} for i in items if g in i["pf"]]
+        gj = [j for j in jobs if g in j["pf"]][:JOB_CAP]
+        data["jobs"] = [{k: v for k, v in j.items() if k not in ("pf",)} for j in gj]
+        save(f"p-{g}.json", data)
+    save("all.json", {"updated": NOW, **{t: items for t, items in tabs.items()}})
+
+    health = state.setdefault("health", {})
+    boards = state.get("boards", {})
+    out_sources = []
+    for s in sources:
+        if s["tab"] == "jobs":
+            if s["id"] == "j-companies":
+                st = [v for k, v in boards.items() if k.startswith("co:")]
+                ok = any(not v.get("err") for v in st)
+                n = sum(v.get("n", 0) for v in st)
+                err = None if ok else "no company board answered"
+            else:
+                st = boards.get(s["id"]) or {}
+                ok = bool(st.get("ok")) and not st.get("err")
+                n, err = st.get("n", 0), st.get("err")
+            if s["id"] == "j-adzuna" and err == "RuntimeError: no key":
+                continue
+        else:
+            entries, err = fetched.get(s["id"], ([], None))
+            ok, n = err is None, len(entries)
+        prev_ok = (health.get(s["id"]) or {}).get("lastOk")
+        health[s["id"]] = {"lastOk": NOW if ok else prev_ok, "error": err}
+        out_sources.append({k: v for k, v in {
+            "id": s["id"], "name": s["name"], "tab": s["tab"], "group": s.get("group", ""), "home": s.get("home", ""),
+            "desc": s.get("desc"), "pf": s["pf"], "rg": s.get("rg") or [], "on": s.get("on", True), "ok": ok,
+            "perDay": s.get("perDay", PER_DAY) if s["tab"] != "jobs" else None,
+        }.items() if v is not None})
+        report.append(f"| {s['tab']} | {s['id']} | {'ok' if ok else 'FAIL'} | {n} | {s.get('_kept', '')} | {(err or '')[:80]} |")
+    save("sources.json", {"updated": NOW, "groups": [{"id": g, "name": n} for g, n in roles.GROUPS], "sources": out_sources})
+    meta = load(os.path.join(HERE, "meta.json"), {"latest": 1, "minimum": 1})
+    save("meta.json", meta)
+    save("state.json", state)
+
+    counts = {g: 0 for g in roles.GROUP_IDS}
+    for j in jobs:
+        for g in j["pf"]:
+            counts[g] += 1
+    with open(os.path.join(OUT, "report.md"), "w") as f:
+        f.write(f"# Lists {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime(NOW))}\n\n")
+        f.write("News {}, Tools {}, Learn {}, Openings {}\n\n".format(len(tabs["news"]), len(tabs["tools"]), len(tabs["learn"]), len(jobs)))
+        f.write("Openings by group: " + ", ".join(f"{g} {n}" for g, n in counts.items()) + "\n\n")
+        rc = {}
+        for j in jobs:
+            for r in j["rg"] or (["anywhere"] if j.get("aw") else []):
+                rc[r] = rc.get(r, 0) + 1
+        f.write("Openings by region: " + ", ".join(f"{r} {n}" for r, n in sorted(rc.items())) + "\n\n")
+        f.write("| tab | source | status | entries | kept | error |\n|---|---|---|---|---|---|\n")
+        f.write("\n".join(report) + "\n")
+        f.write("\n## Company boards\n\n")
+        for k, v in sorted(boards.items()):
+            if k.startswith("co:"):
+                f.write(f"- {k}: {v.get('n', 0)} {v.get('err') or ''}\n")
+    log(open(os.path.join(OUT, "report.md")).read()[:6000])
+
+
+main()

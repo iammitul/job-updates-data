@@ -1,0 +1,265 @@
+"""Sorting rules for the sample lists: which group a title belongs to, where a place is,
+how senior a title is. Kept apart from the builder so it can be tested on its own."""
+import re
+
+# The groups, in the order lists show them.
+GROUPS = [
+    ("ai", "AI & Machine Learning"),
+    ("dev", "Software Development"),
+    ("data", "Data Science & Analytics"),
+    ("cloud", "Cloud & DevOps"),
+    ("security", "Cybersecurity"),
+    ("product", "Product Management"),
+    ("design", "UI/UX Design"),
+    ("marketing", "Digital Marketing & SEO"),
+    ("finance", "Finance & Accounting"),
+    ("hr", "HR & Recruiting"),
+]
+GROUP_IDS = [g for g, _ in GROUPS]
+
+# ---------------------------------------------------------------- titles of openings
+
+TITLE = {
+    "ai": r"\b(?:ai|a\.i\.|ml|mlops|llms?|genai|gen ai|generative ai|machine learning|deep learning|nlp|natural language|"
+          r"computer vision|applied scientist|research scientist|research engineer|ai engineer|ai researcher|"
+          r"prompt engineer\w*|ai/ml|ml/ai|reinforcement learning|speech scientist|perception engineer|"
+          r"model (?:training|evaluation)|inference engineer|ai product engineer|forward deployed)\b",
+    "dev": r"\b(?:software|developer|programmer|sde(?:\s?(?:i{1,3}|[1-3]))?|swe|front[- ]?end|back[- ]?end|full[- ]?stack|"
+           r"web developer|mobile engineer|android|ios|flutter|react native|react|node\.?js|java|python developer|"
+           r"golang|go engineer|rust|\.net|c\+\+|ruby|php|kotlin|swift|typescript|javascript|qa engineer|"
+           r"test automation|sdet|quality engineer|game developer|engineering manager|member of technical staff|"
+           r"mts|solutions engineer|embedded software|firmware|application engineer|api engineer|product engineer)\b",
+    "data": r"\b(?:data scien\w*|data analy\w*|data engineer\w*|analytics engineer|business intelligence|bi developer|"
+            r"bi analyst|bi engineer|analytics|analyst,? (?:data|product|business|marketing)|business analyst|"
+            r"statistician|quantitative analyst|data architect|etl|database|dba|insights analyst|decision scien\w*|"
+            r"power bi|tableau|looker|snowflake|databricks|data platform|data operations)\b",
+    "cloud": r"\b(?:devops|dev ops|devsecops|sre|site reliability|platform engineer\w*|cloud|infrastructure|infra|"
+             r"kubernetes|k8s|aws|azure|gcp|systems engineer|system administrator|sysadmin|linux engineer|"
+             r"network engineer|release engineer|build engineer|production engineer|observability|"
+             r"reliability engineer|devex|developer productivity|storage engineer)\b",
+    "security": r"\b(?:security|cyber\w*|infosec|penetration|pentest\w*|soc analyst|soc engineer|appsec|application security|"
+                r"product security|threat|incident respon\w*|vulnerability|red team|blue team|iam engineer|"
+                r"identity and access|grc|governance,? risk|detection engineer|malware|forensic\w*|ciso|trust and safety engineer)\b",
+    "product": r"\b(?:product manager|product management|product owner|product lead|head of product|vp,? product|"
+               r"director,? product|chief product|group product manager|gpm|principal product|senior product manager|"
+               r"product operations|product ops|technical product manager|tpm|apm|associate product manager|"
+               r"product strateg\w*|product analyst|growth product manager)\b",
+    "design": r"\b(?:designer|ux|ui|user experience|user interface|interaction design\w*|visual design\w*|"
+              r"product design\w*|design lead|head of design|design manager|design director|ux research\w*|"
+              r"user research\w*|content designer|ux writer|design systems?|motion design\w*|brand design\w*|"
+              r"graphic design\w*|illustrator|creative director|art director)\b",
+    "marketing": r"\b(?:marketing|marketer|seo|sem|ppc|paid (?:search|social|media)|performance marketing|growth marketing|"
+                 r"growth manager|demand gen\w*|lifecycle|crm manager|email marketing|content (?:marketing|strateg\w*|writer|manager|lead|creator)|"
+                 r"copywriter|social media|community manager|brand manager|brand marketing|product marketing|pmm|"
+                 r"communications|public relations|\bpr\b|media buyer|acquisition manager|influencer|go-to-market|gtm|"
+                 r"field marketing|partner marketing|events? manager|digital marketing|aso|app store optimi[sz]ation)\b",
+    "finance": r"\b(?:accountant|accounting|accounts (?:payable|receivable)|finance|financial|fp&a|controller|comptroller|"
+               r"treasury|treasurer|tax|audit\w*|bookkeep\w*|chartered accountant|\bca\b|cpa|cfa|cfo|payroll|"
+               r"billing|revenue (?:accountant|operations)|credit analyst|investment analyst|equity research|"
+               r"actuar\w*|underwrit\w*|risk analyst|financial analyst|corporate development|m&a|valuation|"
+               r"procurement|purchasing|reconciliation|order to cash|procure to pay)\b",
+    "hr": r"\b(?:recruit\w*|talent acquisition|talent partner|sourcer|sourcing specialist|hr|h\.r\.|human resources|"
+          r"people (?:partner|operations|ops|business partner|team|lead|manager|programs?)|hrbp|chief people|"
+          r"head of people|compensation|benefits|total rewards|learning (?:and|&) development|l&d|"
+          r"talent management|talent development|employee experience|employee relations|workforce planning|"
+          r"hr generalist|hris|payroll)\b",
+}
+TITLE_RE = {g: re.compile(p, re.I) for g, p in TITLE.items()}
+
+# Titles that match a word above but are not that kind of job.
+NOT = {
+    "ai": r"\b(?:sales|account executive|recruit\w*|marketing|account manager|customer success|support)\b",
+    "dev": r"\b(?:sales|account executive|recruit\w*|marketing|support engineer|customer support|technical writer|"
+           r"java(?:script)? trainer|teacher|tutor|electrical|mechanical|civil|hardware engineer)\b",
+    "data": r"\b(?:sales|recruit\w*|account executive|data entry|data center technician|security analyst|"
+            r"financial analyst|credit analyst|risk analyst|marketing analyst)\b",
+    "cloud": r"\b(?:sales|account executive|recruit\w*|marketing|cloud kitchen|customer success|security)\b",
+    "security": r"\b(?:security guard|security officer|social security|securities|loss prevention|recruit\w*|sales|"
+                r"account executive|marketing)\b",
+    "product": r"\b(?:sales|recruit\w*|product marketing|production)\b",
+    "design": r"\b(?:sales|recruit\w*|interior|fashion|hair|landscape|chip design|asic|vlsi|circuit|pcb|"
+              r"mechanical design|design engineer|designer babies)\b",
+    "marketing": r"\b(?:recruit\w*|software engineer|data scientist|telemarketing|network marketing|mlm)\b",
+    "finance": r"\b(?:sales|recruit\w*|software engineer|engineering manager|data scientist|financial times|"
+               r"tax(?:i|onomy)|product manager|designer)\b",
+    "hr": r"\b(?:sales|software engineer|engineering|data scientist|hrv|hr? ?\d|chrome|marketing)\b",
+}
+NOT_RE = {g: re.compile(p, re.I) for g, p in NOT.items()}
+
+
+def groups_for_title(title):
+    """The groups an opening belongs to. Most titles have one; some have two (an ML platform engineer)."""
+    t = (title or "").strip()
+    out = []
+    for g in GROUP_IDS:
+        if TITLE_RE[g].search(t) and not NOT_RE[g].search(t):
+            out.append(g)
+    # A data scientist doing ML work stays in data and AI; a security cloud role stays in security only.
+    if "security" in out and "cloud" in out:
+        out.remove("cloud")
+    if "ai" in out and "dev" in out and not re.search(r"\b(software|full[- ]?stack|back[- ]?end|front[- ]?end)\b", t, re.I):
+        out.remove("dev")
+    if "product" in out and "design" in out and re.search(r"\bdesign", t, re.I):
+        out.remove("product")
+    return out[:2]
+
+# ---------------------------------------------------------------- seniority
+
+ENTRY_RE = re.compile(r"\b(?:intern|internship|graduate|new grad|grad(?:uate)? (?:program|scheme)|junior|jr\.?|"
+                      r"entry[- ]level|trainee|apprentice\w*|fresher|early career|associate (?:software|engineer|analyst|developer)|"
+                      r"campus|university|student|working student|werkstudent|placement|co-?op)\b", re.I)
+SENIOR_RE = re.compile(r"\b(?:senior|sr\.?|staff|principal|lead|head|director|vp|vice president|chief|architect|"
+                       r"distinguished|fellow)\b", re.I)
+
+
+def level_of(title):
+    t = title or ""
+    if ENTRY_RE.search(t):
+        return "entry"
+    if SENIOR_RE.search(t):
+        return "senior"
+    return "mid"
+
+
+INTERN_RE = re.compile(r"\b(?:intern|internship|werkstudent|working student|placement|co-?op)\b", re.I)
+CONTRACT_RE = re.compile(r"\b(?:contract|contractor|freelance|temporary|temp|fixed[- ]term|part[- ]time)\b", re.I)
+
+
+def type_of(title, raw_type=""):
+    blob = f"{title} {raw_type}"
+    if INTERN_RE.search(blob):
+        return "intern"
+    if CONTRACT_RE.search(blob):
+        return "contract"
+    return ""
+
+# ---------------------------------------------------------------- places
+
+IN_RE = re.compile(r"\b(?:india|bengaluru|bangalore|hyderabad|mumbai|pune|chennai|gurgaon|gurugram|noida|delhi|"
+                   r"new delhi|ncr|kolkata|ahmedabad|jaipur|kochi|cochin|trivandrum|thiruvananthapuram|coimbatore|"
+                   r"indore|chandigarh|mohali|nagpur|bhubaneswar|lucknow|vadodara|surat|mysore|mysuru|goa|"
+                   r"visakhapatnam|vizag|mangalore|navi mumbai|thane)\b", re.I)
+US_STATES = ("alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|"
+             "illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|"
+             "mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|"
+             "north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|"
+             "south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming")
+US_ABBR = ("AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|"
+           "OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC")
+US_RE = re.compile(r"\b(?:united states|usa|u\.s\.a?\.?|us|america|americas|north america|" + US_STATES +
+                   r"|san francisco|sf bay area|bay area|silicon valley|new york city|nyc|seattle|austin|boston|chicago|"
+                   r"los angeles|denver|atlanta|miami|dallas|houston|san jose|san diego|palo alto|mountain view|"
+                   r"menlo park|sunnyvale|redwood city|santa clara|brooklyn|pittsburgh|philadelphia|portland|"
+                   r"salt lake city|raleigh|phoenix|minneapolis|detroit|nashville|columbus|washington,? d\.?c\.?)\b", re.I)
+US_ABBR_RE = re.compile(r"(?:,\s*|\s-\s|\()(?:" + US_ABBR + r")\b(?!\s*\d)")
+UK_RE = re.compile(r"\b(?:united kingdom|uk|u\.k\.|great britain|britain|england|scotland|wales|northern ireland|"
+                   r"london|manchester|birmingham|edinburgh|glasgow|bristol|leeds|cambridge|oxford|belfast|"
+                   r"cardiff|liverpool|newcastle|nottingham|sheffield|reading|brighton|milton keynes)\b", re.I)
+EU_RE = re.compile(r"\b(?:europe|european union|eu|emea|eea|germany|deutschland|berlin|munich|münchen|hamburg|frankfurt|"
+                   r"cologne|köln|stuttgart|düsseldorf|france|paris|lyon|toulouse|netherlands|amsterdam|rotterdam|"
+                   r"utrecht|eindhoven|the hague|ireland|dublin|cork|spain|madrid|barcelona|valencia|portugal|lisbon|"
+                   r"porto|italy|milan|rome|turin|poland|warsaw|krakow|kraków|wroclaw|wrocław|gdansk|sweden|stockholm|"
+                   r"gothenburg|malmö|denmark|copenhagen|finland|helsinki|norway|oslo|belgium|brussels|antwerp|"
+                   r"austria|vienna|wien|switzerland|zurich|zürich|geneva|basel|czech|czechia|prague|brno|"
+                   r"romania|bucharest|cluj|hungary|budapest|greece|athens|estonia|tallinn|latvia|riga|lithuania|"
+                   r"vilnius|bulgaria|sofia|croatia|zagreb|serbia|belgrade|slovakia|bratislava|slovenia|ljubljana|"
+                   r"luxembourg|cyprus|malta|ukraine|kyiv)\b", re.I)
+REMOTE_RE = re.compile(r"\b(?:remote|anywhere|worldwide|work from home|wfh|distributed|global|fully remote|telecommute)\b", re.I)
+ANYWHERE_RE = re.compile(r"^\s*(?:remote|anywhere|worldwide|global|remote[ ,-]*(?:anywhere|worldwide|global))\s*$|"
+                         r"\b(?:anywhere in the world|work from anywhere|worldwide|anywhere)\b", re.I)
+APAC_RE = re.compile(r"\b(?:apac|asia|asia[- ]pacific|south asia)\b", re.I)
+
+
+def place_of(location, remote_hint=False):
+    """Returns (regions, remote, anywhere) for a location text. regions is a sorted list of
+    "in", "us", "uk", "eu". anywhere is True when a remote opening names no country limit."""
+    loc = (location or "").strip()
+    regions = set()
+    if IN_RE.search(loc):
+        regions.add("in")
+    if UK_RE.search(loc):
+        regions.add("uk")
+    if EU_RE.search(loc):
+        regions.add("eu")
+        if re.search(r"\b(?:emea|europe)\b", loc, re.I) and not re.search(r"\b(?:eu|european union)\b", loc, re.I):
+            regions.add("uk")
+    us_text = re.sub(r"\b(?:new south wales|washington state university)\b", "", loc, flags=re.I)
+    if US_RE.search(us_text) or US_ABBR_RE.search(loc):
+        # "Georgia" alone could be the country, "America" could be Latin America; keep it simple.
+        if not re.search(r"\b(?:latin america|south america|latam)\b", loc, re.I) or re.search(r"\b(?:united states|usa|us)\b", loc, re.I):
+            regions.add("us")
+    if APAC_RE.search(loc):
+        regions.add("in")
+    remote = bool(remote_hint or REMOTE_RE.search(loc))
+    anywhere = remote and not regions and (not loc or bool(ANYWHERE_RE.search(loc)) or loc.lower() in ("remote", "remote job"))
+    return sorted(regions), remote, anywhere
+
+# ---------------------------------------------------------------- feed posts
+
+# Words that tie a post to a group. A post from a source that covers several groups lands only in
+# the groups whose words it uses.
+TOPIC = {
+    "ai": r"\b(?:ai|a\.i\.|artificial intelligence|machine learning|ml|deep learning|llms?|large language models?|"
+          r"genai|generative ai|gpt\w*|chatgpt|openai|anthropic|claude|gemini|copilot|mistral|llama|deepseek|"
+          r"hugging ?face|transformers?|neural|agents?|agentic|rag|fine-?tun\w*|prompt\w*|diffusion|inference|"
+          r"embeddings?|nlp|computer vision|mlops|pytorch|tensorflow|nvidia)\b",
+    "dev": r"\b(?:software|developers?|programming|programmers?|coding|code|engineers?|engineering|javascript|typescript|"
+           r"python|java|kotlin|swift|rust|golang|go \d|c\+\+|c#|\.net|react|node\.?js|next\.?js|vue|angular|"
+           r"android|ios|flutter|web dev\w*|frontend|front-end|backend|back-end|full-?stack|api|apis|sdk|"
+           r"github|git|open source|framework|compiler|ide|vs code|devtools|database|sql|microservices|"
+           r"system design|architecture|testing|debug\w*|refactor\w*|leetcode|tech interviews?)\b",
+    "data": r"\b(?:data|datasets?|analytics|analyst|data scien\w*|data engineer\w*|sql|python|pandas|polars|spark|"
+            r"databricks|snowflake|dbt|bigquery|redshift|warehouse|lakehouse|etl|elt|power bi|tableau|looker|"
+            r"excel|dashboards?|visuali[sz]\w*|statistics|statistical|regression|forecast\w*|a/b test\w*|"
+            r"business intelligence|bi|kaggle|jupyter|notebooks?|duckdb)\b",
+    "cloud": r"\b(?:cloud|aws|amazon web services|azure|gcp|google cloud|kubernetes|k8s|docker|containers?|devops|"
+             r"sre|site reliability|terraform|ansible|helm|ci/cd|ci-cd|pipelines?|serverless|lambda|"
+             r"infrastructure|platform engineering|observability|monitoring|prometheus|grafana|linux|"
+             r"outages?|incidents?|finops|cloudflare|edge|load balanc\w*|networking|vms?|virtual machines?)\b",
+    "security": r"\b(?:security|cyber\w*|hack\w*|breach\w*|ransomware|malware|phishing|vulnerabilit\w*|cve-\d+|"
+                r"exploit\w*|zero-?day|patch\w*|threat\w*|attackers?|apt\d*|botnet|ddos|infosec|soc|siem|edr|xdr|"
+                r"pentest\w*|penetration|encryption|passwords?|authentication|mfa|zero trust|firewall|"
+                r"data leak\w*|spyware|backdoor|cisa|nist|compliance|iso 27001|soc 2|appsec)\b",
+    "product": r"\b(?:product managers?|product management|pms?|product leaders?|product strategy|roadmaps?|"
+               r"product-led|plg|discovery|user research|customer interviews?|okrs?|prioriti[sz]\w*|"
+               r"product teams?|product market fit|pmf|launch\w*|feature\w*|retention|activation|onboarding|"
+               r"experiment\w*|a/b test\w*|growth|metrics|north star|jobs to be done|jtbd|stakeholders?|"
+               r"product ops|product designers?|product sense)\b",
+    "design": r"\b(?:design\w*|ux|ui|user experience|user interface|figma|sketch|adobe|photoshop|illustrator|"
+              r"framer|webflow|canva|prototyp\w*|wireframe\w*|typography|fonts?|colou?rs?|accessibility|a11y|"
+              r"usability|interaction|motion|animation|icons?|design systems?|css|layout|branding|logos?|"
+              r"visual|creative|ux research|user research|personas?)\b",
+    "marketing": r"\b(?:marketing|marketers?|seo|search engine|google search|ai overviews?|ai mode|serps?|rankings?|"
+                 r"keywords?|backlinks?|content marketing|social media|instagram|tiktok|youtube|linkedin|facebook|"
+                 r"meta ads|google ads|ppc|paid (?:search|social)|ads?|advertis\w*|campaigns?|brands?|branding|"
+                 r"influencers?|creators?|email marketing|newsletters?|crm|hubspot|analytics|ga4|conversion\w*|"
+                 r"cro|growth|engagement|audiences?|agency|agencies|media buying|programmatic|aeo|geo|"
+                 r"answer engines?|algorithm update|core update|traffic)\b",
+    "finance": r"\b(?:finance|financial|accounting|accountants?|audit\w*|tax\w*|gst|income tax|tds|itr|vat|irs|hmrc|"
+               r"cfo|controllers?|fp&a|budget\w*|forecast\w*|treasury|payroll|invoic\w*|bookkeeping|ledger|"
+               r"ifrs|gaap|ind as|icai|ca exams?|cpa|cfa|acca|cma|chartered|revenue recognition|cash flow|"
+               r"balance sheet|earnings|valuations?|m&a|fintech|payments?|banking|banks?|rbi|sebi|sec|"
+               r"compliance|excel|erp|sap|oracle|netsuite|quickbooks|xero|tally|zoho books|close process|"
+               r"accounts payable|accounts receivable|credit|risk|investment\w*|interest rates?)\b",
+    "hr": r"\b(?:hr|human resources|people teams?|recruit\w*|hiring|hires?|talent|employees?|employers?|workforce|"
+          r"workplace|employment|layoffs?|job cuts|redundanc\w*|attrition|retention|onboarding|compensation|"
+          r"salar\w*|pay|wages?|benefits|payroll|performance reviews?|appraisals?|engagement|culture|"
+          r"remote work|hybrid work|return to office|rto|four-day week|labou?r|unions?|dei|diversity|"
+          r"learning and development|l&d|upskill\w*|reskill\w*|leadership|managers?|chro|hris|ats|"
+          r"interviews?|candidates?|job seekers?|gig workers?|labour codes?|epfo|pf|gratuity)\b",
+}
+TOPIC_RE = {g: re.compile(p, re.I) for g, p in TOPIC.items()}
+
+# Posts that are about careers and the job market in general. Sources marked "career" keep only these,
+# and every group gets them when the post also uses that group's words.
+CAREER_RE = re.compile(r"\b(?:jobs?|hiring|hires?|layoffs?|laid off|job cuts|fired|redundanc\w*|recruit\w*|"
+                       r"careers?|salar\w*|pay ?(?:hike|rise|raise|cut)s?|appraisals?|freshers?|graduates?|"
+                       r"campus placements?|placements?|internships?|interviews?|resumes?|cvs?|job market|"
+                       r"unemployment|employment|workforce|skills? gap|upskill\w*|reskill\w*|offer letters?|"
+                       r"work from home|remote work|return to office|rto|h-?1b|visas?|green card|job seekers?|"
+                       r"headcount|attrition|notice period|onboarding delays?)\b", re.I)
+
+
+def topics_for(text, allowed):
+    """Groups out of [allowed] whose words appear in text."""
+    return [g for g in allowed if TOPIC_RE[g].search(text)]
