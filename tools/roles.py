@@ -23,14 +23,15 @@ TITLE = {
     "ai": r"\b(?:ai|a\.i\.|ml|mlops|llms?|genai|gen ai|generative ai|machine learning|deep learning|nlp|natural language|"
           r"computer vision|applied scientist|research scientist|research engineer|ai engineer|ai researcher|"
           r"prompt engineer\w*|ai/ml|ml/ai|reinforcement learning|speech scientist|perception engineer|"
-          r"model (?:training|evaluation)|inference engineer|ai product engineer|forward deployed)\b",
+          r"model (?:training|evaluation)|inference engineer|ai product engineer)\b",
     "dev": r"\b(?:software|developer|programmer|sde(?:\s?(?:i{1,3}|[1-3]))?|swe|front[- ]?end|back[- ]?end|full[- ]?stack|"
            r"web developer|mobile engineer|android|ios|flutter|react native|react|node\.?js|java|python developer|"
            r"golang|go engineer|rust|\.net|c\+\+|ruby|php|kotlin|swift|typescript|javascript|qa engineer|"
            r"test automation|sdet|quality engineer|game developer|engineering manager|member of technical staff|"
            r"mts|solutions engineer|embedded software|firmware|application engineer|api engineer|product engineer)\b",
     "data": r"\b(?:data scien\w*|data analy\w*|data engineer\w*|analytics engineer|business intelligence|bi developer|"
-            r"bi analyst|bi engineer|analytics|analyst,? (?:data|product|business|marketing)|business analyst|"
+            r"bi analyst|bi engineer|analytics (?:engineer|manager|lead|specialist|consultant|analyst|director|intern)|"
+            r"(?:data|product|business|marketing|reporting|insights) analy\w*|analyst,? (?:data|product|business|marketing)|"
             r"statistician|quantitative analyst|data architect|etl|database|dba|insights analyst|decision scien\w*|"
             r"power bi|tableau|looker|snowflake|databricks|data platform|data operations)\b",
     "cloud": r"\b(?:devops|dev ops|devsecops|sre|site reliability|platform engineer\w*|cloud|infrastructure|infra|"
@@ -51,7 +52,8 @@ TITLE = {
     "marketing": r"\b(?:marketing|marketer|seo|sem|ppc|paid (?:search|social|media)|performance marketing|growth marketing|"
                  r"growth manager|demand gen\w*|lifecycle|crm manager|email marketing|content (?:marketing|strateg\w*|writer|manager|lead|creator)|"
                  r"copywriter|social media|community manager|brand manager|brand marketing|product marketing|pmm|"
-                 r"communications|public relations|\bpr\b|media buyer|acquisition manager|influencer|go-to-market|gtm|"
+                 r"communications (?:manager|lead|director|specialist|officer)|corporate communications|public relations|"
+                 r"media buyer|user acquisition|influencer|go-to-market|gtm|"
                  r"field marketing|partner marketing|events? manager|digital marketing|aso|app store optimi[sz]ation)\b",
     "finance": r"\b(?:accountant|accounting|accounts (?:payable|receivable)|finance|financial|fp&a|controller|comptroller|"
                r"treasury|treasurer|tax|audit\w*|bookkeep\w*|chartered accountant|\bca\b|cpa|cfa|cfo|payroll|"
@@ -68,8 +70,10 @@ TITLE_RE = {g: re.compile(p, re.I) for g, p in TITLE.items()}
 
 # Titles that match a word above but are not that kind of job.
 NOT = {
-    "ai": r"\b(?:sales|account executive|recruit\w*|marketing|account manager|customer success|support)\b",
+    "ai": r"\b(?:sales|account executive|recruit\w*|marketing|account manager|customer success|support|verkauf\w*|vertrieb\w*|"
+          r"business development|product manager)\b",
     "dev": r"\b(?:sales|account executive|recruit\w*|marketing|support engineer|customer support|technical writer|"
+           r"verkauf\w*|vertrieb\w*|kundenberat\w*|account manager|business development|"
            r"java(?:script)? trainer|teacher|tutor|electrical|mechanical|civil|hardware engineer)\b",
     "data": r"\b(?:sales|recruit\w*|account executive|data entry|data center technician|security analyst|"
             r"financial analyst|credit analyst|risk analyst|marketing analyst)\b",
@@ -105,7 +109,7 @@ def groups_for_title(title):
 
 # ---------------------------------------------------------------- seniority
 
-ENTRY_RE = re.compile(r"\b(?:intern|internship|graduate|new grad|grad(?:uate)? (?:program|scheme)|junior|jr\.?|"
+ENTRY_RE = re.compile(r"\b(?:intern|internship|stagiaire|stage|praktikum|praktikant\w*|graduate|new grad|grad(?:uate)? (?:program|scheme)|junior|jr\.?|"
                       r"entry[- ]level|trainee|apprentice\w*|fresher|early career|associate (?:software|engineer|analyst|developer)|"
                       r"campus|university|student|working student|werkstudent|placement|co-?op)\b", re.I)
 SENIOR_RE = re.compile(r"\b(?:senior|sr\.?|staff|principal|lead|head|director|vp|vice president|chief|architect|"
@@ -121,7 +125,7 @@ def level_of(title):
     return "mid"
 
 
-INTERN_RE = re.compile(r"\b(?:intern|internship|werkstudent|working student|placement|co-?op)\b", re.I)
+INTERN_RE = re.compile(r"\b(?:intern|internship|stagiaire|praktikum|praktikant\w*|werkstudent|working student|placement|co-?op)\b", re.I)
 CONTRACT_RE = re.compile(r"\b(?:contract|contractor|freelance|temporary|temp|fixed[- ]term|part[- ]time)\b", re.I)
 
 

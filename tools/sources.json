@@ -2928,8 +2928,7 @@
   "desc": "GA4 and marketing tools",
   "url": "https://blog.google/products/marketingplatform/rss/",
   "pf": [
-   "marketing",
-   "data"
+   "marketing"
   ],
   "rg": [],
   "on": true,
@@ -3055,7 +3054,8 @@
    "in"
   ],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-stripe",
@@ -3106,6 +3106,38 @@
   "filter": "product"
  },
  {
+  "id": "t-bersin",
+  "name": "Josh Bersin",
+  "tab": "tools",
+  "group": "HR technology",
+  "home": "https://joshbersin.com",
+  "desc": "New HR tech and AI tools",
+  "url": "https://joshbersin.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-hrgrapevine-tech",
+  "name": "HR Grapevine HR Tech",
+  "tab": "tools",
+  "group": "HR technology",
+  "home": "https://www.hrgrapevine.com",
+  "desc": "HR software in practice",
+  "url": "https://www.hrgrapevine.com/rss",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "require_title": "^HR Tech"
+ },
+ {
   "id": "t-zoho",
   "name": "Zoho",
   "tab": "tools",
@@ -3135,7 +3167,8 @@
   ],
   "rg": [],
   "on": true,
-  "learn": "all"
+  "learn": "all",
+  "require_title": "course|free|certificat|learn|class|degree|bootcamp|mooc|tutorial|skills?|udemy|coursera|edx|program"
  },
  {
   "id": "l-coursera",
@@ -3853,8 +3886,7 @@
   ],
   "on": true,
   "topic": "none",
-  "free": true,
-  "learn": "all"
+  "free": true
  },
  {
   "id": "l-aihr",

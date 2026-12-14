@@ -28,7 +28,7 @@ PER_DAY = 3                           # posts a day per source at "Normal"; a so
 MAX_PER_DAY = 10                      # the most any reader can pick ("More")
 LATE_SECS = 3 * 3600
 SUMMARY_LEN = 240
-JOB_DAYS = 21                         # openings first seen in the last 3 weeks
+JOB_DAYS = 30                         # openings first seen in the last 30 days
 JOB_CAP = 2500                        # most openings per group file
 STATE_VERSION = 1
 report = []
@@ -242,6 +242,8 @@ def passes(src, tab, title, summary, link):
         return False
     if src.get("require") and not re.search(src["require"], blob, re.I):
         return False
+    if src.get("require_title") and not re.search(src["require_title"], title, re.I):
+        return False
     if src.get("skip") and re.search(src["skip"], title, re.I):
         return False
     if src.get("filter") == "product" and not is_launch(title):
@@ -257,6 +259,7 @@ def passes(src, tab, title, summary, link):
 
 def posts_from(src, tab, entries):
     out = []
+    entries = sorted(entries, key=lambda e: -(when(e) or 0))
     for e in entries[:src.get("max", 40)]:
         link, title = e.get("link"), text(e.get("title"))
         if not link or not title:
@@ -473,9 +476,8 @@ def board_smartrecruiters(token, name):
     out = []
     for r in d.get("content", []):
         loc = r.get("location") or {}
-        place = ", ".join(x for x in [loc.get("city"), loc.get("region"), loc.get("country")] if x)
-        if loc.get("country"):
-            place += f" ({loc.get('country').upper()})"
+        country = COUNTRY_CODES.get((loc.get("country") or "").lower(), "")
+        place = ", ".join(x for x in [loc.get("city"), country] if x)
         url = f"https://jobs.smartrecruiters.com/{token}/{r['id']}"
         j = norm_job("sr", f"{token}:{r['id']}", r.get("name"), name, place, url,
                      posted=iso_ts(r.get("releasedDate")), remote=bool(loc.get("remote")),
@@ -486,7 +488,11 @@ def board_smartrecruiters(token, name):
 
 
 COUNTRY_CODES = {"in": "India", "us": "United States", "gb": "United Kingdom", "uk": "United Kingdom",
-                 "de": "Germany", "fr": "France", "nl": "Netherlands", "ie": "Ireland", "es": "Spain"}
+                 "de": "Germany", "fr": "France", "nl": "Netherlands", "ie": "Ireland", "es": "Spain", "it": "Italy",
+                 "pl": "Poland", "pt": "Portugal", "se": "Sweden", "dk": "Denmark", "fi": "Finland", "no": "Norway",
+                 "be": "Belgium", "at": "Austria", "ch": "Switzerland", "cz": "Czechia", "ro": "Romania", "hu": "Hungary",
+                 "gr": "Greece", "ca": "Canada", "au": "Australia", "sg": "Singapore", "jp": "Japan", "br": "Brazil",
+                 "mx": "Mexico", "cn": "China", "ae": "United Arab Emirates"}
 
 
 def fix_country(s):
@@ -596,8 +602,10 @@ def board_arbeitnow():
         except Exception:
             break
         for r in d.get("data", []):
-            j = norm_job("an", r.get("slug"), r.get("title"), r.get("company_name"),
-                         f"{r.get('location') or ''}, Germany" if r.get("location") and "germany" not in (r.get("location") or "").lower() else r.get("location"),
+            loc = r.get("location") or ""
+            if not roles.place_of(loc)[0]:
+                loc = f"{loc}, Germany" if loc else "Germany"
+            j = norm_job("an", r.get("slug"), r.get("title"), r.get("company_name"), loc,
                          r.get("url"), posted=iso_ts(r.get("created_at")), remote=bool(r.get("remote")),
                          raw_type=" ".join(r.get("job_types") or []))
             if j:
@@ -689,7 +697,9 @@ def board_hn():
         parts = [p.strip() for p in re.split(r"\s+\|\s+", first) if p.strip()]
         if len(parts) < 3:
             continue
-        company = parts[0][:60]
+        company = parts[0][:60].strip("* ")
+        if re.search(r"no longer|closed|filled", first, re.I) or parts[0].startswith("*"):
+            continue
         role = next((p for p in parts[1:] if roles.groups_for_title(p)), None)
         if not role:
             continue
@@ -748,7 +758,6 @@ BOARDS = {
     "j-workingnomads": (3, board_workingnomads),
     "j-arbeitnow": (3, board_arbeitnow),
     "j-rwfa": (1, lambda: board_rss_at("rw", "https://www.realworkfromanywhere.com/rss.xml", "Worldwide", True)),
-    "j-jobspresso": (2, lambda: board_rss_at("jp", "https://jobspresso.co/feed/?post_type=job_listing", "Worldwide", True)),
     "j-nodesk": (2, lambda: board_rss_at("nd", "https://nodesk.co/remote-jobs/index.xml", "Worldwide", True)),
     "j-berlinstartupjobs": (3, lambda: board_rss_at("bs", "https://berlinstartupjobs.com/feed/", "Berlin, Germany", False)),
     "j-hasjob": (2, board_hasjob),
