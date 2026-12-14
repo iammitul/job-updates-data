@@ -681,11 +681,6 @@
 },
 {
 "ats": "workday",
-"token": "walmart|wd5|WalmartExternal",
-"name": "Walmart"
-},
-{
-"ats": "workday",
 "token": "paypal|wd1|jobs",
 "name": "PayPal"
 },
@@ -693,11 +688,6 @@
 "ats": "workday",
 "token": "mastercard|wd1|CorporateCareers",
 "name": "Mastercard"
-},
-{
-"ats": "workday",
-"token": "dell|wd1|External",
-"name": "Dell"
 },
 {
 "ats": "workday",
@@ -716,18 +706,8 @@
 },
 {
 "ats": "workday",
-"token": "autodesk|wd1|Ext",
-"name": "Autodesk"
-},
-{
-"ats": "workday",
 "token": "crowdstrike|wd5|crowdstrikecareers",
 "name": "CrowdStrike"
-},
-{
-"ats": "workday",
-"token": "accenture|wd103|AccentureCareers",
-"name": "Accenture"
 },
 {
 "ats": "workday",
@@ -741,21 +721,6 @@
 },
 {
 "ats": "workday",
-"token": "qualcomm|wd5|External",
-"name": "Qualcomm"
-},
-{
-"ats": "workday",
-"token": "amd|wd1|External",
-"name": "AMD"
-},
-{
-"ats": "workday",
-"token": "thomsonreuters|wd5|External_Career_Site",
-"name": "Thomson Reuters"
-},
-{
-"ats": "workday",
 "token": "blackrock|wd1|BlackRock_Professional",
 "name": "BlackRock"
 },
@@ -766,23 +731,8 @@
 },
 {
 "ats": "workday",
-"token": "unilever|wd3|Unilever_Experienced_Careers",
-"name": "Unilever"
-},
-{
-"ats": "workday",
-"token": "expedia|wd5|search",
-"name": "Expedia Group"
-},
-{
-"ats": "workday",
 "token": "ghr|wd1|Lateral-US",
 "name": "Bank of America"
-},
-{
-"ats": "workday",
-"token": "wellsfargo|wd1|WellsFargoJobs",
-"name": "Wells Fargo"
 },
 {
 "ats": "workday",
@@ -793,26 +743,6 @@
 "ats": "workday",
 "token": "pwc|wd3|Global_Experienced_Careers",
 "name": "PwC"
-},
-{
-"ats": "workday",
-"token": "kpmg|wd3|KPMG_Careers",
-"name": "KPMG"
-},
-{
-"ats": "workday",
-"token": "deloitte|wd1|DTTL",
-"name": "Deloitte"
-},
-{
-"ats": "workday",
-"token": "ey|wd3|EY_Careers",
-"name": "EY"
-},
-{
-"ats": "workday",
-"token": "hsbc|wd3|external",
-"name": "HSBC"
 },
 {
 "ats": "workday",
@@ -828,45 +758,5 @@
 "ats": "workday",
 "token": "micron|wd1|External",
 "name": "Micron"
-},
-{
-"ats": "workday",
-"token": "ibm|wd1|IBM",
-"name": "IBM"
-},
-{
-"ats": "workday",
-"token": "oracle|wd1|External",
-"name": "Oracle"
-},
-{
-"ats": "workday",
-"token": "sap|wd3|SAPCareers",
-"name": "SAP"
-},
-{
-"ats": "workday",
-"token": "siemens|wd3|Siemens",
-"name": "Siemens"
-},
-{
-"ats": "workday",
-"token": "linkedin|wd1|jobs",
-"name": "LinkedIn"
-},
-{
-"ats": "workday",
-"token": "verizon|wd12|verizon-careers",
-"name": "Verizon"
-},
-{
-"ats": "workday",
-"token": "att|wd1|ATTGeneral",
-"name": "AT&T"
-},
-{
-"ats": "workday",
-"token": "capgemini|wd3|Capgemini",
-"name": "Capgemini"
 }
 ]
