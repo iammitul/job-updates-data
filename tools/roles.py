@@ -252,7 +252,8 @@ TOPIC_RE = {g: re.compile(p, re.I) for g, p in TOPIC.items()}
 
 # Posts that are about careers and the job market in general. Sources marked "career" keep only these,
 # and every group gets them when the post also uses that group's words.
-CAREER_RE = re.compile(r"\b(?:jobs?|hiring|hires?|layoffs?|laid off|job cuts|fired|redundanc\w*|recruit\w*|"
+CAREER_RE = re.compile(r"\b(?:jobs?|hiring|hires?|layoffs?|laid off|lays? off|laying off|cuts? (?:\d[\d,]* )?(?:jobs|staff|workers|employees|roles)|"
+                       r"job cuts|workforce reduction|hiring freeze|to hire|fired|redundanc\w*|recruit\w*|"
                        r"careers?|salar\w*|pay ?(?:hike|rise|raise|cut)s?|appraisals?|freshers?|graduates?|"
                        r"campus placements?|placements?|internships?|interviews?|resumes?|cvs?|job market|"
                        r"unemployment|employment|workforce|skills? gap|upskill\w*|reskill\w*|offer letters?|"

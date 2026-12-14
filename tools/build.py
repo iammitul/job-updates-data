@@ -111,12 +111,15 @@ def iso_ts(s):
         except Exception:
             pass
     try:
-        parsed = feedparser._parse_date(s)
-        if parsed:
-            return calendar.timegm(parsed)
+        import email.utils
+        return int(email.utils.parsedate_to_datetime(s).timestamp())
     except Exception:
         pass
-    return None
+    try:
+        import datetime
+        return int(datetime.datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp())
+    except Exception:
+        return None
 
 
 # ================================================================ feeds
