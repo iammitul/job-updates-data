@@ -1,0 +1,18 @@
+name: Write check
+on:
+  push:
+    branches: [runner-check]
+permissions:
+  contents: write
+jobs:
+  dc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: curl -s -o /dev/null -w "remotive %{http_code}\n" https://remotive.com/api/remote-jobs?limit=1
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir o && cd o && echo ok > ok.txt && git init -q -b write-check && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm ok
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" write-check
