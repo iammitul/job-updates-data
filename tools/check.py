@@ -7,7 +7,7 @@ BUA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Ch
 
 def get(url, accept="*/*", ua=UA):
     req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": accept, "Accept-Language": "en"})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=20) as r:
         return r.read(), r.status
 
 def ts(e):
@@ -109,11 +109,19 @@ def one(c):
     return {**c, **r}
 
 cands = json.load(open(sys.argv[1]))
-with cf.ThreadPoolExecutor(16) as pool:
-    res = list(pool.map(one, cands))
-print("=====BEGIN=====")
-for r in res:
-    print("R " + json.dumps(r, ensure_ascii=False))
-print("=====END=====")
-ok = sum(1 for r in res if r.get("ok"))
-print(f"{ok}/{len(res)} ok")
+import os, threading
+print("=====BEGIN=====", flush=True)
+done = 0
+pool = cf.ThreadPoolExecutor(32)
+futs = {pool.submit(one, c): c for c in cands}
+try:
+    for f in cf.as_completed(futs, timeout=420):
+        r = f.result(); done += 1
+        print("R " + json.dumps(r, ensure_ascii=False), flush=True)
+except cf.TimeoutError:
+    for f, c in futs.items():
+        if not f.done():
+            print("R " + json.dumps({**c, "ok": False, "err": "hung"}), flush=True)
+print("=====END=====", flush=True)
+print(f"{done}/{len(cands)} finished", flush=True)
+os._exit(0)
