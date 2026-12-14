@@ -221,7 +221,8 @@ def groups_of(src, title, summary):
     if src.get("career"):
         if not roles.CAREER_RE.search(title):
             return []
-        hit = roles.topics_for(blob, allowed)
+        # HR words (hiring, pay) overlap with job-market words, so they do not narrow a post down.
+        hit = [g for g in roles.topics_for(blob, allowed) if g != "hr"]
         # General job-market news (layoffs, hiring, pay) matters to every group, and always to HR.
         out = hit or list(allowed)
         if "hr" in roles.GROUP_IDS and "hr" not in out:
