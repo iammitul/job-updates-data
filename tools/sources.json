@@ -4017,20 +4017,6 @@
   "on": true
  },
  {
-  "id": "j-jobspresso",
-  "name": "Jobspresso",
-  "tab": "jobs",
-  "group": "Remote boards",
-  "home": "https://jobspresso.co",
-  "desc": "Remote jobs",
-  "url": "",
-  "pf": [
-   "all"
-  ],
-  "rg": [],
-  "on": true
- },
- {
   "id": "j-nodesk",
   "name": "NoDesk",
   "tab": "jobs",
