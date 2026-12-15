@@ -856,7 +856,7 @@ BOARDS = {
 }
 COMPANY_HOURS = 3
 # Bump when the rules that turn a posting into a job change, so every board is read again at once.
-JOB_RULES = 2
+JOB_RULES = 3
 WORKDAY_PER_RUN = 8
 ATS = {"greenhouse": board_greenhouse, "lever": board_lever, "ashby": board_ashby, "smartrecruiters": board_smartrecruiters,
        "workday": board_workday}
