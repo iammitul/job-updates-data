@@ -383,11 +383,14 @@ HYBRID_RE = re.compile(r"\bhybrid\b", re.I)
 ONSITE_RE = re.compile(r"\b(?:on-?site|in[- ]office|office[- ]based|in person)\b", re.I)
 
 
+GENDER_RE = re.compile(r"\s*[\(\[]\s*(?:all genders?|[mwfdxhk](?:\s*[/|,]\s*(?:[mwfdxhk]|div|i|nb))+)\s*[\)\]]", re.I)
+
+
 def norm_job(board, jid, title, company, location, url, posted=None, remote=False, salary=None, raw_type="",
              logo=None, extra_place="", workplace=None):
     """workplace: "remote", "hybrid" or "onsite" when the board says so. It wins over a remote flag
     or the word Remote in a list of locations, because boards often mark hybrid jobs as remote."""
-    title = text(title)[:140]
+    title = GENDER_RE.sub("", text(title)).strip(" -–,")[:140]
     company = text(company)[:80]
     if not title or not company or not url:
         return None
@@ -757,6 +760,163 @@ def board_rss_at(code, url, default_place, remote):
     return out
 
 
+SAL_TXT_RE = re.compile(r"(€|£|\$|CHF|PLN|EUR|GBP|USD)?\s*([\d][\d.,'’ ]*\d)\s*(?:k|K)?\s*[-–]\s*(€|£|\$|CHF|PLN|EUR|GBP|USD)?\s*([\d][\d.,'’ ]*\d)\s*(k|K)?\s*(€|£|\$|CHF|PLN|EUR|GBP|USD)?")
+CUR_SIGN = {"€": "EUR", "£": "GBP", "$": "USD"}
+
+
+def salary_text(s):
+    """"[70.000 - 110.000 €]", "CHF 115'000 - 130'000", "$65,000-$80,000 per year" -> "€70K–€110K"."""
+    m = SAL_TXT_RE.search(s or "")
+    if not m:
+        return None
+    cur = m.group(1) or m.group(3) or m.group(6) or ""
+    cur = CUR_SIGN.get(cur, cur or "EUR")
+    def num(x):
+        return float(re.sub(r"[.,'’ ]", "", x))
+    lo, hi = num(m.group(2)), num(m.group(4))
+    if m.group(5):
+        lo, hi = lo * 1000, hi * 1000
+    if hi < 1000:
+        return None
+    return money(lo, hi, cur, "monthly" if cur == "PLN" and hi < 60000 else "")
+
+
+def board_at_feed(code, url, place):
+    """GermanTechJobs and its sister sites: "Title @ Company [salary]"."""
+    entries, err = fetch_feed(url)
+    if err and not entries:
+        raise RuntimeError(err)
+    out = []
+    for e in entries:
+        t, link = text(e.get("title")), e.get("link")
+        m = re.match(r"^(.*?)\s+@\s+(.*?)(?:\s*\[(.*?)\])?\s*$", t or "")
+        if not m or not link:
+            continue
+        j = norm_job(code, hid(link), m.group(1), m.group(2), place, link.split("?")[0], posted=when(e),
+                     salary=salary_text(m.group(3) or ""))
+        if j:
+            out.append(j)
+    return out
+
+
+def board_jobspresso():
+    entries, err = fetch_feed("https://jobspresso.co/?feed=job_feed")
+    if err and not entries:
+        raise RuntimeError(err)
+    out = []
+    for e in entries:
+        author = html.unescape(e.get("author") or "")
+        company, _, place = re.split(r"<br\s*/?>", author, maxsplit=1)[0], None, None
+        parts = re.split(r"<br\s*/?>\s*⚲", author)
+        company = text(parts[0])
+        place = text(e.get("job_listing_location") or (parts[1] if len(parts) > 1 else "")) or "Worldwide"
+        j = norm_job("jp", hid(e.get("link", "")), e.get("title"), company, place, e.get("link"), posted=when(e), remote=True)
+        if j:
+            out.append(j)
+    return out
+
+
+def board_dash_feed(code, url, place, remote):
+    """"Title — Company" feeds (RemoteWorker UK)."""
+    entries, err = fetch_feed(url)
+    if err and not entries:
+        raise RuntimeError(err)
+    out = []
+    for e in entries:
+        t = text(e.get("title"))
+        title, sep, company = t.rpartition(" — ")
+        if not sep:
+            continue
+        j = norm_job(code, hid(e.get("link", "")), title, company, place, e.get("link"), posted=when(e), remote=remote)
+        if j:
+            out.append(j)
+    return out
+
+
+def board_devremotely(url):
+    """"Title at Company", with "Company · Remote · London · 35K–40K GBP" opening the summary."""
+    entries, err = fetch_feed(url)
+    if err and not entries:
+        raise RuntimeError(err)
+    out = []
+    for e in entries:
+        t = text(e.get("title"))
+        m = re.match(r"^(.*)\s+at\s+(.+?)$", t)
+        if not m:
+            continue
+        first = text(e.get("summary") or "").split("Headquarters")[0]
+        bits = [b.strip() for b in first.split("·")]
+        place = ", ".join(b for b in bits[1:] if b and not re.search(r"\d", b) and b.lower() != "remote") or "Worldwide"
+        sal = salary_text(" ".join(b for b in bits[1:] if re.search(r"\d", b)).replace("K", "000").replace("k", "000"))
+        j = norm_job("dr", hid(e.get("link", "")), m.group(1), m.group(2), place, e.get("link"), posted=when(e),
+                     remote=True, salary=sal)
+        if j:
+            out.append(j)
+    return out
+
+
+def board_salesjobsnow():
+    entries, err = fetch_feed("https://salesjobs.now/feeds/rss.xml")
+    if err and not entries:
+        raise RuntimeError(err)
+    out = []
+    for e in entries:
+        t = text(e.get("title"))
+        sal = None
+        m = re.search(r"\(([^()]*\d[^()]*)\)\s*$", t)
+        if m:
+            sal = salary_text(m.group(1)); t = t[:m.start()].strip()
+        m = re.match(r"^(.*)\s+at\s+(.+?)$", t)
+        if not m:
+            continue
+        pm = re.match(r"\s*<p>(.*?)</p>", e.get("summary") or "")
+        place = text(pm.group(1)) if pm else "United States"
+        j = norm_job("sj", hid(e.get("link", "")), m.group(1), m.group(2), place, e.get("link", "").split("?")[0],
+                     posted=when(e), salary=sal)
+        if j:
+            out.append(j)
+    return out
+
+
+def board_authentic():
+    entries, err = fetch_feed("https://authenticjobs.com/?feed=job_feed")
+    if err and not entries:
+        raise RuntimeError(err)
+    out = []
+    for e in entries:
+        m = re.match(r"^(.*)\s+at\s+(.+?)$", text(e.get("title")))
+        if not m:
+            continue
+        summary = text(e.get("summary") or "")
+        lm = re.search(r"Location\s*:\s*([^:]{3,80}?)(?:\s+[A-Z][a-z]+\s*:|$)", summary)
+        place = lm.group(1) if lm else "United States"
+        j = norm_job("aj", hid(e.get("link", "")), m.group(1), m.group(2), place, e.get("link"), posted=when(e),
+                     remote=bool(re.search(r"\bremote\b", place, re.I)))
+        if j:
+            out.append(j)
+    return out
+
+
+def board_solidjobs():
+    """SOLID.Jobs public API (Poland). Links carry our campaign tag, as the API asks."""
+    out = []
+    for div in ("IT",):
+        d = get_json(f"https://solid.jobs/public-api/offers/{div}?campaign=job-updates-app")
+        for r in d.get("jobs", []):
+            sal = r.get("salary") or {}
+            money_s = money(sal.get("from"), sal.get("to"), sal.get("currency") or "PLN",
+                            "monthly" if (sal.get("period") or "").lower() == "month" else "")
+            locs = ", ".join(r.get("locations") or []) or "Poland"
+            j = norm_job("sd", r.get("jobOfferKey") or hid(r.get("url", "")), r.get("title"), r.get("company"),
+                         f"{locs}, Poland", r.get("url"), salary=money_s,
+                         remote=bool(r.get("isRemote")),
+                         workplace="remote" if r.get("isRemote") else ("hybrid" if r.get("isHybrid") else None),
+                         logo=r.get("companyLogoUrl"))
+            if j:
+                out.append(j)
+    return out
+
+
 def board_hasjob():
     entries, err = fetch_feed("https://hasjob.co/feed")
     if err and not entries:
@@ -853,6 +1013,16 @@ BOARDS = {
     "j-hasjob": (2, board_hasjob),
     "j-hn": (2, board_hn),
     "j-adzuna": (6, board_adzuna),
+    "j-germantechjobs": (3, lambda: board_at_feed("gt", "https://germantechjobs.de/rss", "Germany")),
+    "j-devitjobs-nl": (3, lambda: board_at_feed("dn", "https://devitjobs.nl/rss", "Netherlands")),
+    "j-swissdevjobs": (6, lambda: board_at_feed("sw", "https://swissdevjobs.ch/rss", "Switzerland")),
+    "j-solidjobs": (3, board_solidjobs),
+    "j-remoteworker-uk": (3, lambda: board_dash_feed("ru", "https://remoteworker.co.uk/feeds/all.xml", "United Kingdom", True)),
+    "j-jobspresso": (3, board_jobspresso),
+    "j-devremotely-ai": (3, lambda: board_devremotely("https://devremotely.com/feeds/aiml.xml")),
+    "j-devremotely-devops": (3, lambda: board_devremotely("https://devremotely.com/feeds/devops.xml")),
+    "j-salesjobsnow": (3, board_salesjobsnow),
+    "j-authenticjobs": (6, board_authentic),
 }
 COMPANY_HOURS = 3
 # Bump when the rules that turn a posting into a job change, so every board is read again at once.

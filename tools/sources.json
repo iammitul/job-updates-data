@@ -57,23 +57,6 @@
   "on": true
  },
  {
-  "id": "n-aim",
-  "name": "Analytics India Magazine",
-  "tab": "news",
-  "group": "Newsrooms",
-  "home": "https://analyticsindiamag.com",
-  "desc": "AI and data news from India",
-  "url": "https://analyticsindiamag.com/feed/",
-  "pf": [
-   "ai",
-   "data"
-  ],
-  "rg": [
-   "in"
-  ],
-  "on": true
- },
- {
   "id": "n-simonw",
   "name": "Simon Willison",
   "tab": "news",
@@ -1628,22 +1611,6 @@
   "topic": "none"
  },
  {
-  "id": "n-mintmoney",
-  "name": "Mint Money",
-  "tab": "news",
-  "group": "Finance news",
-  "home": "https://www.livemint.com/money",
-  "desc": "Money news from India",
-  "url": "https://www.livemint.com/rss/money",
-  "pf": [
-   "finance"
-  ],
-  "rg": [
-   "in"
-  ],
-  "on": false
- },
- {
   "id": "n-hrdive",
   "name": "HR Dive",
   "tab": "news",
@@ -2684,7 +2651,8 @@
   ],
   "rg": [],
   "on": false,
-  "filter": "product"
+  "filter": "product",
+  "changelog": true
  },
  {
   "id": "t-burp",
@@ -2731,7 +2699,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-mssecurity",
@@ -2746,7 +2715,8 @@
   ],
   "rg": [],
   "on": true,
-  "filter": "product"
+  "filter": "product",
+  "changelog": true
  },
  {
   "id": "t-snyk",
@@ -2776,7 +2746,8 @@
    "security"
   ],
   "rg": [],
-  "on": false
+  "on": false,
+  "changelog": true
  },
  {
   "id": "t-ghidra",
@@ -4491,22 +4462,6 @@
   "rg": []
  },
  {
-  "id": "t-nvidia-robotics",
-  "name": "NVIDIA Robotics",
-  "tab": "tools",
-  "group": "Robot software",
-  "home": "https://developer.nvidia.com/blog/category/robotics/",
-  "desc": "Isaac, Jetson and robot AI launches",
-  "url": "https://developer.nvidia.com/blog/category/robotics/feed/",
-  "pf": [
-   "robotics"
-  ],
-  "topic": "none",
-  "filter": "product",
-  "rg": [],
-  "on": true
- },
- {
   "id": "l-theconstruct",
   "name": "The Construct",
   "tab": "learn",
@@ -4523,19 +4478,7350 @@
   "on": true
  },
  {
-  "id": "l-nvidia-dli",
-  "name": "NVIDIA Training",
+  "id": "t-palo-alto-unit-42-threat-res",
+  "name": "Palo Alto Unit 42 Threat Research",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://unit42.paloaltonetworks.com/",
+  "desc": "Technical threat intelligence, IOCs, malware analysis, agentic AI",
+  "url": "https://unit42.paloaltonetworks.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-professor-messer-youtube",
+  "name": "Professor Messer on YouTube",
   "tab": "learn",
-  "group": "Courses",
-  "home": "https://www.nvidia.com/en-us/training/",
-  "desc": "Deep Learning Institute courses",
-  "url": "https://developer.nvidia.com/blog/category/robotics/feed/",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCkefXKtInZ9PLsoGRtml2FQ",
+  "desc": "Free complete CompTIA Security+ (SY0-801 V8) video lessons and",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkefXKtInZ9PLsoGRtml2FQ",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-ux-tigers",
+  "name": "UX Tigers",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.uxtigers.com",
+  "desc": "Essays and UX roundups covering usability, AI interaction patterns",
+  "url": "https://www.uxtigers.com/blog-feed.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-cisco-security-advisories-ps",
+  "name": "Cisco Security Advisories (PSIRT)",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
+  "desc": "Official Cisco PSIRT advisories covering Secure Email Gateway",
+  "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-nahamsec-youtube",
+  "name": "NahamSec on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCCZDt7MuC3Hzs6IH4xODLBw",
+  "desc": "Web application security, bug bounty recon, Kubernetes/MCP",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCZDt7MuC3Hzs6IH4xODLBw",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-offsec-offensive-security-bl",
+  "name": "OffSec (Offensive Security) Blog",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://www.offsec.com/blog/",
+  "desc": "Official OffSec course/exam announcements (OSCP, OSEP, OSWE, AI-300",
+  "url": "https://www.offensive-security.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-christian-lempa-youtube",
+  "name": "Christian Lempa on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@christianlempa",
+  "desc": "Free English-language hands-on guides for Kubernetes, Docker, homelab",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZNhwA1B5YqiY1nLzmM0ZRg",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-computer-weekly",
+  "name": "Computer Weekly",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.computerweekly.com/",
+  "desc": "UK enterprise AI adoption, IT skills shortages, salaries",
+  "url": "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml",
+  "pf": [
+   "ai",
+   "cloud",
+   "data",
+   "dev"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-devops-com",
+  "name": "DevOps.com",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://devops.com",
+  "desc": "Global DevOps, SRE, CI/CD, platform engineering, and DevSecOps",
+  "url": "https://devops.com/feed",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-prometheus-releases",
+  "name": "Prometheus Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/prometheus/prometheus/releases",
+  "desc": "Official Prometheus monitoring and alerting toolkit release notes",
+  "url": "https://github.com/prometheus/prometheus/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-t3n",
+  "name": "t3n",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://t3n.de",
+  "desc": "German digital industry trade press (German) covering software, AI",
+  "url": "https://t3n.de/rss.xml",
+  "pf": [
+   "cloud",
+   "design",
+   "product"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-penpot-releases",
+  "name": "Penpot Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/penpot/penpot/releases",
+  "desc": "Official GitHub release notes for Penpot open-source UI design and",
+  "url": "https://github.com/penpot/penpot/releases.atom",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-storybook-releases",
+  "name": "Storybook Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/storybookjs/storybook/releases",
+  "desc": "Official GitHub release notes for Storybook UI component workshop",
+  "url": "https://github.com/storybookjs/storybook/releases.atom",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-adexchanger",
+  "name": "AdExchanger",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.adexchanger.com/",
+  "desc": "Programmatic advertising, adtech, measurement, privacy, commerce",
+  "url": "https://www.adexchanger.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "l-salesforce-ben",
+  "name": "Salesforce Ben",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://www.salesforceben.com",
+  "desc": "Salesforce certification pathways, exam updates (Admin II, Agentforce",
+  "url": "https://www.salesforceben.com/feed/",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-the-cyber-mentors-tcm-securi",
+  "name": "The Cyber Mentors / TCM Security on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC0ArlFuFYMpEewyRBzdLHiw",
+  "desc": "Full free ethical hacking, SOC analyst, Active Directory, and",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0ArlFuFYMpEewyRBzdLHiw",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-european-commission-shaping-",
+  "name": "European Commission - Shaping Europe's Digital Future",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://digital-strategy.ec.europa.eu/en",
+  "desc": "Official EU Commission digital policy updates on AI safety panels, AI",
+  "url": "https://digital-strategy.ec.europa.eu/en/rss.xml",
+  "pf": [
+   "ai",
+   "product"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-palo-alto-networks-security-",
+  "name": "Palo Alto Networks Security Advisories (PSIRT)",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://security.paloaltonetworks.com/",
+  "desc": "Official PSIRT advisories for PAN-OS, GlobalProtect, Panorama, Prisma",
+  "url": "https://security.paloaltonetworks.com/rss.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-ncsc-nl-security-advisories",
+  "name": "NCSC-NL Security Advisories",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://advisories.ncsc.nl/",
+  "desc": "Official Dutch NCSC vulnerability advisories scored with",
+  "url": "https://advisories.ncsc.nl/rss/advisories",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-ardupilot-firmware-releases",
+  "name": "ArduPilot Firmware Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/ArduPilot/ardupilot",
+  "desc": "Official ArduPilot autopilot releases for Copter, Plane/VTOL, Rover",
+  "url": "https://github.com/ArduPilot/ardupilot/releases.atom",
   "pf": [
    "robotics"
   ],
+  "rg": [],
+  "on": true,
   "topic": "none",
-  "require_title": "course|learn|training|tutorial|how to|guide|get started|workshop",
+  "changelog": true
+ },
+ {
+  "id": "l-ux-design-institute-blog",
+  "name": "UX Design Institute Blog",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://www.uxdesigninstitute.com/blog/",
+  "desc": "UX career guides, UX business-impact metrics, AI study guides for UX",
+  "url": "https://www.uxdesigninstitute.com/blog/feed/",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-black-hills-information-secu",
+  "name": "Black Hills Information Security on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCJ2U9Dq9NckqHMbcUupgF0A",
+  "desc": "Free practitioner webcasts on AI hacking, red teaming, SOC defense",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ2U9Dq9NckqHMbcUupgF0A",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
   "on": false,
-  "rg": []
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "t-flux-cd-releases",
+  "name": "Flux CD Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/fluxcd/flux2/releases",
+  "desc": "Official Flux v2 GitOps controller releases (source, kustomize, helm",
+  "url": "https://github.com/fluxcd/flux2/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-siliconangle",
+  "name": "SiliconANGLE",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://siliconangle.com",
+  "desc": "Enterprise data platform launches, funding rounds, cloud earnings",
+  "url": "https://siliconangle.com/feed/",
+  "pf": [
+   "cloud",
+   "data"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-ncsc-nl-nieuwsberichten",
+  "name": "NCSC-NL Nieuwsberichten",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.ncsc.nl/",
+  "desc": "Official Dutch National Cyber Security Centre threat news, urgent",
+  "url": "https://feeds.ncsc.nl/nieuws.rss",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-itpro",
+  "name": "ITPro",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.itpro.com/",
+  "desc": "UK enterprise IT, AI market adoption, Cyber Resilience Act readiness",
+  "url": "https://www.itpro.com/feeds.xml",
+  "pf": [
+   "cloud",
+   "dev"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-heise-online-news",
+  "name": "heise online News",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.heise.de",
+  "desc": "Leading German-language IT journalism covering cloud, databases, AI",
+  "url": "https://www.heise.de/rss/heise-atom.xml",
+  "pf": [
+   "cloud",
+   "data",
+   "robotics"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-parlons-rh",
+  "name": "Parlons RH",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.parlonsrh.com/",
+  "desc": "French HR media covering AI in HR, pay transparency, skills-based",
+  "url": "https://www.parlonsrh.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-ars-technica-security",
+  "name": "Ars Technica Security",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://arstechnica.com/security/",
+  "desc": "Deep technical journalism on cryptography, post-quantum transitions",
+  "url": "https://arstechnica.com/security/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-it-connect-s-curit",
+  "name": "IT-Connect Sécurité",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.it-connect.fr/actualites/actu-securite/",
+  "desc": "French cybersecurity news, Patch Tuesday analyses, zero-day alerts",
+  "url": "https://www.it-connect.fr/actualites/actu-securite/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-seclists-oss-security",
+  "name": "SecLists OSS-Security",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://seclists.org/oss-sec/",
+  "desc": "Open-source security mailing list carrying first-hand kernel, libc",
+  "url": "https://seclists.org/rss/oss-sec.rss",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-o-reilly-radar",
+  "name": "O'Reilly Radar",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.oreilly.com/radar/",
+  "desc": "Strategic analysis of data science, AI engineering workflows, data",
+  "url": "https://feeds.feedburner.com/oreilly/radar/atom",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-robotics-automation-news",
+  "name": "Robotics & Automation News",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://roboticsandautomationnews.com",
+  "desc": "Global industrial robotics, humanoids, autonomous trucking, warehouse",
+  "url": "https://roboticsandautomationnews.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-actuia",
+  "name": "ActuIA",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.actuia.com",
+  "desc": "French and European AI, industrial automation, physical AI, robotics",
+  "url": "https://www.actuia.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-ux-news",
+  "name": "UX News",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://ux-news.com",
+  "desc": "Daily UI/UX news wire tracking interface updates, accessibility",
+  "url": "https://ux-news.com/rss/",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-framer-official-product-upda",
+  "name": "Framer Official (Product Updates)",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.youtube.com/@Framer",
+  "desc": "Official Framer feature launches covering Framer Agents, MCP",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCW5gUZ7lKGrAbLOkHv2xfbw",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-michael-gardiner-b2b-strateg",
+  "name": "Michael Gardiner - B2B Strategies",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC-h4Ez-D6iKOk29o0SqsrnA",
+  "desc": "Hands-on tutorials for Clay lead enrichment, cold email",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-h4Ez-D6iKOk29o0SqsrnA",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-deutsche-startups-de",
+  "name": "deutsche-startups.de",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.deutsche-startups.de",
+  "desc": "German-language daily reporting on DACH startups, VC rounds, exits",
+  "url": "https://www.deutsche-startups.de/feed/",
+  "pf": [
+   "product"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-wirtualnemedia-pl",
+  "name": "Wirtualnemedia.pl",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.wirtualnemedia.pl/",
+  "desc": "Polish media, advertising agencies, digital marketing, ad spend",
+  "url": "https://www.wirtualnemedia.pl/rss/aktualnosci",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-european-central-bank-ecb-pr",
+  "name": "European Central Bank (ECB) Press Releases",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.ecb.europa.eu/",
+  "desc": "Eurozone monetary policy decisions, bank supervision communications",
+  "url": "https://www.ecb.europa.eu/rss/press.html",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-breakit",
+  "name": "Breakit",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.breakit.se/",
+  "desc": "Swedish AI startups, Stockholm tech hiring/poaching, Lovable and",
+  "url": "https://www.breakit.se/feed/artiklar",
+  "pf": [
+   "ai",
+   "design",
+   "dev",
+   "product",
+   "robotics",
+   "sales"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "l-real-python-ai-ml-data-filte",
+  "name": "Real Python (AI/ML & Data Filter)",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://realpython.com/",
+  "desc": "Deep Python engineering tutorials filtered for pandas, Jupyter",
+  "url": "https://realpython.com/atom.xml",
+  "pf": [
+   "ai",
+   "data",
+   "dev"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "l-isc2-insights",
+  "name": "ISC2 Insights",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://www.isc2.org/Insights",
+  "desc": "Official ISC2 certification updates (CISSP, CCSP, CC, AI Security",
+  "url": "https://www.isc2.org/api/rss/insights",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-genbeta",
+  "name": "Genbeta",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.genbeta.com",
+  "desc": "Spanish-language software, developer tools, AI models, cloud",
+  "url": "http://www.genbeta.com/index.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-just-geek-it",
+  "name": "Just Geek IT",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://geek.justjoin.it",
+  "desc": "Polish IT career guides, streaming/database engineering (Kafka",
+  "url": "https://geek.justjoin.it/feed/",
+  "pf": [
+   "data"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "l-eevblog-youtube",
+  "name": "EEVblog on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC2DjFE7Xf11URZqWBigcVOQ",
+  "desc": "Deep electronics hardware design, PCB troubleshooting, oscilloscope",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2DjFE7Xf11URZqWBigcVOQ",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-kevin-powell-on-youtube",
+  "name": "Kevin Powell on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@KevinPowell",
+  "desc": "Modern CSS layout systems, responsive architecture, browser",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJZv4d5rbIKd4QHMPkcABCw",
+  "pf": [
+   "design",
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-ryan-hayward-youtube",
+  "name": "Ryan Hayward on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@theryanhayward",
+  "desc": "Step-by-step Framer tutorials, Figma-to-Framer workflows, Framer MCP",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1PE18Q4tZ4KZQiQl2ajVyA",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-valueselling-associates",
+  "name": "ValueSelling Associates",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC-g90SzooHfhx8iZGVEa4zQ",
+  "desc": "B2B value-based selling methodology, deal qualification, RevOps",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-g90SzooHfhx8iZGVEa4zQ",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-content-marketing-institute",
+  "name": "Content Marketing Institute",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://contentmarketinginstitute.com/",
+  "desc": "Content strategy, editorial operations, AI content workflows, B2B/B2C",
+  "url": "https://contentmarketinginstitute.com/rss.xml",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-oracle-press-releases-fusion",
+  "name": "Oracle Press Releases (Fusion Cloud ERP & NetSuite)",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://www.oracle.com/news/",
+  "desc": "Official launches across Oracle Fusion Cloud ERP/EPM, NetSuite",
+  "url": "https://www.oracle.com/corporate/press/rss/rss-pr.xml",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-the-financial-controller-bil",
+  "name": "The Financial Controller (Bill Hanna, CPA)",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC_nhE8RYGlOzdwckSY0pLjA",
+  "desc": "Hands-on controllership tutorials: 3-statement adjustments, 13-week",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nhE8RYGlOzdwckSY0pLjA",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-uk-government-ai-and-science",
+  "name": "UK Government AI and science policy updates",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology",
+  "desc": "UK government AI policy, sovereign AI, AI compute, safety",
+  "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-sentinelone-blog",
+  "name": "SentinelOne Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.sentinelone.com/blog/",
+  "desc": "Weekly cybersecurity digests, endpoint/EDR evasion analysis",
+  "url": "https://www.sentinelone.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-azure-sql-official-blog",
+  "name": "Azure SQL Official Blog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://techcommunity.microsoft.com/category/azure-data/blog/azuresqlblog",
+  "desc": "Official Microsoft product previews, GA announcements, retirements",
+  "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azuresqlblog",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-posit-open-source-blog",
+  "name": "Posit Open Source Blog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://opensource.posit.co/blog/",
+  "desc": "Official releases and monthly posit::glimpse() roundups for Positron",
+  "url": "https://opensource.posit.co/blog/index.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-aws-devops-and-developer-pro",
+  "name": "AWS DevOps and Developer Productivity Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://aws.amazon.com/blogs/devops/",
+  "desc": "Official AWS engineering posts on CloudFormation StackSets, CodeBuild",
+  "url": "https://aws.amazon.com/blogs/devops/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-neetcode-on-youtube",
+  "name": "NeetCode on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@NeetCode",
+  "desc": "Data structures, algorithms, LeetCode pattern walkthroughs, system",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_mYaQAE6-71rjSN6CeCA-g",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-sales-gravy-podcast",
+  "name": "Sales Gravy Podcast",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://salesgravy.com/",
+  "desc": "Prospecting, pipeline, closing, sales leadership, objection handling",
+  "url": "https://feeds.redcircle.com/18372129-5f8d-4353-a3d6-dc4230186865",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-hm-revenue-customs-hmrc-acti",
+  "name": "HM Revenue & Customs (HMRC) Activity",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+  "desc": "Official UK tax manuals (Capital Gains, COTAX, International)",
+  "url": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-ipsoa-quotidiano-area-fisco",
+  "name": "IPSOA Quotidiano - Area Fisco",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.ipsoa.it/",
+  "desc": "Italian fiscal decrees, IVA/VAT Testo Unico updates, flat-tax regime",
+  "url": "https://www.ipsoa.it/RSS-Feeds/Fisco.aspx",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-startupticker-ch",
+  "name": "Startupticker.ch",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.startupticker.ch/",
+  "desc": "Swiss ETH/EPFL AI spin-offs, Zurich and Lausanne deep-tech funding",
+  "url": "https://www.startupticker.ch/en/rss/news",
+  "pf": [
+   "ai",
+   "design",
+   "product",
+   "robotics"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-pplware",
+  "name": "Pplware",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://pplware.sapo.pt/",
+  "desc": "Portuguese tech and AI news, European AI data center energy in",
+  "url": "https://pplware.sapo.pt/feed/",
+  "pf": [
+   "ai",
+   "cloud",
+   "data",
+   "dev"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-cisco-talos-intelligence",
+  "name": "Cisco Talos Intelligence",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://blog.talosintelligence.com/",
+  "desc": "Malware analysis, Snort detection rule updates, Patch Tuesday",
+  "url": "https://blog.talosintelligence.com/rss/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-realpars-youtube",
+  "name": "RealPars on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCUKKQwBQZczpYzETkZNxi-w",
+  "desc": "Structured PLC programming (Siemens, Rockwell, CODESYS), Ignition",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUKKQwBQZczpYzETkZNxi-w",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-mit-opencourseware-youtube",
+  "name": "MIT OpenCourseWare on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCEBb1b_L6zDS3xTUrIALZOw",
+  "desc": "Full university-level MIT engineering lectures covering robotics",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEBb1b_L6zDS3xTUrIALZOw",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-page-online",
+  "name": "PAGE online",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://page-online.de",
+  "desc": "German design trade magazine (German) covering human-centered design",
+  "url": "https://page-online.de/feed/",
+  "pf": [
+   "design"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-page-online-kreation",
+  "name": "PAGE Online - Kreation",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://page-online.de/kreation/",
+  "desc": "German design trade coverage filtered to digital product, UX/UI",
+  "url": "https://page-online.de/kreation/feed",
+  "pf": [
+   "design"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "l-malewicz",
+  "name": "Malewicz",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@MalewiczHype",
+  "desc": "Pra UI, UX, product design, visual design and portfolio tutorials",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_Dq0oUEi7uXhdUX8prunbw",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-digitalocean-blog",
+  "name": "DigitalOcean Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.digitalocean.com/blog",
+  "desc": "Cloud infrastructure, Kubernetes, managed databases, developer cloud",
+  "url": "https://www.digitalocean.com/rss/blog.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-slack-platform-changelog",
+  "name": "Slack Platform Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://docs.slack.dev/changelog",
+  "desc": "Official Slack changelog covering AI agent apps, Channel Analytics",
+  "url": "https://docs.slack.dev/changelog/rss.xml",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-videoweek",
+  "name": "VideoWeek",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://videoweek.com/",
+  "desc": "Connected TV (CTV), YouTube/video advertising, streaming ad spend",
+  "url": "https://videoweek.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "l-social-media-examiner",
+  "name": "Social Media Examiner",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://www.socialmediaexaminer.com/",
+  "desc": "Free step-by-step tutorials and strategy guides for YouTube",
+  "url": "https://www.socialmediaexaminer.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "n-the-cpa-journal",
+  "name": "The CPA Journal",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.cpajournal.com/",
+  "desc": "Peer-reviewed technical articles on US GAAP, tax law, audit",
+  "url": "https://www.cpajournal.com/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-us-sec-press-releases",
+  "name": "US SEC Press Releases",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.sec.gov/newsroom/press-releases",
+  "desc": "Official US SEC rulemaking, financial reporting disclosures, Treasury",
+  "url": "https://www.sec.gov/news/pressreleases.rss",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-haufe-controlling",
+  "name": "Haufe Controlling",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.haufe.de/controlling",
+  "desc": "German FP&A, management accounting, budgeting, KPI design, ESG",
+  "url": "https://www.haufe.de/xml/rss_129134.xml",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-sirc-of-icai-cpe-tax-audit-s",
+  "name": "SIRC of ICAI (CPE & Tax Audit Seminars)",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC4IiBF1jw7Wtqta_0ubDm2Q",
+  "desc": "Full-length ICAI regional CPE seminars on NBFC financial services",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4IiBF1jw7Wtqta_0ubDm2Q",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-fasb-financial-accounting-st",
+  "name": "FASB (Financial Accounting Standards Board)",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC2F_Y5aSRjoo9cr1ALcDisg",
+  "desc": "Official US GAAP Board meetings, FASAC/PCC technical updates, and",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2F_Y5aSRjoo9cr1ALcDisg",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-cfa-institute-research-and-p",
+  "name": "CFA Institute Research and Policy Center",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://rpc.cfainstitute.org/",
+  "desc": "Practitioner research briefs on valuation, private credit",
+  "url": "https://rpc.cfainstitute.org/RPC-Publications-Feed",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "n-hrzone",
+  "name": "HRZone",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://hrzone.com/",
+  "desc": "UK people strategy, organisational culture, change management",
+  "url": "https://hrzone.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-computer-weekly-it-security",
+  "name": "Computer Weekly IT Security",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.computerweekly.com/resources/IT-security",
+  "desc": "UK enterprise cybersecurity news, UK government cyber policy, major",
+  "url": "https://www.computerweekly.com/rss/IT-security.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-check-point-research",
+  "name": "Check Point Research",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://research.checkpoint.com/",
+  "desc": "Original malware reverse engineering, zero-day vulnerability",
+  "url": "https://research.checkpoint.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-computer-weekly-2",
+  "name": "Computer Weekly",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.computerweekly.com",
+  "desc": "UK enterprise IT, public-sector cloud migration, UK tech skills",
+  "url": "https://www.computerweekly.com/rss/RSS-Feed.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true
+ },
+ {
+  "id": "l-james-bruton-youtube-channel",
+  "name": "James Bruton (YouTube channel)",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "youtube.com/c/MichaelReeves",
+  "desc": "Robotics/electronics DIY projects and tutorials",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUbDcUPed50Y_7KmfCXKohA",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-devops-toolbox",
+  "name": "DevOps Toolbox",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@devopstoolbox",
+  "desc": "Free videos on CLI tooling, containers, Kubernetes, Terraform",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYeiozh-4QwuC1sjgCmB92w",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-bank-of-england-prudential-r",
+  "name": "Bank of England Prudential Regulation Authority (PRA)",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.bankofengland.co.uk/prudential-regulation/publication",
+  "desc": "UK PRA policy statements, Solvency UK, capital buffers, IFRS 9 ECL",
+  "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-microsoft-fabric-official-up",
+  "name": "Microsoft Fabric Official Updates",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://blog.fabric.microsoft.com/",
+  "desc": "Official product releases for Microsoft Fabric Data Warehouse",
+  "url": "https://community.fabric.microsoft.com/t5/s/rss/board?board.id=fbc_fabricupdatesblogs",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-ifrs-foundation-official-you",
+  "name": "IFRS Foundation Official YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UClGKPz2TwXyyZgou9jTo8tw",
+  "desc": "Official IASB and ISSB monthly podcasts, IFRS 18/20 implementation",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClGKPz2TwXyyZgou9jTo8tw",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-myonlinetraininghub",
+  "name": "MyOnlineTrainingHub",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCiYjpuUaSfkvdZkmtDU7JRw",
+  "desc": "Accountant-focused Excel forecasting models, Power Query data",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiYjpuUaSfkvdZkmtDU7JRw",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-google-deepmind-blog",
+  "name": "Google DeepMind Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://deepmind.google/blog/",
+  "desc": "Frontier Gemini models, AlphaFold, Genie world models, robotics, and",
+  "url": "https://deepmind.google/blog/rss.xml",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-aws-machine-learning-blog",
+  "name": "AWS Machine Learning Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://aws.amazon.com/blogs/machine-learning/",
+  "desc": "Enterprise LLM architectures, Amazon Bedrock AgentCore, SageMaker",
+  "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-latent-space",
+  "name": "Latent Space",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.latent.space/",
+  "desc": "Daily AINews digests, AI systems engineering essays, NeurIPS",
+  "url": "https://latent.space/feed",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-ars-technica-ai",
+  "name": "Ars Technica - AI",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://arstechnica.com/ai/",
+  "desc": "US AI industry news, data center power and hardware, AI security, and",
+  "url": "https://arstechnica.com/ai/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-us-federal-register-api-ai-v",
+  "name": "US Federal Register API (AI & Visa Rules)",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.federalregister.gov/",
+  "desc": "US federal rules, executive orders, export controls, AI safety",
+  "url": "https://www.federalregister.gov/api/v1/documents.json",
+  "pf": [
+   "ai",
+   "hr"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-uktech-news-uktn",
+  "name": "UKTech News (UKTN)",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.uktech.news/",
+  "desc": "UK AI startups, London/Cambridge/Oxford funding rounds, acquisitions",
+  "url": "https://www.uktech.news/feed",
+  "pf": [
+   "ai",
+   "design"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-gov-uk-news-communications-d",
+  "name": "GOV.UK News & Communications (DSIT & UKVI)",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.gov.uk/search/news-and-communications",
+  "desc": "UK Sovereign AI contracts, DSIT AI sector studies, AI Security",
+  "url": "https://www.gov.uk/search/news-and-communications.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-silicon-republic",
+  "name": "Silicon Republic",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.siliconrepublic.com/",
+  "desc": "Irish STEM and AI industry news, Dublin Big Tech hiring, AI biotech",
+  "url": "https://www.siliconrepublic.com/feed",
+  "pf": [
+   "ai",
+   "data",
+   "product"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-agenda-digitale",
+  "name": "Agenda Digitale",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.agendadigitale.eu/",
+  "desc": "Italian enterprise AI, EU AI Act implementation in Italy",
+  "url": "https://www.agendadigitale.eu/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-medianama",
+  "name": "MediaNama",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://www.medianama.com/",
+  "desc": "Indian AI governance, MeitY and IndiaAI policy, DPDP Act compliance",
+  "url": "https://www.medianama.com/feed/",
+  "pf": [
+   "ai",
+   "marketing"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-llama-cpp-releases",
+  "name": "llama.cpp Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/ggml-org/llama.cpp/releases",
+  "desc": "Local and edge C/C++ LLM inference builds, GGUF quantization formats",
+  "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-litellm-releases",
+  "name": "LiteLLM Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/BerriAI/litellm/releases",
+  "desc": "Unified LLM API gateway updates, provider routing, cost tracking, and",
+  "url": "https://github.com/BerriAI/litellm/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-openrouter-models-api",
+  "name": "OpenRouter Models API",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://openrouter.ai/models",
+  "desc": "Live JSON catalog of newly launched frontier and open-weight LLM APIs",
+  "url": "https://openrouter.ai/api/v1/models",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-langgraph-releases",
+  "name": "LangGraph Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/langchain-ai/langgraph/releases",
+  "desc": "Stateful multi-agent orchestration releases, checkpoint savers",
+  "url": "https://github.com/langchain-ai/langgraph/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-pydantic-ai-releases",
+  "name": "Pydantic AI Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/pydantic/pydantic-ai/releases",
+  "desc": "Type-safe Python agent framework releases, structured output",
+  "url": "https://github.com/pydantic/pydantic-ai/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-crewai-releases",
+  "name": "CrewAI Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/crewAIInc/crewAI/releases",
+  "desc": "Multi-agent workflow orchestration releases, async execution tools",
+  "url": "https://github.com/crewAIInc/crewAI/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-weaviate-releases",
+  "name": "Weaviate Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/weaviate/weaviate/releases",
+  "desc": "Cloud-native vector database releases, vector compression, hybrid",
+  "url": "https://github.com/weaviate/weaviate/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-langfuse-releases",
+  "name": "Langfuse Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/langfuse/langfuse/releases",
+  "desc": "Open-source LLM tracing, OpenTelemetry observability, prompt",
+  "url": "https://github.com/langfuse/langfuse/releases.atom",
+  "pf": [
+   "ai",
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-arize-phoenix-releases",
+  "name": "Arize Phoenix Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/Arize-ai/phoenix/releases",
+  "desc": "AI observability, span APIs, LLM evaluator breaking changes, and",
+  "url": "https://github.com/Arize-ai/phoenix/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-pytorch-blog-release-notes",
+  "name": "PyTorch Blog & Release Notes",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://pytorch.org/blog/",
+  "desc": "PyTorch framework releases, torch.compile/Helion compiler heuristics",
+  "url": "https://pytorch.org/feed",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-microsoft-learn-catalog-api",
+  "name": "Microsoft Learn Catalog API",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://learn.microsoft.com/en-us/training/",
+  "desc": "Structured JSON catalog of free Azure AI learning paths, modules, and",
+  "url": "https://learn.microsoft.com/api/catalog/?locale=en-us&type=certifications,exams,learningPaths,modules",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-machine-learning-mastery",
+  "name": "Machine Learning Mastery",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://machinelearningmastery.com/blog/",
+  "desc": "Hands-on code tutorials on speculative decoding, quantization",
+  "url": "https://machinelearningmastery.com/blog/feed/",
+  "pf": [
+   "ai",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-hugging-face-daily-papers-ap",
+  "name": "Hugging Face Daily Papers API",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://huggingface.co/papers",
+  "desc": "Daily community-curated arXiv ML/AI papers linked to Hugging Face",
+  "url": "https://huggingface.co/api/daily_papers",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "n-personalwirtschaft",
+  "name": "Personalwirtschaft",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.personalwirtschaft.de/",
+  "desc": "German HR management news covering Arbeitsrecht, Comp & Ben, works",
+  "url": "https://www.personalwirtschaft.de/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-hrstandard-pl",
+  "name": "HRstandard.pl",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://hrstandard.pl/",
+  "desc": "Polish HR and talent market news covering Polish Labour Code updates",
+  "url": "https://hrstandard.pl/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-hr-headquarters-hrhq",
+  "name": "HR Headquarters (HRHQ)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.hrheadquarters.ie/",
+  "desc": "Irish HR news, employment law updates (MyFutureFund auto-enrolment",
+  "url": "https://www.hrheadquarters.ie/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-bamboohr-product-updates",
+  "name": "BambooHR Product Updates",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.bamboohr.com/product-updates/",
+  "desc": "Official BambooHR HRIS, Payroll, EOR, Hiring, Compensation Planning",
+  "url": "https://www.bamboohr.com/product-updates/query-index.json",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-socialtalent-youtube",
+  "name": "SocialTalent on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCoQG184xIFuYvXLKqtdLv_g",
+  "desc": "Full-length talent acquisition masterclasses covering internal",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoQG184xIFuYvXLKqtdLv_g",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-chief-learning-officer-clo-m",
+  "name": "Chief Learning Officer (CLO Media)",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://www.clomedia.com/",
+  "desc": "Executive L&D strategy, leadership development measurement, AI",
+  "url": "https://www.clomedia.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "n-risky-business",
+  "name": "Risky Business",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://risky.biz/",
+  "desc": "Weekly flagship infosec news podcast, thrice-weekly Risky Bulletin",
+  "url": "https://risky.biz/rss.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-help-net-security",
+  "name": "Help Net Security",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.helpnetsecurity.com/",
+  "desc": "Daily enterprise security news, open-source tool launches, CISO",
+  "url": "https://www.helpnetsecurity.com/view/news/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-ciso-series",
+  "name": "CISO Series",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://cisoseries.com/",
+  "desc": "Daily cybersecurity news roundups, security leadership debates",
+  "url": "https://cisoseries.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-cyberscoop",
+  "name": "CyberScoop",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://cyberscoop.com/",
+  "desc": "US federal cybersecurity policy, CISA/NSA/FBI developments, federal",
+  "url": "https://www.cyberscoop.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-heise-security",
+  "name": "heise Security",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.heise.de/security/",
+  "desc": "German-language cybersecurity news covering DACH breaches, critical",
+  "url": "https://www.heise.de/security/news/news-atom.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-cyber-security-360",
+  "name": "Cyber Security 360",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.cybersecurity360.it/",
+  "desc": "Italian cybersecurity journalism covering ACN bulletins, NIS2",
+  "url": "https://www.cybersecurity360.it/feed/",
+  "pf": [
+   "cloud",
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-sekurak",
+  "name": "Sekurak",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://sekurak.pl/",
+  "desc": "Polish offensive and defensive security news, vulnerability",
+  "url": "https://sekurak.pl/feed/",
+  "pf": [
+   "dev",
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-cert-se-news",
+  "name": "CERT-SE News",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.cert.se/",
+  "desc": "Official Swedish national CSIRT security news, weekly NCSC-SE threat",
+  "url": "https://www.cert.se/feed.rss",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-nvd-cve-api-2-0-nist",
+  "name": "NVD CVE API 2.0 (NIST)",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://nvd.nist.gov/",
+  "desc": "Official US National Vulnerability Database REST API serving CVE",
+  "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-enisa-eu-vulnerability-datab",
+  "name": "ENISA EU Vulnerability Database (EUVD) API",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://euvd.enisa.europa.eu/",
+  "desc": "Official EU vulnerability database REST API with CVSS v4.0, EPSS",
+  "url": "https://euvdservices.enisa.europa.eu/api/lastvulnerabilities",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-github-advisory-database-ghs",
+  "name": "GitHub Advisory Database (GHSA) API",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://github.com/advisories",
+  "desc": "Curated open-source package security advisories across npm, PyPI, Go",
+  "url": "https://api.github.com/advisories",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-first-epss-api",
+  "name": "FIRST EPSS API",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.first.org/epss/",
+  "desc": "Daily machine-learning probability and percentile scores predicting",
+  "url": "https://api.first.org/data/v1/epss",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-aws-security-blog",
+  "name": "AWS Security Blog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://aws.amazon.com/blogs/security/",
+  "desc": "Official AWS security service launches, IAM/KMS PQC feature updates",
+  "url": "https://aws.amazon.com/blogs/security/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-ubuntu-security-notices-usn",
+  "name": "Ubuntu Security Notices (USN)",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://ubuntu.com/security/notices",
+  "desc": "Official Canonical security patch advisories for Ubuntu LTS/server",
+  "url": "https://ubuntu.com/security/notices/rss.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-cert-be-security-advisories",
+  "name": "CERT.be Security Advisories",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://cert.be/en",
+  "desc": "English-language Centre for Cybersecurity Belgium (CCB) urgent",
+  "url": "https://cert.be/en/rss",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-checkov-releases",
+  "name": "Checkov Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/bridgecrewio/checkov/releases",
+  "desc": "Official release notes for Checkov Infrastructure-as-Code (Terraform",
+  "url": "https://github.com/bridgecrewio/checkov/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-opencti-releases",
+  "name": "OpenCTI Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/OpenCTI-Platform/opencti/releases",
+  "desc": "Official release notes for OpenCTI STIX2 cyber threat intelligence",
+  "url": "https://github.com/OpenCTI-Platform/opencti/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-specterops-bloodhound-ce-rel",
+  "name": "SpecterOps BloodHound CE Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/SpecterOps/BloodHound/releases",
+  "desc": "Official release notes for BloodHound Community Edition Active",
+  "url": "https://github.com/SpecterOps/BloodHound/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-cloud-security-alliance-csa-",
+  "name": "Cloud Security Alliance (CSA) Blog",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://cloudsecurityalliance.org/blog/",
+  "desc": "Official CSA cloud & AI governance frameworks, STAR for AI Level 2",
+  "url": "https://cloudsecurityalliance.org/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-aws-big-data-blog",
+  "name": "AWS Big Data Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://aws.amazon.com/blogs/big-data/",
+  "desc": "Official AWS data engineering, Redshift, Glue, EMR, Spark, Iceberg",
+  "url": "https://aws.amazon.com/blogs/big-data/feed/",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-computer-sweden",
+  "name": "Computer Sweden",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://computersweden.se",
+  "desc": "Swedish enterprise IT, cloud resilience, AI adoption, public-sector",
+  "url": "https://computersweden.se/feed/",
+  "pf": [
+   "cloud",
+   "data"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-clickhouse-releases",
+  "name": "ClickHouse Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/ClickHouse/ClickHouse/releases",
+  "desc": "Official ClickHouse OLAP database stable, LTS, and patch release notes",
+  "url": "https://github.com/ClickHouse/ClickHouse/releases.atom",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-aws-database-blog",
+  "name": "AWS Database Blog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://aws.amazon.com/blogs/database/",
+  "desc": "Official AWS database engine releases, Aurora DSQL/PostgreSQL/MySQL",
+  "url": "https://aws.amazon.com/blogs/database/feed/",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "l-microsoft-learn-catalog-api-2",
+  "name": "Microsoft Learn Catalog API",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://learn.microsoft.com/en-us/credentials/",
+  "desc": "Official unauthenticated REST JSON catalog of Microsoft",
+  "url": "https://learn.microsoft.com/api/catalog/?locale=en-us&type=certifications,exams,learningPaths",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-data-center-dynamics-dcd",
+  "name": "Data Center Dynamics (DCD)",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.datacenterdynamics.com",
+  "desc": "Global, US, UK, and European cloud region buildouts, data center grid",
+  "url": "https://www.datacenterdynamics.com/en/rss/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-diginomica",
+  "name": "diginomica",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://diginomica.com",
+  "desc": "US and transatlantic enterprise cloud, SaaS vendor strategy",
+  "url": "https://diginomica.com/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-express-computer",
+  "name": "Express Computer",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://www.expresscomputer.in",
+  "desc": "Indian enterprise CIO news, BFSI and government cloud migration, data",
+  "url": "https://www.expresscomputer.in/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-european-banking-authority-e",
+  "name": "European Banking Authority (EBA) News",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.eba.europa.eu",
+  "desc": "Official EU DORA (Digital Operational Resilience Act) oversight, ICT",
+  "url": "https://www.eba.europa.eu/news-press/news/rss.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-heise-ix-germany",
+  "name": "heise iX (Germany)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.heise.de/ix/",
+  "desc": "German-language professional enterprise IT, Linux administration",
+  "url": "https://www.heise.de/ix/rss/news-atom.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-inside-it-switzerland",
+  "name": "Inside IT (Switzerland)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.inside-it.ch",
+  "desc": "Swiss enterprise IT, cloud providers, FINMA regulatory warnings",
+  "url": "https://www.inside-it.ch/rss.xml",
+  "pf": [
+   "cloud",
+   "dev"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-muycomputer-spain",
+  "name": "MuyComputer (Spain)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.muycomputer.com",
+  "desc": "Spanish technology news filtered strictly to enterprise cloud, Linux",
+  "url": "https://www.muycomputer.com/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-aws-cli-releases",
+  "name": "AWS CLI Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/aws/aws-cli/releases",
+  "desc": "Official AWS Command Line Interface releases exposing new AWS API",
+  "url": "https://github.com/aws/aws-cli/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-crossplane-releases",
+  "name": "Crossplane Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/crossplane/crossplane/releases",
+  "desc": "Official Crossplane Kubernetes control-plane framework releases",
+  "url": "https://github.com/crossplane/crossplane/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-red-hat-developer-blog",
+  "name": "Red Hat Developer Blog",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://developers.redhat.com/blog",
+  "desc": "Free hands-on technical tutorials on Kubernetes, OpenShift, etcd",
+  "url": "https://developers.redhat.com/blog/feed/atom/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-bret-fisher-docker-and-devop",
+  "name": "Bret Fisher Docker and DevOps on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@BretFisher",
+  "desc": "Docker Captain tutorials and technical livestreams on containers",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0NErq0RhP51iXx64ZmyVfg",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-control-com",
+  "name": "Control.com",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://control.com",
+  "desc": "Industrial automation, PLC hardware, EtherCAT drives, robotics",
+  "url": "https://control.com/rss/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-suas-news",
+  "name": "sUAS News",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.suasnews.com",
+  "desc": "Commercial and defense drones, autonomous UAVs, counter-UAS, BVLOS",
+  "url": "https://www.suasnews.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-all-about-circuits",
+  "name": "All About Circuits",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.allaboutcircuits.com",
+  "desc": "Electrical engineering news, motor drivers, humanoid functional",
+  "url": "https://www.allaboutcircuits.com/rss/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-ee-times",
+  "name": "EE Times",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.eetimes.com",
+  "desc": "Semiconductors, physical AI, humanoid robotics, automotive",
+  "url": "https://www.eetimes.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-semiconductor-engineering",
+  "name": "Semiconductor Engineering",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://semiengineering.com",
+  "desc": "Deep technical analysis of edge AI NPUs, humanoid control silicon, AV",
+  "url": "https://semiengineering.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "n-electronics-weekly",
+  "name": "Electronics Weekly",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.electronicsweekly.com",
+  "desc": "UK electronics, embedded SBCs, robotics, semiconductors",
+  "url": "https://www.electronicsweekly.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-eenews-europe",
+  "name": "eeNews Europe",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.eenewseurope.com/en/",
+  "desc": "Pan-European embedded systems, power electronics, sensors",
+  "url": "https://www.eenewseurope.com/en/feed",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-ultralytics-yolo-releases",
+  "name": "Ultralytics YOLO Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/ultralytics/ultralytics",
+  "desc": "YOLO26/YOLO11 real-time object detection, segmentation, pose, OBB",
+  "url": "https://github.com/ultralytics/ultralytics/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-moveit-2-ros-2-buildfarm-rel",
+  "name": "MoveIt 2 ROS 2 Buildfarm Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/ros2-gbp/moveit2-release",
+  "desc": "Official ROS 2 Bloom package releases for MoveIt 2 motion planning",
+  "url": "https://github.com/ros2-gbp/moveit2-release/tags.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-leaddev",
+  "name": "LeadDev",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://leaddev.com/",
+  "desc": "Engineering management, staff+ leadership, developer productivity, AI",
+  "url": "https://leaddev.com/feed",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tldr-web-dev",
+  "name": "TLDR Web Dev",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://tldr.tech/webdev",
+  "desc": "Daily curated summaries of web development, frontend, backend, AI",
+  "url": "https://tldr.tech/api/rss/webdev",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-red-hat-developer-blog",
+  "name": "Red Hat Developer Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://developers.redhat.com/blog",
+  "desc": "Enterpri se Java, Quarkus, Spring Boot, .NET on Linux, containers",
+  "url": "https://developers.redhat.com/blog/feed",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-uk-visas-and-immigration-gov",
+  "name": "UK Visas and Immigration (GOV.UK)",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.gov.uk/government/organisations/uk-visas-and-immigration",
+  "desc": "Official UK Skilled Worker visa rules, salary thresholds, sponsor",
+  "url": "https://www.gov.uk/government/organisations/uk-visas-and-immigration.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-heise-developer",
+  "name": "heise developer",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.heise.de/developer/",
+  "desc": "",
+  "url": "https://www.heise.de/developer/rss/news-atom.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-punto-informatico",
+  "name": "Punto Informatico",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.punto-informatico.it/",
+  "desc": "Ita lian IT industry news, open source, Linux, AI developer tools",
+  "url": "https://www.punto-informatico.it/feed/",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-vite-releases",
+  "name": "Vite Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/vitejs/vite/releases",
+  "desc": "",
+  "url": "https://github.com/vitejs/vite/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-angular-releases",
+  "name": "Angular Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/angular/angular/releases",
+  "desc": "Official Angular framework releases, compiler updates, zone.js",
+  "url": "https://github.com/angular/angular/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-svelte-releases",
+  "name": "Svelte Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/sveltejs/svelte/releases",
+  "desc": "Official Svelte 5 compiler, runes, SSR, hydration, and custom",
+  "url": "https://github.com/sveltejs/svelte/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-cypress-releases",
+  "name": "Cypress Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/cypress-io/cypress/releases",
+  "desc": "Official Cypress end-to-end and component testing runner releases",
+  "url": "https://github.com/cypress-io/cypress/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-frontend-masters-boost",
+  "name": "Frontend Masters Boost",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://frontendmasters.com/blog/",
+  "desc": "Practical frontend tutorials, modern CSS/JS patterns, web performance",
+  "url": "https://frontendmasters.com/blog/feed/",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-it-s-nice-that",
+  "name": "It's Nice That",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.itsnicethat.com",
+  "desc": "UK creative design journalism covering brand systems, typography",
+  "url": "https://feeds2.feedburner.com/itsnicethat/SlXC",
+  "pf": [
+   "design"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-design-tagebuch",
+  "name": "Design Tagebuch",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.designtagebuch.de",
+  "desc": "German design critique journal (German) analyzing corporate and brand",
+  "url": "https://www.designtagebuch.de/feed/",
+  "pf": [
+   "design"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-emerce",
+  "name": "Emerce",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.emerce.nl",
+  "desc": "Dutch digital business and e-commerce trade outlet (Dutch) covering",
+  "url": "https://www.emerce.nl/nieuws/feed",
+  "pf": [
+   "design",
+   "product"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-maddyness",
+  "name": "Maddyness",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.maddyness.com",
+  "desc": "French startup ecosystem news (French) covering venture funding",
+  "url": "https://www.maddyness.com/feed/",
+  "pf": [
+   "design",
+   "product",
+   "sales"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-lucide-icons-releases",
+  "name": "Lucide Icons Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/lucide-icons/lucide/releases",
+  "desc": "Official GitHub release notes for Lucide open-source UI icon library",
+  "url": "https://github.com/lucide-icons/lucide/releases.atom",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-seo-s-dwest",
+  "name": "SEO Südwest",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.seo-suedwest.de/",
+  "desc": "German-language SEO, Google Search, Search Console, analytics and",
+  "url": "https://www.seo-suedwest.de/?format=feed&type=rss",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-abondance",
+  "name": "Abondance",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.abondance.com/",
+  "desc": "French-language SEO, Google Search, Search Console, AI search and",
+  "url": "https://www.abondance.com/feed",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-puromarketing",
+  "name": "PuroMarketing",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.puromarketing.com/",
+  "desc": "Spanish-language marketing, advertising, digital, social, brands and",
+  "url": "https://www.puromarketing.com/feed/rss2.xml",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "l-analytics-mania-on-youtube",
+  "name": "Analytics Mania on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@AnalyticsMania",
+  "desc": "Google Analytics 4, Google Tag Manager, consent mode, conversion",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOEX0WT2MJZX3ev954syP3A",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-crunchbase-news",
+  "name": "Crunchbase News",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://news.crunchbase.com",
+  "desc": "Global and US venture capital funding rounds, M&A deals, IPOs, and",
+  "url": "https://news.crunchbase.com/feed/",
+  "pf": [
+   "product",
+   "sales"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-heinz-marketing-blog",
+  "name": "Heinz Marketing Blog",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.heinzmarketing.com/blog",
+  "desc": "US and global B2B sales acceleration, pipeline management, RevOps",
+  "url": "https://www.heinzmarketing.com/blog/feed/",
+  "pf": [
+   "sales"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-microsoft-dynamics-365-blog",
+  "name": "Microsoft Dynamics 365 Blog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.microsoft.com/en-us/dynamics-365/blog/",
+  "desc": "Official Microsoft Dynamics 365 releases including Sales",
+  "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/?source=crm",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-salesforce-admins-blog",
+  "name": "Salesforce Admins Blog",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://admin.salesforce.com",
+  "desc": "Official Salesforce Admin tutorials, Agentforce Vibes guides",
+  "url": "https://admin.salesforce.com/feed",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "n-gitlab-main-feed",
+  "name": "GitLab main feed",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://about.gitlab.com/",
+  "desc": "GitLab engineering/product/company posts; filter to CI/CD, runners",
+  "url": "https://about.gitlab.com/atom.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "n-4sysops",
+  "name": "4sysops",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://4sysops.com/",
+  "desc": "Sysadmin, PowerShell, Windows Server, Azure, Microsoft",
+  "url": "https://4sysops.com/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "l-adam-the-automator",
+  "name": "Adam the Automator",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://adamtheautomator.com/",
+  "desc": "Free hands-on tutorials for PowerShell, Azure, Terraform, automation",
+  "url": "https://adamtheautomator.com/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-devops-ai-toolkit",
+  "name": "DevOps & AI Toolkit",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@DevOpsToolkit",
+  "desc": "Free DevOps, Kubernetes, cloud, GitOps, platform engineering and",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfz8x0lVzJpb_dgWm9kPVrw",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "t-supabase-changelog",
+  "name": "Supabase Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://supabase.com/changelog",
+  "desc": "Official Supabase product changelog for Postgres, Auth, Storage, Edge",
+  "url": "https://supabase.com/changelog-rss.xml",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-claude-code-releases-anthrop",
+  "name": "Claude Code Releases (Anthropic)",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/anthropics/claude-code/releases",
+  "desc": "Official GitHub Releases Atom feed for Anthropic's Claude Code CLI",
+  "url": "https://github.com/anthropics/claude-code/releases.atom",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-n8n-workflow-automation-rele",
+  "name": "n8n Workflow Automation Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/n8n-io/n8n/releases",
+  "desc": "Official release notes for n8n workflow automation, AI agent nodes",
+  "url": "https://github.com/n8n-io/n8n/releases.atom",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-onlinemarketing-de",
+  "name": "OnlineMarketing.de",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://onlinemarketing.de/",
+  "desc": "German digital marketing, SEO, SEA, social commerce",
+  "url": "https://onlinemarketing.de/feed",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-marketingfacts",
+  "name": "Marketingfacts",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.marketingfacts.nl/",
+  "desc": "Dutch digital marketing, AI marketing tools, social media",
+  "url": "https://www.marketingfacts.nl/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-persoenlich-com",
+  "name": "Persoenlich.com",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.persoenlich.com/",
+  "desc": "Swiss advertising, marketing, communications industry news, agency",
+  "url": "http://www.persoenlich.com/rss/news.xml",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-exchangewire",
+  "name": "ExchangeWire",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.exchangewire.com/",
+  "desc": "Adtech, programmatic media buying, martech, commerce media, and data",
+  "url": "https://www.exchangewire.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-wordfence-intelligence",
+  "name": "Wordfence Intelligence",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.wordfence.com/blog/",
+  "desc": "Weekly WordPress plugin/theme vulnerability alerts, supply-chain",
+  "url": "https://www.wordfence.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "l-grace-leung-on-youtube",
+  "name": "Grace Leung on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCrB7UFnkosBjAhOg3a9NdWw",
+  "desc": "Free practical video tutorials on AI marketing workflows, no-code AI",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrB7UFnkosBjAhOg3a9NdWw",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-accounting-today",
+  "name": "Accounting Today",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.accountingtoday.com/",
+  "desc": "US public accounting trade press covering tax legislation, audit",
+  "url": "https://www.accountingtoday.com/feed?rss=true",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-international-accounting-bul",
+  "name": "International Accounting Bulletin",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.internationalaccountingbulletin.com/",
+  "desc": "Global accounting networks, Big 4 and mid-tier firm revenues, M&A",
+  "url": "https://www.internationalaccountingbulletin.com/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-pymnts",
+  "name": "PYMNTS",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.pymnts.com/",
+  "desc": "Corporate treasury, B2B AP/AR automation, Basel/FDIC capital rules",
+  "url": "https://www.pymnts.com/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "n-accountingweb-uk",
+  "name": "AccountingWEB UK",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.accountingweb.co.uk/",
+  "desc": "UK accounting community news covering tax tribunals, MTD, practice",
+  "url": "https://www.accountingweb.co.uk/rss.xml",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-accountancy-today",
+  "name": "Accountancy Today",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.accountancytoday.co.uk/",
+  "desc": "UK accountancy firm news, FRC audit enforcement, senior partner",
+  "url": "https://www.accountancytoday.co.uk/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-aat-comment",
+  "name": "AAT Comment",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.aatcomment.org.uk/",
+  "desc": "Practical UK bookkeeping, payroll, career advice, and small-practice",
+  "url": "https://www.aatcomment.org.uk/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-central-bank-of-ireland-news",
+  "name": "Central Bank of Ireland - News and Media",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.centralbank.ie/",
+  "desc": "Irish financial regulation, enforcement actions, payments/e-money",
+  "url": "https://www.centralbank.ie/feeds/news-media-feed",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-banco-de-espana-noticias",
+  "name": "Banco de Espana - Noticias",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.bde.es/",
+  "desc": "Spanish banking supervision, ECB capital requirements, balance of",
+  "url": "https://www.bde.es/bde/es/utiles/Canal_RSS/noticias/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-et-cfo-etcfo-com",
+  "name": "ET CFO (ETCFO.com)",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://cfo.economictimes.indiatimes.com/",
+  "desc": "Indian CFO strategy, NFRA audit enforcement (SA 260), GST Council",
+  "url": "https://cfo.economictimes.indiatimes.com/rss/topstories",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-caclubindia-articles",
+  "name": "CAclubindia Articles",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://www.caclubindia.com/",
+  "desc": "Practitioner explainers on Indian GST, Income Tax, TDS, Ind AS",
+  "url": "http://feeds.feedburner.com/CaclubindiacomArticles",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-microsoft-dynamics-365-offic",
+  "name": "Microsoft Dynamics 365 Official Blog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.microsoft.com/en-us/dynamics-365/blog/",
+  "desc": "Official product releases for Dynamics 365 Finance, Cloud ERP, Work",
+  "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-databricks-release-notes",
+  "name": "Databricks Release Notes",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://docs.databricks.com/aws/en/release-notes/",
+  "desc": "Official changelog for Databricks AI/BI dashboards, Genie",
+  "url": "https://docs.databricks.com/aws/en/feed.xml",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "changelog": true
+ },
+ {
+  "id": "l-pq-magazine",
+  "name": "PQ Magazine",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://www.pqmagazine.com/",
+  "desc": "ACCA, ICAEW, CIMA, and AAT exam sitting dates, pre-seen reviews, pass",
+  "url": "https://www.pqmagazine.com/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "t-vllm-releases",
+  "name": "vLLM Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/vllm-project/vllm",
+  "desc": "vLLM inference server releases, model support, serving performance",
+  "url": "https://api.github.com/repos/vllm-project/vllm/releases",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-langchain-releases",
+  "name": "LangChain Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/langchain-ai/langchain",
+  "desc": "LangChain agent framework, middleware, model integrations and",
+  "url": "https://api.github.com/repos/langchain-ai/langchain/releases",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-mlflow-releases",
+  "name": "MLflow Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/mlflow/mlflow",
+  "desc": "MLflow model, agent, evaluation, tracing, experiment tracking and",
+  "url": "https://api.github.com/repos/mlflow/mlflow/releases",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-milvus-releases",
+  "name": "Milvus Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/milvus-io/milvus",
+  "desc": "Milvus vector database releases, indexing, vector search, storage and",
+  "url": "https://api.github.com/repos/milvus-io/milvus/releases",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-langfuse-releases-2",
+  "name": "Langfuse Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/langfuse/langfuse",
+  "desc": "LLM observability, tracing, evaluations, prompt management and",
+  "url": "https://api.github.com/repos/langfuse/langfuse/releases",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-owasp-zap-releases",
+  "name": "OWASP ZAP Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://www.zaproxy.org/",
+  "desc": "Official OWASP ZAP release metadata for the widely used web",
+  "url": "https://api.github.com/repos/zaproxy/zaproxy/releases",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-google-research-blog",
+  "name": "Google Research Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://research.google/blog/",
+  "desc": "Technical write-ups on ML systems, algorithms, open models, and",
+  "url": "https://research.google/blog/rss/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-cipd-official-youtube",
+  "name": "CIPD Official on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCEyTdguP_af2lt-O33qEt0g",
+  "desc": "Official CIPD HR/L&D podcast episodes, UK & Ireland Employment Rights",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEyTdguP_af2lt-O33qEt0g",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-atd-association-for-talent-d",
+  "name": "ATD - Association for Talent Development on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC5CbXjQrxh69zmLZzTs6Wqw",
+  "desc": "Official APTD & CPTD certification exam windows and eligibility",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5CbXjQrxh69zmLZzTs6Wqw",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "t-cncs-portugal-security-alert",
+  "name": "CNCS Portugal Security Alerts",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.cncs.gov.pt/",
+  "desc": "Official Portuguese National Cybersecurity Centre vulnerability",
+  "url": "https://www.cncs.gov.pt/docs/alertas-seguranca/feed-rss/index.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-defectdojo-releases",
+  "name": "DefectDojo Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/DefectDojo/django-DefectDojo/releases",
+  "desc": "Official release notes for DefectDojo open-source ASPM and",
+  "url": "https://github.com/DefectDojo/django-DefectDojo/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-cio-dive",
+  "name": "CIO Dive",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.ciodive.com",
+  "desc": "US enterprise IT leadership news covering monthly US tech hiring",
+  "url": "https://www.ciodive.com/feeds/news/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-opentelemetry-collector-rele",
+  "name": "OpenTelemetry Collector Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases",
+  "desc": "Official OpenTelemetry Collector core, contrib, Kubernetes",
+  "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-zed-editor-releases",
+  "name": "Zed Editor Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/zed-industries/zed/releases",
+  "desc": "Weekly Zed IDE stable and preview releases covering LSP enhancements",
+  "url": "https://github.com/zed-industries/zed/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-baeldung",
+  "name": "Baeldung",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://www.baeldung.com/",
+  "desc": "Java, Spring Boot, Spring AI, Kotlin, JUnit, Kafka, and backend",
+  "url": "https://feeds.feedblitz.com/baeldung&x=1",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-web-dev-simplified-on-youtub",
+  "name": "Web Dev Simplified on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@WebDevSimplified",
+  "desc": "Clear, project-driven JavaScript, TypeScript, React, Next.js, CSS",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFbNIlppjAuEX4znoulh0Cw",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-business-standard-top-storie",
+  "name": "Business Standard Top Stories",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://www.business-standard.com",
+  "desc": "Indian corporate news, IT services export contracts, GCC expansion",
+  "url": "https://www.business-standard.com/rss/home_page_top_stories.rss",
+  "pf": [
+   "sales"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-pulumi-blog",
+  "name": "Pulumi Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.pulumi.com/blog/",
+  "desc": "Infrastructure as code, cloud engineering, Kubernetes and platform",
+  "url": "https://www.pulumi.com/blog/rss.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-tldr-product-management",
+  "name": "TLDR Product Management",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://tldr.tech/product",
+  "desc": "Twice-weekly curated product management news, AI product strategy",
+  "url": "https://tldr.tech/api/rss/product",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-growth-memo-by-kevin-indig",
+  "name": "Growth Memo by Kevin Indig",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.growth-memo.com/",
+  "desc": "Original data studies on SEO, AI search / GEO visibility, organic",
+  "url": "https://www.growth-memo.com/feed",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-european-banking-authority-e-2",
+  "name": "European Banking Authority (EBA)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.eba.europa.eu/",
+  "desc": "EU banking prudential guidelines, CRR/Basel reporting, DORA",
+  "url": "https://eba.europa.eu/rss.xml",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-milvus-releases-2",
+  "name": "Milvus Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/milvus-io/milvus/releases",
+  "desc": "Distributed billion-scale vector database releases and",
+  "url": "https://github.com/milvus-io/milvus/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-indeed-hiring-lab",
+  "name": "Indeed Hiring Lab",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.hiringlab.org/",
+  "desc": "Economist-authored labor market research on hiring volume, posted",
+  "url": "https://www.hiringlab.org/feed/",
+  "pf": [
+   "data",
+   "hr"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-evil-hr-lady",
+  "name": "Evil HR Lady",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.evilhrlady.org/",
+  "desc": "Practical US HR management, FMLA/compliance pitfalls, hiring manager",
+  "url": "https://www.evilhrlady.org/feed",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-eco-economia-online-portugal",
+  "name": "ECO - Economia Online (Portugal Labour Filter)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://eco.sapo.pt/",
+  "desc": "Portuguese business and economic news filtered strictly for labour",
+  "url": "https://eco.sapo.pt/feed/",
+  "pf": [
+   "design",
+   "finance",
+   "hr",
+   "robotics",
+   "sales"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-cybersecurity-dive",
+  "name": "Cybersecurity Dive",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.cybersecuritydive.com/",
+  "desc": "US enterprise cybersecurity news, breach fallout, CISO budgets, cyber",
+  "url": "https://www.cybersecuritydive.com/feeds/news/",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-incibe-cert-empresas-blog",
+  "name": "INCIBE-CERT Empresas Blog",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.incibe.es/empresas/blog",
+  "desc": "Official Spanish National Cybersecurity Institute enterprise security",
+  "url": "https://www.incibe.es/empresas/blog/feed",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-zero-day-initiative-zdi-publ",
+  "name": "Zero Day Initiative (ZDI) Published Advisories",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.zerodayinitiative.com/advisories/published/",
+  "desc": "Coordinated zero-day vulnerability disclosures and Pwn2Own exploit",
+  "url": "https://www.zerodayinitiative.com/rss/published/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-ippsec-youtube",
+  "name": "IppSec on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCa6eh7gCkpPo5XXUDfygQQA",
+  "desc": "Weekly deep-dive Hack The Box walkthroughs teaching penetration",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCa6eh7gCkpPo5XXUDfygQQA",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "t-prefect-releases",
+  "name": "Prefect Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/PrefectHQ/prefect/releases",
+  "desc": "Official Prefect workflow orchestration releases",
+  "url": "https://github.com/PrefectHQ/prefect/releases.atom",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-tailscale-changelog",
+  "name": "Tailscale Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://tailscale.com/changelog",
+  "desc": "Official Tailscale client, Kubernetes Operator, Terraform Provider",
+  "url": "https://tailscale.com/changelog/index.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-jeff-geerling-youtube",
+  "name": "Jeff Geerling on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@JeffGeerling",
+  "desc": "Free tutorials and engineering deep dives on Linux servers, Ansible",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCR-DXc1voovS8nhAvccRZhg",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-flutter-community",
+  "name": "Flutter Community",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://medium.com/flutter-community",
+  "desc": "Flutter architecture, Dart native interop, JNIgen, local storage, and",
+  "url": "https://medium.com/feed/flutter-community",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-react-native-releases",
+  "name": "React Native Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/facebook/react-native/releases",
+  "desc": "Official React Native framework releases, New Architecture updates",
+  "url": "https://github.com/facebook/react-native/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-pnpm-blog-releases",
+  "name": "pnpm Blog & Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://pnpm.io/blog",
+  "desc": "Official pnpm JavaScript package manager release notes, workspace",
+  "url": "https://pnpm.io/blog/rss.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-wordstream",
+  "name": "WordStream",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.wordstream.com/",
+  "desc": "PPC, Google Ads, Meta Ads, benchmarks, conversion and practical",
+  "url": "https://www.wordstream.com/feed",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-shopify-changelog",
+  "name": "Shopify Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://changelog.shopify.com/",
+  "desc": "Official Shopify merchant-product changes affecting ecommerce",
+  "url": "https://changelog.shopify.com/feed",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "changelog": true
+ },
+ {
+  "id": "t-cilium-releases",
+  "name": "Cilium releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/cilium/cilium/releases",
+  "desc": "Official Cilium networking, eBPF, Kubernetes networking and security",
+  "url": "https://github.com/cilium/cilium/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-the-official-google-blog-the",
+  "name": "The Official Google Blog (The Keyword)",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://blog.google/",
+  "desc": "Official Google announcements on Search, AI Overviews, AI Mode",
+  "url": "https://googleblog.blogspot.com/atom.xml",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "n-seokratie",
+  "name": "Seokratie",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.seokratie.de/",
+  "desc": "German-language SEO, Google algorithm analysis, content optimization",
+  "url": "https://www.seokratie.de/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-the-wordstream-blog",
+  "name": "The WordStream Blog",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.wordstream.com/blog",
+  "desc": "Google Ads, Meta Ads, SMB PPC benchmarks, keyword strategy, and",
+  "url": "https://www.wordstream.com/blog/feed",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-shopify-changelog-2",
+  "name": "Shopify Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://changelog.shopify.com/",
+  "desc": "Official Shopify product changelog: Forms/consent, ad-blocker session",
+  "url": "https://changelog.shopify.com/feed.xml",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "changelog": true
+ },
+ {
+  "id": "n-narodowy-bank-polski-nbp-tab",
+  "name": "Narodowy Bank Polski (NBP) - Table A FX Reference Rates",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://nbp.pl/",
+  "desc": "Daily official NBP average foreign exchange rates (Table A) mandated",
+  "url": "https://rss.nbp.pl/kursy/TabelaA.xml",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "l-analystprep-cfa-frm-exam-pre",
+  "name": "AnalystPrep (CFA & FRM Exam Prep)",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCIPPYQzghDlcSj0Fn56HOGg",
+  "desc": "Free CFA Level I-III and FRM mock exam walkthroughs, quantitative",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIPPYQzghDlcSj0Fn56HOGg",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-venturebeat-feedburner-rss",
+  "name": "VentureBeat (FeedBurner RSS)",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://venturebeat.com/category/ai/",
+  "desc": "Enterprise AI deployments, frontier model benchmarks, LLM API pricing",
+  "url": "https://feeds.feedburner.com/venturebeat/SZYF",
+  "pf": [
+   "ai"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-vllm-releases-2",
+  "name": "vLLM Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/vllm-project/vllm/releases",
+  "desc": "High-throughput LLM serving releases, day-0 open model support",
+  "url": "https://github.com/vllm-project/vllm/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-hugging-face-transformers-re",
+  "name": "Hugging Face Transformers Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/huggingface/transformers/releases",
+  "desc": "New model architecture support, multimodal/ASR pipelines, and",
+  "url": "https://github.com/huggingface/transformers/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-ai-explained-youtube",
+  "name": "AI Explained on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCNJ1Ymd5yFuUPtn21xtRbbw",
+  "desc": "Rigorous empirical evaluations, benchmark critiques, and frontier",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-uk-ncsc-all-feeds",
+  "name": "UK NCSC All Feeds",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.ncsc.gov.uk/",
+  "desc": "Official UK National Cyber Security Centre threat reports, technical",
+  "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-cert-eu-security-advisories",
+  "name": "CERT-EU Security Advisories",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://cert.europa.eu/publications/security-advisories/",
+  "desc": "Official European Union institutions CSIRT security advisories with",
+  "url": "https://cert.europa.eu/publications/security-advisories-rss",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-pulumi-releases",
+  "name": "Pulumi Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/pulumi/pulumi/releases",
+  "desc": "Official Pulumi Infrastructure as Code CLI, engine, and",
+  "url": "https://github.com/pulumi/pulumi/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-hackaday",
+  "name": "Hackaday",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://hackaday.com",
+  "desc": "Open-source hardware engineering, custom actuators, FPGAs, PCBs, ROS",
+  "url": "https://hackaday.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "n-easa-newsroom",
+  "name": "EASA Newsroom",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.easa.europa.eu/en/newsroom-and-events/news",
+  "desc": "Official European Union Aviation Safety Agency regulatory updates on",
+  "url": "https://www.easa.europa.eu/en/newsroom-and-events/news/feed.xml",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-shopify-engineering",
+  "name": "Shopify Engineering",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://shopify.engineering/",
+  "desc": "High-sca le commerce backend architecture, mobile engineering",
+  "url": "https://shopify.engineering/blog.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-uv-astral-releases",
+  "name": "uv (Astral) Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/astral-sh/uv/releases",
+  "desc": "",
+  "url": "https://github.com/astral-sh/uv/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-system-design-newsletter",
+  "name": "System Design Newsletter",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://newsletter.systemdesign.one/",
+  "desc": "System design interview prep, distributed systems walkthroughs, LLM",
+  "url": "https://newsletter.systemdesign.one/feed",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-gtm-tech-index-change-log",
+  "name": "GTM Tech Index Change Log",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://gtmtechindex.com",
+  "desc": "Curated vendor changelog aggregator covering 12 GTM categories",
+  "url": "https://gtmtechindex.com/feeds/changes.xml",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-jenkins-releases",
+  "name": "Jenkins releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/jenkinsci/jenkins/releases",
+  "desc": "Official Jenkins weekly/LTS release notes and release candidates",
+  "url": "https://github.com/jenkinsci/jenkins/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-ben-s-bites",
+  "name": "Ben's Bites",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.bensbites.com",
+  "desc": "Applied AI tool reviews, mini-tutorials, and product-building",
+  "url": "https://www.bensbites.com/feed",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "t-plane-project-and-product-tr",
+  "name": "Plane Project and Product Tracking Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/makeplane/plane/releases",
+  "desc": "Official releases for Plane open-source sprint planning, cycles",
+  "url": "https://github.com/makeplane/plane/releases.atom",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-project-management-institute",
+  "name": "Project Management Institute (PMI) on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCMA-ZzWeWAipboxxBRjzedg",
+  "desc": "Official PMI leadership briefings, agility workshops, AI work",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMA-ZzWeWAipboxxBRjzedg",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-haufe-finance",
+  "name": "Haufe Finance",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.haufe.de/finance",
+  "desc": "German accounting (HGB/IFRS), corporate finance, treasury",
+  "url": "https://www.haufe.de/xml/rss_129146.xml",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-skatteverket-swedish-tax-age",
+  "name": "Skatteverket (Swedish Tax Agency)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.skatteverket.se/",
+  "desc": "Official Swedish tax authority rules on interest deductions, employer",
+  "url": "https://www.skatteverket.se//4.dfe345a107ebcc9baf800017640/12.dfe345a107ebcc9baf800017646.portlet?state=rss&sv.contenttype=text/xml;charset=UTF-8",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-mlflow-releases-2",
+  "name": "MLflow Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/mlflow/mlflow/releases",
+  "desc": "Experiment tracking, model registry, GenAI scorer evals, AI gateway",
+  "url": "https://github.com/mlflow/mlflow/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-cert-polska",
+  "name": "CERT Polska",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://cert.pl/en/",
+  "desc": "Official Polish national CSIRT technical malware analyses",
+  "url": "https://cert.pl/en/rss.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-prowler-releases",
+  "name": "Prowler Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/prowler-cloud/prowler/releases",
+  "desc": "Official release notes for Prowler open-source multi-cloud CSPM",
+  "url": "https://github.com/prowler-cloud/prowler/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-hack-the-box-blog",
+  "name": "Hack The Box Blog",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://www.hackthebox.com/blog",
+  "desc": "HTB Academy course & cert launches (CDEP, COAE, CPTS, CDSA)",
+  "url": "https://www.hackthebox.com/blog/rss.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "l-sqlbi-blog",
+  "name": "SQLBI Blog",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://www.sqlbi.com/articles/",
+  "desc": "Authoritative deep-dive tutorials on DAX, Power BI semantic models",
+  "url": "https://feeds.feedburner.com/sqlbi_blog",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-spacelift-blog",
+  "name": "Spacelift Blog",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://spacelift.io/blog",
+  "desc": "Free engineering tutorials on Terraform, OpenTofu, Pulumi, Ansible",
+  "url": "https://spacelift.io/rss",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "l-hackster-io-robotics-embedde",
+  "name": "Hackster.io Robotics & Embedded Projects",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://www.hackster.io",
+  "desc": "Free community-built step-by-step tutorials with BOMs, schematics",
+  "url": "https://www.hackster.io/projects.rss?sort=recent",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false,
+  "free": true
+ },
+ {
+  "id": "n-pinterest-engineering-blog",
+  "name": "Pinterest Engineering Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://medium.com/pinterest-engineering",
+  "desc": "",
+  "url": "https://medium.com/feed/pinterest-engineering",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-flutter-releases",
+  "name": "Flutter Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/flutter/flutter/releases",
+  "desc": "Official Flutter SDK stable and pre-release changelogs, rendering",
+  "url": "https://github.com/flutter/flutter/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-vue-js-core-releases",
+  "name": "Vue.js Core Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/vuejs/core/releases",
+  "desc": "",
+  "url": "https://github.com/vuejs/core/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-shadcn-ui-releases",
+  "name": "shadcn/ui Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/shadcn-ui/ui/releases",
+  "desc": "Official GitHub release notes for shadcn/ui component registry, CLI",
+  "url": "https://github.com/shadcn-ui/ui/releases.atom",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-apple-developer-news-and-upd",
+  "name": "Apple Developer News and Updates",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://developer.apple.com/news/",
+  "desc": "Official Apple platform announcements covering iOS/macOS",
+  "url": "https://developer.apple.com/news/rss/",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-bring-your-own-laptop-youtub",
+  "name": "Bring Your Own Laptop on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@BringYourOwnLaptop",
+  "desc": "Multi-hour free masterclasses and paid byol.com courses covering",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHZ-NWzcaa4lFT9NjP4T4pg",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-sapo-tek",
+  "name": "SAPO Tek",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://tek.sapo.pt",
+  "desc": "Portuguese technology news covering AI agents, enterprise digital",
+  "url": "https://tek.sapo.pt/rss",
+  "pf": [
+   "product"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "l-the-plain-bagel",
+  "name": "The Plain Bagel",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCFCEuCsyWP0YkP3CZ3Mr01Q",
+  "desc": "CFA charterholder breakdowns of IPO prospectuses, corporate debt",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFCEuCsyWP0YkP3CZ3Mr01Q",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-microsoft-research-blog",
+  "name": "Microsoft Research Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.microsoft.com/en-us/research/blog/",
+  "desc": "Foundation model research, NeurIPS papers, agentic innovation, and",
+  "url": "https://www.microsoft.com/en-us/research/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-ray-releases",
+  "name": "Ray Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/ray-project/ray/releases",
+  "desc": "Distributed AI compute engine, Ray Data, Ray Train, Ray Serve, and",
+  "url": "https://github.com/ray-project/ray/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-linux-foundation-training-ce",
+  "name": "Linux Foundation Training & Certification Blog",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://training.linuxfoundation.org/blog/",
+  "desc": "New free AI/security courses, CNCF/Kubernetes certification launches",
+  "url": "https://training.linuxfoundation.org/feed/",
+  "pf": [
+   "ai",
+   "cloud"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "l-two-minute-papers-youtube",
+  "name": "Two Minute Papers on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+  "desc": "Accessible visual walkthroughs of landmark AI, computer graphics",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-elearning-industry",
+  "name": "eLearning Industry",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://elearningindustry.com/",
+  "desc": "Corporate L&D instructional design guides, LMS evaluation, training",
+  "url": "https://elearningindustry.com/feed",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "t-cert-fr-security-alerts",
+  "name": "CERT-FR Security Alerts",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.cert.ssi.gouv.fr/alerte/",
+  "desc": "High-severity ANSSI / CERT-FR national security alerts for actively",
+  "url": "https://www.cert.ssi.gouv.fr/alerte/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-misp-releases",
+  "name": "MISP Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/MISP/MISP/releases",
+  "desc": "Official release notes for MISP open-source Threat Intelligence",
+  "url": "https://github.com/MISP/MISP/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-polars-releases",
+  "name": "Polars Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/pola-rs/polars/releases",
+  "desc": "Official Python and Rust releases for the Polars high-performance",
+  "url": "https://github.com/pola-rs/polars/releases.atom",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-metabase-releases",
+  "name": "Metabase Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/metabase/metabase/releases",
+  "desc": "Official Metabase OSS (0.x) and Enterprise (1.x) BI releases, LTS",
+  "url": "https://github.com/metabase/metabase/releases.atom",
+  "pf": [
+   "data",
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-jenkins-weekly-changelog",
+  "name": "Jenkins Weekly Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.jenkins.io/changelog/",
+  "desc": "Official weekly Jenkins CI/CD server release notes, controller",
+  "url": "https://www.jenkins.io/changelog/rss.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-dronedj",
+  "name": "DroneDJ",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://dronedj.com",
+  "desc": "US and global commercial drones, DJI enterprise SDK/firmware, Skydio",
+  "url": "https://dronedj.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-foxglove-sdk-releases",
+  "name": "Foxglove SDK Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/foxglove/foxglove-sdk",
+  "desc": "Official Foxglove SDK releases (Rust, Python, C++, ROS 2",
+  "url": "https://github.com/foxglove/foxglove-sdk/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-eprosima-fast-dds-releases",
+  "name": "eProsima Fast DDS Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/eProsima/Fast-DDS",
+  "desc": "Default ROS 2 LTS middleware releases, shared-memory transport fixes",
+  "url": "https://github.com/eProsima/Fast-DDS/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-pyimagesearch",
+  "name": "PyImageSearch",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://www.pyimagesearch.com",
+  "desc": "Code-first computer vision, YOLO26 object detection, ByteTrack",
+  "url": "https://www.pyimagesearch.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-devclass",
+  "name": "DevClass",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.devclass.com/",
+  "desc": "Software development industry news, coding agent trends, junior",
+  "url": "https://www.devclass.com/feed/",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "l-linux-foundation-training-ce-2",
+  "name": "Linux Foundation Training & Certification",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://www.linuxfoundation.org/blog",
+  "desc": "",
+  "url": "https://www.linuxfoundation.org/blog/rss.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-hussein-nasser-on-youtube",
+  "name": "Hussein Nasser on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@hnasr",
+  "desc": "Backend engineering internals, databases, TCP/QUIC networking",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_ML5xP23TOWKUcc-oAE_Eg",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "t-rive-official-product-update",
+  "name": "Rive Official (Product Updates)",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.youtube.com/@Rive_app",
+  "desc": "Official Rive product updates for interactive UI graphics, GPU",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPal2R1FxwRTPylhP_7ofEg",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "l-css-tip",
+  "name": "CSS Tip",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://css-tip.com",
+  "desc": "Weekly modern CSS UI interaction tutorials covering anchor",
+  "url": "https://css-tip.com/feed/feed.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "n-sistrix",
+  "name": "SISTRIX",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.sistrix.com/",
+  "desc": "SEO visibility, Google updates, SERP research and AI-search analysis",
+  "url": "https://www.sistrix.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-sketch-changelog",
+  "name": "Sketch Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.sketch.com/changelog/",
+  "desc": "Official Sketch releases, fixes, features and version updates",
+  "url": "https://www.sketch.com/changelog/feed.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-opentelemetry-collector-rele-2",
+  "name": "OpenTelemetry Collector releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/open-telemetry/opentelemetry-collector/releases",
+  "desc": "Official OpenTelemetry Collector release notes and breaking changes",
+  "url": "https://github.com/open-telemetry/opentelemetry-collector/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-jeff-gothelf",
+  "name": "Jeff Gothelf",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://jeffgothelf.com",
+  "desc": "Weekly essays on Lean UX, outcome-based OKRs, AI product evals, and",
+  "url": "https://jeffgothelf.com/feed/",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-the-fintech-times",
+  "name": "The Fintech Times",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://thefintechtimes.com",
+  "desc": "UK and international fintech product launches, digital banking",
+  "url": "https://thefintechtimes.com/rss.xml",
+  "pf": [
+   "product"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-european-data-protection-boa",
+  "name": "European Data Protection Board (EDPB) News",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.edpb.europa.eu/news/news_en",
+  "desc": "Official EU GDPR enforcement fines, DPA rulings on",
+  "url": "https://edpb.europa.eu/feed/news_en",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-wordpress-core-releases",
+  "name": "WordPress Core Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://wordpress.org/news/category/releases/",
+  "desc": "Official WordPress major, minor, beta, release candidate, and",
+  "url": "https://wordpress.org/news/category/releases/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-google-security-blog",
+  "name": "Google Security Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://blog.google/technology/safety-security/",
+  "desc": "Google security engineering, vulnerability research, account",
+  "url": "https://blog.google/security/rss/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-cert-fr",
+  "name": "CERT-FR",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.cert.ssi.gouv.fr/",
+  "desc": "French national CERT advisories, vulnerabilities, alerts and security",
+  "url": "https://www.cert.ssi.gouv.fr/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-fortinet-psirt-advisories",
+  "name": "Fortinet PSIRT Advisories",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.fortiguard.com/psirt",
+  "desc": "Fortinet product vulnerabilities and PSIRT remediation information",
+  "url": "https://fortiguard.com/rss/ir.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-model-context-protocol-mcp-s",
+  "name": "Model Context Protocol (MCP) Servers Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/modelcontextprotocol/servers/releases",
+  "desc": "Official reference MCP server releases, tool schemas, and",
+  "url": "https://github.com/modelcontextprotocol/servers/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-github-copilot-changelog",
+  "name": "GitHub Copilot Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://github.blog/changelog/label/copilot/",
+  "desc": "GitHub Copilot coding agent updates, model availability, usage APIs",
+  "url": "https://github.blog/changelog/label/copilot/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-google-cloud-threat-intellig",
+  "name": "Google Cloud Threat Intelligence (Mandiant)",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://cloud.google.com/blog/topics/threat-intelligence",
+  "desc": "Mandiant and Google Threat Intelligence Group (GTIG) frontline",
+  "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-semgrep-releases",
+  "name": "Semgrep Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/semgrep/semgrep/releases",
+  "desc": "Official release notes for the Semgrep static analysis (SAST) and",
+  "url": "https://github.com/semgrep/semgrep/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-luke-barousse-youtube",
+  "name": "Luke Barousse on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@LukeBarousse",
+  "desc": "Free full-length courses on SQL, Python, Excel, dbt, AI workflows for",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLLw7jmFsvfIVaUFsLs8mlQ",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-radacad-youtube",
+  "name": "RADACAD on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@RADACAD",
+  "desc": "In-depth Microsoft Fabric, Power BI architecture, licensing",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsOfIwAXj1fT6LDqEDEAb4g",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "t-genesis-world-releases",
+  "name": "Genesis World Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/Genesis-Embodied-AI/genesis-world",
+  "desc": "Open-source multi-physics GPU simulator releases for robot learning",
+  "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-espressif-esp-idf-releases",
+  "name": "Espressif ESP-IDF Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/espressif/esp-idf",
+  "desc": "Official Espressif IoT/MCU firmware SDK releases, security CVE fixes",
+  "url": "https://github.com/espressif/esp-idf/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-this-week-in-react",
+  "name": "This Week In React",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://thisweekinreact.com/",
+  "desc": "Curate d weekly updates across React, React Native, TypeScript, Expo",
+  "url": "https://thisweekinreact.com/newsletter/rss.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-vitest-releases",
+  "name": "Vitest Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/vitest-dev/vitest/releases",
+  "desc": "Official Vitest unit and component testing framework releases",
+  "url": "https://github.com/vitest-dev/vitest/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-mavsdk-releases",
+  "name": "MAVSDK Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://mavsdk.mavlink.io/",
+  "desc": "MAVLink SDK (C++, Python, etc) for UAV/drone development",
+  "url": "https://github.com/mavlink/MAVSDK/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-piccalilli-the-index",
+  "name": "Piccalilli - The Index",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://piccalil.li",
+  "desc": "Weekly curated web design, modern CSS, UI craft, and front-end",
+  "url": "https://piccalil.li/the-index/feed.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-lemlist-changelog",
+  "name": "lemlist Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.lemlist.com/changelog",
+  "desc": "Official product release notes for lemlist sales engagement, cold",
+  "url": "https://www.lemlist.com/rss/changelog.xml",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-rich-mironov-s-product-bytes",
+  "name": "Rich Mironov's Product Bytes",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.mironov.com",
+  "desc": "B2B SaaS product leadership, organizational alignment, pricing",
+  "url": "https://www.mironov.com/rss/",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-google-workspace-updates",
+  "name": "Google Workspace Updates",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://workspaceupdates.googleblog.com",
+  "desc": "Official Google Workspace product releases across Gemini, Docs",
+  "url": "https://feeds.feedburner.com/GoogleAppsUpdates",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-peter-yang-on-youtube",
+  "name": "Peter Yang on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCnpBg7yqNauHtlNSpOl5-cg",
+  "desc": "Hands-on AI prototyping tutorials, model head-to-head evaluations",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnpBg7yqNauHtlNSpOl5-cg",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-mini-marketing",
+  "name": "[mini]marketing",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.minimarketing.it/",
+  "desc": "Italian marketing strategy, consumer behavior, budgets, and digital",
+  "url": "https://www.minimarketing.it/feed",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-ppc-hero",
+  "name": "PPC Hero",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.ppchero.com/",
+  "desc": "Paid search, Google Ads, Microsoft Ads, paid social bidding tactics",
+  "url": "https://www.ppchero.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-swiss-federal-administration",
+  "name": "Swiss Federal Administration - News Service Bund (Finance & Tax)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.admin.ch/",
+  "desc": "Official Swiss Federal Council, Finance Department (EFD), ESTV tax",
+  "url": "https://www.newsd.admin.ch/newsd/feeds/rss?lang=de&org-nr=1&offer-nr=308",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-microsoft-power-platform-off",
+  "name": "Microsoft Power Platform Official Blog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.microsoft.com/en-us/power-platform/blog/",
+  "desc": "Official feature updates for Power Automate, Dataverse, Link to",
+  "url": "https://www.microsoft.com/en-us/power-platform/blog/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-google-workspace-updates-goo",
+  "name": "Google Workspace Updates (Google Sheets & Gemini)",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://workspaceupdates.googleblog.com/",
+  "desc": "Official feature changelog for Google Sheets, Connected",
+  "url": "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=rss",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-silicon-canals",
+  "name": "Silicon Canals",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://siliconcanals.com/",
+  "desc": "Dutch and Benelux AI startups, funding rounds, ASML/deep-tech",
+  "url": "https://siliconcanals.com/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-qdrant-releases",
+  "name": "Qdrant Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/qdrant/qdrant/releases",
+  "desc": "Rust vector search engine releases, quantization types, HNSW tuning",
+  "url": "https://github.com/qdrant/qdrant/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-microsoft-skills-hub-blog-az",
+  "name": "Microsoft Skills Hub Blog (Azure & GitHub AI Certs)",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://techcommunity.microsoft.com/category/skills-hub/blog/skills-hub-blog",
+  "desc": "Official Microsoft and GitHub AI certification launches, exam",
+  "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=skills-hub-blog",
+  "pf": [
+   "ai",
+   "cloud",
+   "data",
+   "dev"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "t-gusto-app-integrations-payro",
+  "name": "Gusto App Integrations & Payroll Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://docs.gusto.com/app-integrations/changelog",
+  "desc": "Official Gusto HR and payroll app-integration API versions",
+  "url": "https://docs.gusto.com/app-integrations/changelog.rss",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-sentinellabs-research",
+  "name": "SentinelLabs Research",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.sentinelone.com/labs/",
+  "desc": "Malware reverse engineering, APT campaign telemetry",
+  "url": "https://www.sentinelone.com/labs/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-incibe-cert-vulnerabilities",
+  "name": "INCIBE-CERT Vulnerabilities",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.incibe.es/en/incibe-cert/early-warning/vulnerabilities",
+  "desc": "Daily Spanish INCIBE-CERT vulnerability alerts with CVSS v4.0 scores",
+  "url": "https://www.incibe.es/feed/vulnerabilities",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-crowdsec-releases",
+  "name": "CrowdSec Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/crowdsecurity/crowdsec/releases",
+  "desc": "Official release notes for CrowdSec open-source collaborative",
+  "url": "https://github.com/crowdsecurity/crowdsec/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-destination-certification-yo",
+  "name": "Destination Certification on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCXk6whiDrWq42y9Tdv1MEhg",
+  "desc": "Structured mindmaps and exam-prep breakdowns for CISSP, CISM, CRISC",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXk6whiDrWq42y9Tdv1MEhg",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "t-dagster-releases",
+  "name": "Dagster Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/dagster-io/dagster/releases",
+  "desc": "Official weekly releases for Dagster orchestration, dagster-dbt",
+  "url": "https://github.com/dagster-io/dagster/releases.atom",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-apache-superset-releases",
+  "name": "Apache Superset Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/apache/superset/releases",
+  "desc": "Official Apache Superset open-source BI platform releases and release",
+  "url": "https://github.com/apache/superset/releases.atom",
+  "pf": [
+   "data",
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-istio-releases",
+  "name": "Istio Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/istio/istio/releases",
+  "desc": "Official Istio service mesh minor and patch releases, upgrade notes",
+  "url": "https://github.com/istio/istio/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-opentofu-releases",
+  "name": "OpenTofu Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/opentofu/opentofu/releases",
+  "desc": "Official Linux Foundation OpenTofu open-source IaC releases",
+  "url": "https://github.com/opentofu/opentofu/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-john-savill-s-technical-trai",
+  "name": "John Savill's Technical Training on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@NTFAQGuy",
+  "desc": "Free Azure certification study crams, Azure Weekly Updates, cloud",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpIn7ox7j7bH_OFj7tYouOQ",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-cisa-ics-advisories",
+  "name": "CISA ICS Advisories",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://www.cisa.gov/news-events/ics-advisories",
+  "desc": "Official US government vulnerability advisories for PLCs, SCADA, HMI",
+  "url": "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-the-pragmatic-engineer-blog",
+  "name": "The Pragmatic Engineer Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://blog.pragmaticengineer.com",
+  "desc": "Engineering job market pulse, hiring trends, layoffs, AI impact on",
+  "url": "https://blog.pragmaticengineer.com/rss/",
+  "pf": [
+   "design",
+   "product",
+   "robotics"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "t-eclipse-basyx-studio-release",
+  "name": "Eclipse BaSyx Studio Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/eclipse-basyx/basyx-studio",
+  "desc": "Open-source Industry 4.0 Digital Twin / Asset Administration Shell",
+  "url": "https://github.com/eclipse-basyx/basyx-studio/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-google-cloud-platform-releas",
+  "name": "Google Cloud Platform Release Notes",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://docs.cloud.google.com/release-notes",
+  "desc": "Consolidated official GCP service release notes across GKE, Cloud",
+  "url": "https://docs.cloud.google.com/feeds/gcp-release-notes.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-smart-interface-design-patte",
+  "name": "Smart Interface Design Patterns",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://smart-interface-design-patterns.com",
+  "desc": "Vitaly Friedman's UI pattern lessons on agentic journey maps, AI in",
+  "url": "https://smart-interface-design-patterns.com/feed.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "l-saptarshi-prakash-youtube",
+  "name": "Saptarshi Prakash on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@saptarshipr",
+  "desc": "Bengaluru product designer teaching UI/UX crash courses",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtAoItAnNOJYf8XqnERy50w",
+  "pf": [
+   "design"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-baymard-institute-ux-researc",
+  "name": "Baymard Institute UX Research",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://baymard.com/blog",
+  "desc": "Evidence-based ecommerce UX research, usability findings, patterns",
+  "url": "https://baymard.com/blog/feed.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-semrush-on-youtube",
+  "name": "Semrush on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/user/SEMrushHQ",
+  "desc": "Free video lessons on technical SEO, GEO / AI search visibility",
+  "url": "https://www.youtube.com/feeds/videos.xml?user=SEMrushHQ",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-belastingdienst-actueel-voor",
+  "name": "Belastingdienst - Actueel voor Intermediairs",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.belastingdienst.nl/",
+  "desc": "Official Dutch Tax Administration bulletins specifically curated for",
+  "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/rss/nieuwsfeed_actueel_intermediairs.xml",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-eset-welivesecurity",
+  "name": "ESET WeLiveSecurity",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.welivesecurity.com/",
+  "desc": "Threat research, malware analysis, campaigns, vulnerabilities and",
+  "url": "https://www.welivesecurity.com/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-last-week-in-ai",
+  "name": "Last Week in AI",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://lastweekin.ai/",
+  "desc": "Curated weekly summaries of frontier AI research, lab moves, chip",
+  "url": "https://lastweekin.ai/feed",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-xataka",
+  "name": "Xataka",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.xataka.com/",
+  "desc": "Spanish-language AI model releases, data center investments, chip",
+  "url": "https://www.xataka.com/feedburner.xml",
+  "pf": [
+   "ai",
+   "product",
+   "robotics"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-sglang-releases",
+  "name": "SGLang Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/sgl-project/sglang/releases",
+  "desc": "Structured LLM and multimodal serving releases, Rust router",
+  "url": "https://github.com/sgl-project/sglang/releases.atom",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-haufe-recht-german-employmen",
+  "name": "Haufe Recht (German Employment Law Filter)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.haufe.de/recht/",
+  "desc": "German statutory and court updates filtered strictly for",
+  "url": "https://www.haufe.de/xml/rss_129128.xml",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "t-google-cloud-security-bullet",
+  "name": "Google Cloud Security Bulletins",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://cloud.google.com/support/bulletins",
+  "desc": "Official Google Cloud Platform and GKE security bulletins detailing",
+  "url": "https://docs.cloud.google.com/feeds/google-cloud-security-bulletins.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-anchore-grype-releases",
+  "name": "Anchore Grype Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/anchore/grype/releases",
+  "desc": "Official release notes for Grype container image, filesystem, and",
+  "url": "https://github.com/anchore/grype/releases.atom",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-sqlbi-youtube",
+  "name": "SQLBI on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCcc21gBGNJwZM_eDEByeN-Q",
+  "desc": "Free expert video lessons on DAX, tabular data modeling, Power BI",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcc21gBGNJwZM_eDEByeN-Q",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "t-cloudflare-developer-changel",
+  "name": "Cloudflare Developer Changelog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://developers.cloudflare.com/changelog/",
+  "desc": "Official Cloudflare product changelog covering Workers, Radar API",
+  "url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+  "pf": [
+   "cloud",
+   "dev",
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "changelog": true
+ },
+ {
+  "id": "t-terraform-aws-provider-relea",
+  "name": "Terraform AWS Provider Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/hashicorp/terraform-provider-aws/releases",
+  "desc": "Weekly Terraform AWS provider releases detailing new AWS resource",
+  "url": "https://github.com/hashicorp/terraform-provider-aws/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-lichtblick-releases",
+  "name": "Lichtblick Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/lichtblick-suite/lichtblick",
+  "desc": "Maintained open-source fork of Foxglove Studio for ROS 2, MCAP",
+  "url": "https://github.com/lichtblick-suite/lichtblick/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-node-red-releases",
+  "name": "Node-RED Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/node-red/node-red",
+  "desc": "Official Node-RED v5.x and v4.1.x maintenance and security releases",
+  "url": "https://github.com/node-red/node-red/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-playwright-releases",
+  "name": "Playwright Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/microsoft/playwright/releases",
+  "desc": "Official Playwright E2E test framework releases, browser binaries",
+  "url": "https://github.com/microsoft/playwright/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-spring-releases",
+  "name": "Spring Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://spring.io/blog/category/releases",
+  "desc": "",
+  "url": "https://spring.io/blog/category/releases.atom",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-fireship-on-youtube",
+  "name": "Fireship on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@Fireship",
+  "desc": "Fast-paced full-stack tutorials, language/framework 100-second",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "t-ros2-control-releases",
+  "name": "ROS2 Control Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://ros-controls.github.io/ros2_control",
+  "desc": "ROS 2 hardware interface/control updates",
+  "url": "https://github.com/ros-controls/ros2_control/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-google-advertising-and-measu",
+  "name": "Google Advertising and Measurement Developer Blog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://developers.google.com/ads/blog",
+  "desc": "Official Google Ads, DV360, measurement and advertising developer",
+  "url": "https://developers.google.com/ads/blog/rss.xml",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-screaming-frog-seo-spider-bl",
+  "name": "Screaming Frog SEO Spider Blog / Release Updates",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://www.screamingfrog.co.uk/seo-spider/release-history/",
+  "desc": "SEO Spider releases and technical SEO product updates",
+  "url": "https://www.screamingfrog.co.uk/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "n-ux-magazine",
+  "name": "UX Magazine",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://uxmag.com/",
+  "desc": "UX strategy, design practice, research, product experience and",
+  "url": "https://uxmag.com/feed",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-cert-manager-releases",
+  "name": "cert-manager releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/cert-manager/cert-manager/releases",
+  "desc": "Official cert-manager Kubernetes certificate-management releases",
+  "url": "https://github.com/cert-manager/cert-manager/releases.atom",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "n-first-round-review",
+  "name": "First Round Review",
+  "tab": "news",
+  "group": "US news",
+  "home": "https://review.firstround.com",
+  "desc": "Deep-dive US startup playbooks on product-market fit, AI pivots, CPO",
+  "url": "https://review.firstround.com/articles/rss/",
+  "pf": [
+   "product"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": false
+ },
+ {
+  "id": "l-acca-official-youtube",
+  "name": "ACCA Official YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC6vlfwPboScJZVU4fl9foTw",
+  "desc": "Official ACCA student journey guidance, financial reporting",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6vlfwPboScJZVU4fl9foTw",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "t-aws-security-bulletins",
+  "name": "AWS Security Bulletins",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://aws.amazon.com/security/security-bulletins/",
+  "desc": "Official AWS vulnerability bulletins and remediation advisories for",
+  "url": "https://aws.amazon.com/security/security-bulletins/feed/",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-guy-in-a-cube-youtube",
+  "name": "Guy in a Cube on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@GuyInACube",
+  "desc": "Practical Power BI, Microsoft Fabric, semantic views, refresh",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFp1vaKzpfvoGai0vE5VJ0w",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-frenchweb",
+  "name": "FrenchWeb",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.frenchweb.fr/",
+  "desc": "French AI ecosystem, Mistral, sovereign EU compute, Paris AI funding",
+  "url": "https://www.frenchweb.fr/feed",
+  "pf": [
+   "ai",
+   "data",
+   "dev"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "l-ai-engineer-youtube",
+  "name": "AI Engineer on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA",
+  "desc": "Full technical talks, workshops, and architecture deep dives from AI",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLKPca3kwwd-B59HNr-_lvA",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-machine-learning-street-talk",
+  "name": "Machine Learning Street Talk on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCMLtBahI5DMrt0NPvDSoIRQ",
+  "desc": "Long-form graduate-level interviews and technical debates with",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-nvidia-youtube",
+  "name": "NVIDIA on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCHuiy8bXnmK5nisYHUd1J5g",
+  "desc": "GTC technical sessions, GPU architecture explainers, CUDA/TensorRT",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-prepsolution-hr-certificatio",
+  "name": "PrepSolution - HR Certification Exam Prep on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCb3e6Ia0AJZSRdAqYuRpOvQ",
+  "desc": "Structured practice-question walkthroughs and exam strategy lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb3e6Ia0AJZSRdAqYuRpOvQ",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-prabh-nair-youtube",
+  "name": "Prabh Nair on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC-p5M1scQHlpfn9ApSMxUAQ",
+  "desc": "CISSP, CISM, CISA, CGRC, OffSec AI-300, SOC/OT masterclasses, and GRC",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-p5M1scQHlpfn9ApSMxUAQ",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-hack-the-box-youtube",
+  "name": "Hack The Box on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCi67lRCd5qpaHwSXNJisuRQ",
+  "desc": "Official HTB hands-on defensive/offensive demos, LOLBAS detection",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCi67lRCd5qpaHwSXNJisuRQ",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-codebasics-youtube",
+  "name": "Codebasics on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@codebasics",
+  "desc": "End-to-end projects in Databricks Lakehouse, Power BI, SQL, Python",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh9nVJoWXmFb7sLApWGcLPQ",
+  "pf": [
+   "data"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-ankit-bansal-youtube",
+  "name": "Ankit Bansal on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@ankitbansal6",
+  "desc": "Advanced SQL interview patterns, PySpark/Spark 4.3 tuning, Snowflake",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk7NcgnqCmui1AV7MTXZwOw",
+  "pf": [
+   "data"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-tim-wilborne-youtube",
+  "name": "Tim Wilborne on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC_YccYdH0DBFp2ah0QuJ1lQ",
+  "desc": "Hands-on Allen-Bradley Studio 5000, Siemens S7, Ignition SCADA",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_YccYdH0DBFp2ah0QuJ1lQ",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-digikey-youtube",
+  "name": "DigiKey on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCclJCqMDAkyVGsm5oFOTXIQ",
+  "desc": "Embedded MCU tutorials (STM32/NXP/ESP32), Edge & Physical AI series",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCclJCqMDAkyVGsm5oFOTXIQ",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "n-dzone",
+  "name": "DZone",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://dzone.com/",
+  "desc": "Practitioner articles across Java, databases, microservices",
+  "url": "https://feeds.dzone.com/home",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "l-take-u-forward-striver-on-yo",
+  "name": "take U forward (Striver) on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@takeUforward",
+  "desc": "Structured DSA A2Z sheets, dynamic programming, graphs, system",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJskGeByzRRSvmOyZOz61ig",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-arjancodes-on-youtube",
+  "name": "ArjanCodes on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@ArjanCodes",
+  "desc": "Python software design patterns, clean architecture, refactoring",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVhQ2NnY5Rskt6UjCUkJ_DA",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-philipp-lackner-on-youtube",
+  "name": "Philipp Lackner on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@PhilippLackner",
+  "desc": "Android, Kotlin, Jetpack Compose, Kotlin Multiplatform (KMP), mobile",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKNTZMRHPLXfqlbdOI7mCkg",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-blog-du-mod-rateur-bdm",
+  "name": "Blog du Modérateur (BDM)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.blogdumoderateur.com",
+  "desc": "French digital professions media (French) covering AI design tools",
+  "url": "https://www.blogdumoderateur.com/feed/",
+  "pf": [
+   "design",
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "l-surfside-ppc-on-youtube",
+  "name": "Surfside PPC on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@Surfsideppc",
+  "desc": "Hands-on Google Ads, Microsoft Ads, Meta Ads, YouTube Ads, SEO, GA4",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEzSSbs3Wfe5p4dBzzjrjvw",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-salesforce-flow-tutorial-cha",
+  "name": "Salesforce Flow Tutorial Channel (UC-M-Kfh2ugvpF5ZuEtrqCbw)",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC-M-Kfh2ugvpF5ZuEtrqCbw",
+  "desc": "Technical Salesforce Flow, permissions, and Winter '27 release",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-M-Kfh2ugvpF5ZuEtrqCbw",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-30-minutes-to-president-s-cl",
+  "name": "30 Minutes to President's Club on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCku-dqryeYBuzh_0xVKPExw",
+  "desc": "SDR, BDR and AE prospecting, discovery, cold calls, objection",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCku-dqryeYBuzh_0xVKPExw",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-sales-gravy-on-youtube",
+  "name": "Sales Gravy on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCUVoyyL3KRtiXFXdcWwN8bA",
+  "desc": "Prospecting, telephone selling, emotional discipline, closing, sales",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUVoyyL3KRtiXFXdcWwN8bA",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-mind-the-product-on-youtube",
+  "name": "Mind the Product on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCiT1BmYvOBsEvU9iw0076Sw",
+  "desc": "Full ProductTank talks, CPO masterclasses, AI product strategy",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiT1BmYvOBsEvU9iw0076Sw",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-aced-formerly-exponent-on-yo",
+  "name": "Aced (formerly Exponent) on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCjm_qVkCPjOVDz9BWjNqO9A",
+  "desc": "Mock PM interviews, AI system design walkthroughs, product sense",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjm_qVkCPjOVDz9BWjNqO9A",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-dr-nancy-li-on-youtube",
+  "name": "Dr. Nancy Li on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCIXcpwAsd6uO6PQ7VaMbXpg",
+  "desc": "AI PM career roadmaps, forward-deployed PM salary breakdowns",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIXcpwAsd6uO6PQ7VaMbXpg",
+  "pf": [
+   "product"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-nextleap-on-youtube",
+  "name": "NextLeap on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCDmMqOjheQhcLTkOYb6wZ5g",
+  "desc": "Indian PM career transition lessons, APM interview breakdowns, and",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDmMqOjheQhcLTkOYb6wZ5g",
+  "pf": [
+   "product"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true,
+  "learn": "all"
+ },
+ {
+  "id": "l-y-combinator-on-youtube",
+  "name": "Y Combinator on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCcefcZRL2oaA_uBNeo5UOWg",
+  "desc": "Startup School lectures, zero-to-one product discovery, AI coworker",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcefcZRL2oaA_uBNeo5UOWg",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": false,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-the-pragmatic-engineer-on-yo",
+  "name": "The Pragmatic Engineer on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCPbwhExawYrn9xxI21TFfyw",
+  "desc": "Technical system architecture interviews, AI coding reliability",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPbwhExawYrn9xxI21TFfyw",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": false,
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "t-sap-news-center-erp-finance-",
+  "name": "SAP News Center (ERP, Finance & Business AI)",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://news.sap.com/",
+  "desc": "Official SAP S/4HANA, RISE with SAP, SAP Business AI, data migration",
+  "url": "https://news.sap.com/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-icai-ca-tube-official-icai",
+  "name": "ICAI CA Tube (Official ICAI)",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCMBsmDfLTOPRicJISPeXacw",
+  "desc": "Official ICAI CA Final/Inter/Foundation live classes, Ind AS deep",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMBsmDfLTOPRicJISPeXacw",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none",
+  "learn": "all",
+  "free": true
+ },
+ {
+  "id": "l-acca-with-vishal-jain",
+  "name": "ACCA with Vishal Jain",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC-bB8QIQb2314YOYWStQ7PA",
+  "desc": "ACCA FR and SBR exam walkthroughs, examiner reports, IFRS",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-bB8QIQb2314YOYWStQ7PA",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-cfa-institute-official-youtu",
+  "name": "CFA Institute Official YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UC8Zy7crsNBL8NJCc_ueF-CA",
+  "desc": "Official CFA Program updates, exam study tips, Excel financial",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8Zy7crsNBL8NJCc_ueF-CA",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-excel-campus-jon",
+  "name": "Excel Campus - Jon",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/channel/UCSxX7Vgyu9iThxPE1jSDFdw",
+  "desc": "High-frequency Excel shortcuts, multi-file consolidation, Power",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSxX7Vgyu9iThxPE1jSDFdw",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "n-cnx-software",
+  "name": "CNX Software",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.cnx-software.com",
+  "desc": "Embedded Linux, industrial SBCs, SoMs, FPGAs, ESP32/STM32/Qualcomm",
+  "url": "https://www.cnx-software.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false
+ },
+ {
+  "id": "n-finansinspektionen-swedish-f",
+  "name": "Finansinspektionen (Swedish FSA)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.fi.se/",
+  "desc": "Swedish financial supervisory rulings, capital adequacy, AML",
+  "url": "https://www.fi.se/sv/publicerat/allt-publicerat//rss",
+  "pf": [
+   "finance"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-livemint-ai",
+  "name": "Livemint - AI",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://www.livemint.com/ai",
+  "desc": "Indian and global AI business news, workforce shifts, AI adoption in",
+  "url": "https://www.livemint.com/rss/AI",
+  "pf": [
+   "ai",
+   "data",
+   "design",
+   "dev",
+   "product"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-business-standard-technology",
+  "name": "Business Standard Technology",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://www.business-standard.com/technology",
+  "desc": "Indian tech sector news, global talent corridors for Indian",
+  "url": "https://www.business-standard.com/rss/technology-108.rss",
+  "pf": [
+   "data"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-livemint-technology",
+  "name": "Livemint - Technology",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://www.livemint.com/technology",
+  "desc": "Indian technology business journalism covering consumer platforms, AI",
+  "url": "https://www.livemint.com/rss/technology",
+  "pf": [
+   "design"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-golem-de",
+  "name": "Golem.de",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.golem.de",
+  "desc": "German IT, defense drones, embedded firmware security, industrial",
+  "url": "https://rss.golem.de/rss.php?feed=RSS2.0",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "l-robotics-stackexchange-q-a-f",
+  "name": "Robotics StackExchange (Q&A forum)",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "robotics.stackexchange.com",
+  "desc": "Community Q&A on robotics algorithms and development",
+  "url": "https://robotics.stackexchange.com/feeds",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none",
+  "free": true
+ },
+ {
+  "id": "n-golem-de-security",
+  "name": "Golem.de Security",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.golem.de/specials/security/",
+  "desc": "German IT security reporting on DACH corporate breaches",
+  "url": "https://rss.golem.de/rss.php?ms=security&feed=RSS2.0",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-tweakers-nieuws",
+  "name": "Tweakers Nieuws",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://tweakers.net",
+  "desc": "Premier Dutch tech community news covering enterprise cloud, AI",
+  "url": "https://tweakers.net/feeds/nieuws.xml",
+  "pf": [
+   "cloud",
+   "data",
+   "dev",
+   "robotics"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-finextra-payments",
+  "name": "Finextra Payments",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.finextra.com/channel/payments",
+  "desc": "UK and European payments infrastructure, open banking, BNPL",
+  "url": "https://www.finextra.com/rss/channel.aspx?channel=payments",
+  "pf": [
+   "product"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-the-register",
+  "name": "The Register",
+  "tab": "news",
+  "group": "UK news",
+  "home": "https://www.theregister.co.uk/",
+  "desc": "UK and global enterprise AI, GPU cloud colocation, open-weight",
+  "url": "https://www.theregister.co.uk/headlines.atom",
+  "pf": [
+   "ai",
+   "data"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-security-nl",
+  "name": "Security.NL",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.security.nl/",
+  "desc": "Daily Dutch cybersecurity news covering breaches, vulnerabilities",
+  "url": "https://www.security.nl/rss/headlines.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-le-monde-informatique-s-curi",
+  "name": "Le Monde Informatique Sécurité",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.lemondeinformatique.fr/securite-informatique-3.html",
+  "desc": "French enterprise cybersecurity news covering ransomware, CNIL/ANSSI",
+  "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-le-monde-informatique-france",
+  "name": "Le Monde Informatique (France)",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.lemondeinformatique.fr",
+  "desc": "French enterprise IT, cloud computing, DevOps, cybersecurity, and",
+  "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-spider-s-web",
+  "name": "Spider's Web",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://spidersweb.pl",
+  "desc": "Polish tech, robotics, drones, industrial digitalization, and",
+  "url": "https://spidersweb.pl/api/post/feed/feed-gn",
+  "pf": [
+   "product",
+   "robotics"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-indian-startup-news",
+  "name": "Indian Startup News",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://indianstartupnews.com/",
+  "desc": "Indian startup funding rounds, M&A, Bengaluru/NCR tech ecosystems",
+  "url": "https://indianstartupnews.com/rss",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-afaqs",
+  "name": "afaqs!",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://www.afaqs.com/",
+  "desc": "India advertising, media, brands, agencies, digital marketing and",
+  "url": "https://www.afaqs.com/rss",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-silicon-fr",
+  "name": "Silicon.fr",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.silicon.fr/",
+  "desc": "French enterprise technology; filter to cloud, infrastructure",
+  "url": "https://www.silicon.fr/feed",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "l-scrum-org-community-blog-and",
+  "name": "Scrum.org Community Blog and Certifications",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://www.scrum.org/resources/blog",
+  "desc": "Official Scrum.org guidance, PSPO I-III and AI Fluency certification",
+  "url": "https://www.scrum.org/resources/blog/rss.xml",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-wordpress-tv",
+  "name": "WordPress.tv",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://wordpress.tv/",
+  "desc": "Free WordCamp conference talks and full video workshops on WordPress",
+  "url": "https://wordpress.tv/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": false,
+  "free": true
+ },
+ {
+  "id": "n-livelaw-india-labour-service",
+  "name": "LiveLaw India (Labour & Service Law Filter)",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://www.livelaw.in/labour-service",
+  "desc": "Indian Supreme Court and High Court judgments filtered for labour",
+  "url": "https://www.livelaw.in/google_feeds.xml",
+  "pf": [
+   "finance",
+   "hr",
+   "security"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-the-hindu-business-industry",
+  "name": "The Hindu Business & Industry",
+  "tab": "news",
+  "group": "India news",
+  "home": "https://www.thehindu.com/business/Industry/",
+  "desc": "Indian corporate earnings, GCC layoffs, US visa sponsorship policy",
+  "url": "https://www.thehindu.com/business/Industry/?service=rss",
+  "pf": [
+   "data",
+   "design"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-nvidia-technical-blog",
+  "name": "NVIDIA Technical Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://developer.nvidia.com/blog/",
+  "desc": "GPU kernels, CUDA, TensorRT-LLM, NeMo, Nemotron, MLPerf benchmarks",
+  "url": "https://developer.nvidia.com/blog/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "n-euractiv",
+  "name": "Euractiv",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.euractiv.com/",
+  "desc": "EU AI Act enforcement, Cloud and AI Development Act, sovereign",
+  "url": "https://www.euractiv.com/feed/",
+  "pf": [
+   "ai"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-irish-tech-news",
+  "name": "Irish Tech News",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://irishtechnews.ie/",
+  "desc": "Irish technology sector news, Dublin/Cork/Galway investments, AI",
+  "url": "https://irishtechnews.ie/feed/",
+  "pf": [
+   "dev"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "n-marketingdirecto",
+  "name": "MarketingDirecto",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.marketingdirecto.com/",
+  "desc": "Spanish advertising, digital marketing, Meta/Google/AI investments",
+  "url": "https://www.marketingdirecto.com/feed",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "topic": "none"
+ },
+ {
+  "id": "t-microsoft-365-dynamics-365-r",
+  "name": "Microsoft 365 & Dynamics 365 Roadmap",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://www.microsoft.com/en-us/microsoft-365/roadmap",
+  "desc": "Official feature rollout tracker for Dynamics 365 Finance, Business",
+  "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-bsi-cert-bund-wid-security-a",
+  "name": "BSI CERT-Bund WID Security Advisories",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://wid.cert-bund.de/",
+  "desc": "Real-time German Federal Office for Information Security (BSI)",
+  "url": "https://wid.cert-bund.de/content/public/securityAdvisory/rss",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false,
+  "changelog": true
+ },
+ {
+  "id": "n-heise-online-news-2",
+  "name": "heise online News",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.heise.de/",
+  "desc": "German KI/AI engineering news, DACH tech layoffs, IT labor trends",
+  "url": "https://www.heise.de/newsticker/heise-atom.xml",
+  "pf": [
+   "ai"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": false
+ },
+ {
+  "id": "j-germantechjobs",
+  "name": "GermanTechJobs",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://germantechjobs.de/",
+  "desc": "Tech jobs in Germany with salaries",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "url": ""
+ },
+ {
+  "id": "j-devitjobs-nl",
+  "name": "DevITJobs NL",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://devitjobs.nl/",
+  "desc": "Tech jobs in the Netherlands with salaries",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "url": ""
+ },
+ {
+  "id": "j-swissdevjobs",
+  "name": "SwissDevJobs",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://swissdevjobs.ch/",
+  "desc": "Tech jobs in Switzerland with salaries",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "url": ""
+ },
+ {
+  "id": "j-solidjobs",
+  "name": "SOLID.Jobs",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://solid.jobs/",
+  "desc": "IT jobs in Poland with salaries",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "url": ""
+ },
+ {
+  "id": "j-remoteworker-uk",
+  "name": "RemoteWorker UK",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://remoteworker.co.uk/",
+  "desc": "Remote jobs open to people in the UK",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "url": ""
+ },
+ {
+  "id": "j-jobspresso",
+  "name": "Jobspresso",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://jobspresso.co/",
+  "desc": "Hand-checked remote jobs",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true,
+  "url": ""
+ },
+ {
+  "id": "j-devremotely-ai",
+  "name": "Dev Remotely AI/ML",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://devremotely.com/",
+  "desc": "Remote AI and ML engineering jobs",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true,
+  "url": ""
+ },
+ {
+  "id": "j-devremotely-devops",
+  "name": "Dev Remotely DevOps",
+  "tab": "jobs",
+  "group": "Remote boards",
+  "home": "https://devremotely.com/",
+  "desc": "Remote DevOps and platform jobs",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true,
+  "url": ""
+ },
+ {
+  "id": "j-salesjobsnow",
+  "name": "SalesJobs.Now",
+  "tab": "jobs",
+  "group": "Field boards",
+  "home": "https://salesjobs.now/",
+  "desc": "Sales jobs with pay, mostly US",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "url": ""
+ },
+ {
+  "id": "j-authenticjobs",
+  "name": "Authentic Jobs",
+  "tab": "jobs",
+  "group": "Field boards",
+  "home": "https://authenticjobs.com/",
+  "desc": "Design and creative jobs",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "url": ""
  }
 ]

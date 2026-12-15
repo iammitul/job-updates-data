@@ -57,7 +57,7 @@ TITLE = {
                  r"communications (?:manager|lead|director|specialist|officer)|corporate communications|public relations|"
                  r"media buyer|user acquisition|influencer|go-to-market marketing|"
                  r"field marketing|partner marketing|events? manager|digital marketing|aso|app store optimi[sz]ation)\b",
-    "sales": r"\b(?:sales|account executive|ae|sdr|bdr|sales development|business development|biz ?dev|"
+    "sales": r"\b(?:sales|vertrieb\w*|account executive|ae|sdr|bdr|sales development|business development|biz ?dev|"
              r"account manager|key account|account director|enterprise account|strategic account|"
              r"customer success|client success|partnerships?|partner manager|alliances|channel (?:manager|partner|sales)|"
              r"revenue operations|revops|sales operations|sales ops|sales enablement|gtm|go-to-market|"
@@ -83,7 +83,21 @@ TITLE = {
           r"talent management|talent development|employee experience|employee relations|workforce planning|"
           r"hr generalist|hris|payroll)\b",
 }
-TITLE_RE = {g: re.compile(p, re.I) for g, p in TITLE.items()}
+LOCAL_TITLES = {
+    "dev": r"(?:software)?entwickler\w*|programmierer|ontwikkelaar|softwareontwikkelaar|développeur|developpeur|desarrollador|programista|sviluppatore|utvecklare|fullstack|full-stack",
+    "cloud": r"systemadministrator|systeembeheerder|administrateur (?:système|systeme)|administrador de sistemas|administrator systemów|cloud-\w+|netzwerkadministrator|linux-administrator",
+    "data": r"datenanalyst\w*|data-?analist|analyste de données|analista de datos|analityk danych|data-?engineer|dateningenieur",
+    "security": r"it-sicherheit\w*|informationssicherheit\w*|cybersicherheit|cyber-?security|sécurité informatique|seguridad informática",
+    "product": r"produktmanager\w*|productmanager|productowner|produktowner|chef de produit|product-?owner",
+    "design": r"ux-?designer|ui-?designer|ux/ui|ui/ux|mediengestalter\w*|webdesigner",
+    "finance": r"buchhalter\w*|finanzbuchhalter\w*|controller(?:in)?|steuerfachangestellte\w*|comptable|contable|księgow\w*|boekhouder",
+    "hr": r"personalreferent\w*|recruiter(?:in)?|personalsachbearbeiter\w*|chargé de recrutement|reclutador|rekruter\w*",
+    "marketing": r"marketingmanager\w*|online-?marketing\w*|seo-\w+|sea-\w+|social-media-\w+",
+    "sales": r"vertrieb\w*|außendienst\w*|kundenberater\w*|commercial|comercial|handlowiec|accountmanager",
+    "robotics": r"robotik\w*|automatisierungs\w*|sps-\w+|mechatroniker\w*|automatiseerder",
+}
+
+TITLE_RE = {g: re.compile(f"(?:{p})" + (f"|\\b(?:{LOCAL_TITLES[g]})" if g in LOCAL_TITLES else ""), re.I) for g, p in TITLE.items()}
 
 # Titles that match a word above but are not that kind of job.
 NOT = {
