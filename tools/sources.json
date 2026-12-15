@@ -1465,7 +1465,7 @@
    "marketing"
   ],
   "rg": [],
-  "on": false,
+  "on": true,
   "topic": "none"
  },
  {
@@ -1480,7 +1480,7 @@
    "marketing"
   ],
   "rg": [],
-  "on": false,
+  "on": true,
   "topic": "none"
  },
  {
@@ -1934,10 +1934,12 @@
   "pf": [
    "ai",
    "product",
-   "marketing"
+   "marketing",
+   "sales"
   ],
   "rg": [],
-  "on": true
+  "on": true,
+  "changelog": true
  },
  {
   "id": "t-openai",
@@ -2015,7 +2017,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-ollama",
@@ -2031,7 +2034,8 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-producthunt",
@@ -2047,11 +2051,14 @@
    "product",
    "design",
    "marketing",
-   "data"
+   "data",
+   "sales",
+   "robotics"
   ],
   "rg": [],
   "on": true,
-  "perDay": 5
+  "perDay": 5,
+  "changelog": true
  },
  {
   "id": "t-showhn",
@@ -2069,7 +2076,8 @@
    "cloud"
   ],
   "rg": [],
-  "on": false
+  "on": false,
+  "changelog": true
  },
  {
   "id": "t-ghchangelog",
@@ -2086,7 +2094,8 @@
   ],
   "rg": [],
   "on": true,
-  "perDay": 3
+  "perDay": 3,
+  "changelog": true
  },
  {
   "id": "t-vscode",
@@ -2101,7 +2110,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-jetbrains",
@@ -2132,7 +2142,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-appledev",
@@ -2147,7 +2158,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-python",
@@ -2163,7 +2175,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-node",
@@ -2179,7 +2192,8 @@
   "rg": [],
   "on": true,
   "topic": "none",
-  "skip": "alpha|nightly|\\(Current\\)"
+  "skip": "alpha|nightly|\\(Current\\)",
+  "changelog": true
  },
  {
   "id": "t-typescript",
@@ -2194,7 +2208,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-react",
@@ -2209,7 +2224,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-nextjs",
@@ -2224,7 +2240,8 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-kotlin",
@@ -2254,7 +2271,8 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-go",
@@ -2269,7 +2287,8 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-dotnet",
@@ -2299,7 +2318,8 @@
    "design"
   ],
   "rg": [],
-  "on": false
+  "on": false,
+  "filter": "product"
  },
  {
   "id": "t-supabase",
@@ -2329,7 +2349,8 @@
   ],
   "rg": [],
   "on": false,
-  "perDay": 3
+  "perDay": 3,
+  "filter": "product"
  },
  {
   "id": "t-postman",
@@ -2406,7 +2427,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-fabric",
@@ -2436,7 +2458,8 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-looker",
@@ -2451,7 +2474,8 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-duckdb",
@@ -2466,7 +2490,8 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-pandas",
@@ -2482,7 +2507,8 @@
   "rg": [],
   "on": true,
   "topic": "none",
-  "skip": "rc\\d|dev"
+  "skip": "rc\\d|dev",
+  "changelog": true
  },
  {
   "id": "t-excel",
@@ -2498,7 +2524,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-awsnew",
@@ -2514,7 +2541,8 @@
   "rg": [],
   "on": true,
   "topic": "none",
-  "perDay": 3
+  "perDay": 3,
+  "changelog": true
  },
  {
   "id": "t-azureupdates",
@@ -2530,7 +2558,8 @@
   "rg": [],
   "on": true,
   "topic": "none",
-  "perDay": 3
+  "perDay": 3,
+  "changelog": true
  },
  {
   "id": "t-gcpnotes",
@@ -2545,7 +2574,8 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-k8s",
@@ -2561,7 +2591,8 @@
   "rg": [],
   "on": true,
   "topic": "none",
-  "skip": "-(rc|alpha|beta)"
+  "skip": "-(rc|alpha|beta)",
+  "changelog": true
  },
  {
   "id": "t-terraform",
@@ -2577,7 +2608,8 @@
   "rg": [],
   "on": true,
   "topic": "none",
-  "skip": "-(rc|alpha|beta)"
+  "skip": "-(rc|alpha|beta)",
+  "changelog": true
  },
  {
   "id": "t-helm",
@@ -2593,7 +2625,8 @@
   "rg": [],
   "on": false,
   "topic": "none",
-  "skip": "-(rc|alpha|beta)"
+  "skip": "-(rc|alpha|beta)",
+  "changelog": true
  },
  {
   "id": "t-argocd",
@@ -2609,7 +2642,8 @@
   "rg": [],
   "on": false,
   "topic": "none",
-  "skip": "-(rc|alpha|beta)"
+  "skip": "-(rc|alpha|beta)",
+  "changelog": true
  },
  {
   "id": "t-docker",
@@ -2671,7 +2705,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-kali",
@@ -2686,7 +2721,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-metasploit",
@@ -2701,7 +2737,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-mssecurity",
@@ -2746,7 +2783,8 @@
    "security"
   ],
   "rg": [],
-  "on": false
+  "on": false,
+  "filter": "product"
  },
  {
   "id": "t-ghidra",
@@ -2761,7 +2799,8 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-wazuh",
@@ -2777,7 +2816,8 @@
   "rg": [],
   "on": false,
   "topic": "none",
-  "skip": "rc|RC|alpha|beta"
+  "skip": "rc|RC|alpha|beta",
+  "changelog": true
  },
  {
   "id": "t-notion",
@@ -2792,7 +2832,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-linear",
@@ -2808,7 +2849,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-posthog",
@@ -2855,7 +2897,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "changelog": true
  },
  {
   "id": "t-webflow",
@@ -2902,7 +2945,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-searchcentral",
@@ -2917,7 +2961,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-gmp",
@@ -2932,7 +2977,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-youtube",
@@ -2977,7 +3023,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-yoast",
@@ -3022,7 +3069,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-zohobooks",
@@ -3037,7 +3085,8 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "filter": "product"
  },
  {
   "id": "t-tally",
@@ -3148,7 +3197,8 @@
   "pf": [
    "hr",
    "finance",
-   "marketing"
+   "marketing",
+   "sales"
   ],
   "rg": [],
   "on": false,
@@ -4111,5 +4161,437 @@
   ],
   "rg": [],
   "on": true
+ },
+ {
+  "id": "n-sel",
+  "name": "Search Engine Land",
+  "tab": "news",
+  "group": "Search and SEO",
+  "home": "https://searchengineland.com/",
+  "desc": "SEO, PPC and AI search news",
+  "url": "https://searchengineland.com/feed",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-gsearchstatus",
+  "name": "Google Search Status",
+  "tab": "news",
+  "group": "Search and SEO",
+  "home": "https://status.search.google.com/",
+  "desc": "Core, spam and ranking updates as they roll out",
+  "url": "https://status.search.google.com/en/feed.atom",
+  "pf": [
+   "marketing"
+  ],
+  "topic": "none",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-saastr",
+  "name": "SaaStr",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://www.saastr.com/",
+  "desc": "B2B SaaS sales and go-to-market",
+  "url": "https://www.saastr.com/feed/",
+  "pf": [
+   "sales"
+  ],
+  "topic": "none",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-hubspot-sales",
+  "name": "HubSpot Sales Blog",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://blog.hubspot.com/sales",
+  "desc": "Selling, prospecting and sales teams",
+  "url": "https://blog.hubspot.com/sales/rss.xml",
+  "pf": [
+   "sales"
+  ],
+  "topic": "none",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-gong",
+  "name": "Gong Labs",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://www.gong.io/blog/",
+  "desc": "What works on sales calls, from data",
+  "url": "https://www.gong.io/blog/feed/",
+  "pf": [
+   "sales"
+  ],
+  "topic": "none",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-salesforce-blog",
+  "name": "Salesforce Blog",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://www.salesforce.com/blog/",
+  "desc": "Sales, service and CRM",
+  "url": "https://www.salesforce.com/blog/feed/",
+  "pf": [
+   "sales"
+  ],
+  "topic": "none",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-thesalesblog",
+  "name": "The Sales Blog",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.thesalesblog.com/",
+  "desc": "Anthony Iannarino on B2B selling",
+  "url": "https://www.thesalesblog.com/blog/rss.xml",
+  "pf": [
+   "sales"
+  ],
+  "topic": "none",
+  "on": false,
+  "rg": []
+ },
+ {
+  "id": "n-close",
+  "name": "Close Blog",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://www.close.com/blog",
+  "desc": "Sales for startups and small teams",
+  "url": "https://www.close.com/blog/rss.xml",
+  "pf": [
+   "sales"
+  ],
+  "topic": "none",
+  "on": false,
+  "rg": []
+ },
+ {
+  "id": "t-salesforce",
+  "name": "Salesforce News",
+  "tab": "tools",
+  "group": "CRM",
+  "home": "https://www.salesforce.com/news/",
+  "desc": "Salesforce product launches",
+  "url": "https://www.salesforce.com/news/feed/",
+  "pf": [
+   "sales"
+  ],
+  "filter": "product",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-hubspot-dev",
+  "name": "HubSpot changelog",
+  "tab": "tools",
+  "group": "CRM",
+  "home": "https://developers.hubspot.com/changelog",
+  "desc": "New HubSpot features and changes",
+  "url": "https://developers.hubspot.com/changelog/rss.xml",
+  "pf": [
+   "sales",
+   "marketing"
+  ],
+  "changelog": true,
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-apollo",
+  "name": "Apollo.io",
+  "tab": "tools",
+  "group": "Prospecting",
+  "home": "https://www.apollo.io/blog",
+  "desc": "Apollo product updates",
+  "url": "https://www.apollo.io/blog/rss.xml",
+  "pf": [
+   "sales"
+  ],
+  "filter": "product",
+  "on": false,
+  "rg": []
+ },
+ {
+  "id": "l-hubspot-sales",
+  "name": "HubSpot Sales Blog guides",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://blog.hubspot.com/sales",
+  "desc": "How-to guides for sellers",
+  "url": "https://blog.hubspot.com/sales/rss.xml",
+  "pf": [
+   "sales"
+  ],
+  "topic": "none",
+  "require_title": "how to|guide|tips|template|steps|examples|script|techniques|training|skills",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-salesinsightslab",
+  "name": "Sales Insights Lab blog",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://www.salesinsightslab.com/blog/",
+  "desc": "Practical selling lessons",
+  "url": "https://www.salesinsightslab.com/feed/",
+  "pf": [
+   "sales"
+  ],
+  "topic": "none",
+  "learn": "all",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-therobotreport",
+  "name": "The Robot Report",
+  "tab": "news",
+  "group": "Robotics news",
+  "home": "https://www.therobotreport.com/",
+  "desc": "Robotics industry news",
+  "url": "https://www.therobotreport.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-ieee-robotics",
+  "name": "IEEE Spectrum Robotics",
+  "tab": "news",
+  "group": "Robotics news",
+  "home": "https://spectrum.ieee.org/topic/robotics/",
+  "desc": "Robotics research and engineering",
+  "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-tc-robotics",
+  "name": "TechCrunch Robotics",
+  "tab": "news",
+  "group": "Robotics news",
+  "home": "https://techcrunch.com/category/robotics/",
+  "desc": "Robotics startups and funding",
+  "url": "https://techcrunch.com/category/robotics/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-robohub",
+  "name": "Robohub",
+  "tab": "news",
+  "group": "Robotics news",
+  "home": "https://robohub.org/",
+  "desc": "Robotics research made readable",
+  "url": "https://robohub.org/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "on": false,
+  "rg": []
+ },
+ {
+  "id": "n-dronelife",
+  "name": "DroneLife",
+  "tab": "news",
+  "group": "Drones",
+  "home": "https://dronelife.com/",
+  "desc": "Commercial drone news",
+  "url": "https://dronelife.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "on": false,
+  "rg": []
+ },
+ {
+  "id": "n-electrek",
+  "name": "Electrek",
+  "tab": "news",
+  "group": "EV and autonomy",
+  "home": "https://electrek.co/",
+  "desc": "EVs, self-driving and batteries",
+  "url": "https://electrek.co/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "require": "autonom|self-driving|robot|fsd|robotaxi|optimus|battery|factory",
+  "on": false,
+  "rg": []
+ },
+ {
+  "id": "t-ros2",
+  "name": "ROS 2 releases",
+  "tab": "tools",
+  "group": "Robot software",
+  "home": "https://github.com/ros2/ros2/releases",
+  "desc": "New ROS 2 releases",
+  "url": "https://github.com/ros2/ros2/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "changelog": true,
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-isaaclab",
+  "name": "Isaac Lab releases",
+  "tab": "tools",
+  "group": "Simulation",
+  "home": "https://github.com/isaac-sim/IsaacLab/releases",
+  "desc": "NVIDIA's robot learning framework",
+  "url": "https://github.com/isaac-sim/IsaacLab/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "changelog": true,
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-mujoco",
+  "name": "MuJoCo releases",
+  "tab": "tools",
+  "group": "Simulation",
+  "home": "https://github.com/google-deepmind/mujoco/releases",
+  "desc": "Physics simulator releases",
+  "url": "https://github.com/google-deepmind/mujoco/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "changelog": true,
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-lerobot",
+  "name": "LeRobot releases",
+  "tab": "tools",
+  "group": "Robot learning",
+  "home": "https://github.com/huggingface/lerobot/releases",
+  "desc": "Hugging Face's open robot learning library",
+  "url": "https://github.com/huggingface/lerobot/releases.atom",
+  "pf": [
+   "robotics",
+   "ai"
+  ],
+  "topic": "none",
+  "changelog": true,
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-px4",
+  "name": "PX4 releases",
+  "tab": "tools",
+  "group": "Drones",
+  "home": "https://github.com/PX4/PX4-Autopilot/releases",
+  "desc": "Drone autopilot releases",
+  "url": "https://github.com/PX4/PX4-Autopilot/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "changelog": true,
+  "on": false,
+  "rg": []
+ },
+ {
+  "id": "t-nvidia-robotics",
+  "name": "NVIDIA Robotics",
+  "tab": "tools",
+  "group": "Robot software",
+  "home": "https://developer.nvidia.com/blog/category/robotics/",
+  "desc": "Isaac, Jetson and robot AI launches",
+  "url": "https://developer.nvidia.com/blog/category/robotics/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "filter": "product",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-theconstruct",
+  "name": "The Construct",
+  "tab": "learn",
+  "group": "Courses",
+  "home": "https://www.theconstruct.ai/blog/",
+  "desc": "ROS courses and tutorials",
+  "url": "https://www.theconstruct.ai/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "learn": "all",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-roboticsbackend",
+  "name": "Robotics Back-End",
+  "tab": "learn",
+  "group": "Tutorials",
+  "home": "https://roboticsbackend.com/",
+  "desc": "ROS 2 tutorials for beginners",
+  "url": "https://roboticsbackend.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "learn": "all",
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-nvidia-dli",
+  "name": "NVIDIA Training",
+  "tab": "learn",
+  "group": "Courses",
+  "home": "https://www.nvidia.com/en-us/training/",
+  "desc": "Deep Learning Institute courses",
+  "url": "https://developer.nvidia.com/blog/category/robotics/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "topic": "none",
+  "require_title": "course|learn|training|tutorial|how to|guide|get started|workshop",
+  "on": false,
+  "rg": []
  }
 ]

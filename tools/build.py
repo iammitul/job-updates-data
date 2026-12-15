@@ -191,9 +191,13 @@ LAUNCH_RE = re.compile(r"\b(introduc\w*|launch\w*|now available|available (?:now
                        r"general(?:ly)? availab\w*|\bga\b|unveil\w*|announc\w*|releas\w*|new|now (?:in|supports?|with|lets|has)|"
                        r"is here|are here|coming to|preview|beta|update[sd]?|what'?s new|v?\d+\.\d+|version|adds?|"
                        r"meet|ships?|expand\w*|upgrade\w*|feature\w*|integration)\b", re.I)
-STORY_RE = re.compile(r"(^(how|why|what|when|where|who|inside|behind|lessons|a look|\d+ (?:ways|tips|reasons|best))\b)|"
-                      r"\b(case study|customer story|guide|tips|webinar|podcast|interview|explained|best practices|"
-                      r"how to|tutorial|checklist|template|ebook|report finds|survey)\b", re.I)
+STORY_RE = re.compile(r"(^(how|why|what|when|where|who|inside|behind|lessons|a look|\d+ (?:ways|tips|reasons|best|things|trends|predictions))\b)|"
+                      r"\b(case study|customer story|customer stories|guide|tips|webinar|podcast|interview|explained|best practices|"
+                      r"how to|tutorial|checklist|template|ebook|report finds|survey|predictions?|trends|recap|roundup|"
+                      r"year in review|look back|data from|study|research shows|scams?|polic(?:y|ies)|celebrat\w*|"
+                      r"spotlight|stories|event|summit|conference|keynote|awards?|winners?|designing and building|"
+                      r"vulnerabilit\w*|cve-\d+|security update|outage|incident|hiring|careers?|opinion|"
+                      r"state of|lessons learned|behind the scenes|meet the|q&a|ama)\b|\?\s*$", re.I)
 COMPANY_RE = re.compile(r"\b(raises|funding|series [a-f]|acquires|acquisition|ipo|earnings|appoints|lawsuit|partners? with)\b", re.I)
 
 
@@ -248,6 +252,8 @@ def passes(src, tab, title, summary, link):
         return False
     if src.get("filter") == "product" and not is_launch(title):
         return False
+    if tab == "tools" and src.get("filter") != "all" and not src.get("changelog") and STORY_RE.search(title):
+        return False
     if src.get("filter") == "notproduct" and is_launch(title) and not STORY_RE.search(title):
         return False
     if tab == "learn" and src.get("learn") != "all" and not LEARN_RE.search(blob):
@@ -268,8 +274,14 @@ def posts_from(src, tab, entries):
         if not raw and e.get("media_description"):
             raw = text(e.get("media_description"))
         summary = "" if src.get("nosummary") else trim(JUNK.sub("", raw))
-        if summary and summary.lower().rstrip("…").strip() in title.lower():
-            summary = ""
+        if summary:
+            summary = re.sub(r"^\s*(?:\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}|[A-Z][a-z]{2,8} \d{1,2},? \d{4})\s*[-–:|]?\s*", "", summary)
+            low, tl = summary.lower(), title.lower()
+            if low.rstrip("…").strip() in tl:
+                summary = ""
+            elif low.startswith(tl[:40]):
+                rest = summary[len(title):].lstrip(" .:-–|")
+                summary = rest if len(rest) > 40 else ""
         if not passes(src, tab, title, summary, link):
             continue
         pf = groups_of(src, title, summary)
@@ -361,8 +373,14 @@ def build_posts(tab, sources, fetched, prev_items):
 
 # ================================================================ openings
 
+HYBRID_RE = re.compile(r"\bhybrid\b", re.I)
+ONSITE_RE = re.compile(r"\b(?:on-?site|in[- ]office|office[- ]based|in person)\b", re.I)
+
+
 def norm_job(board, jid, title, company, location, url, posted=None, remote=False, salary=None, raw_type="",
-             logo=None, extra_place=""):
+             logo=None, extra_place="", workplace=None):
+    """workplace: "remote", "hybrid" or "onsite" when the board says so. It wins over a remote flag
+    or the word Remote in a list of locations, because boards often mark hybrid jobs as remote."""
     title = text(title)[:140]
     company = text(company)[:80]
     if not title or not company or not url:
@@ -371,7 +389,16 @@ def norm_job(board, jid, title, company, location, url, posted=None, remote=Fals
     if not pf:
         return None
     loc = text(location)[:120]
-    rg, rm, aw = roles.place_of(f"{loc} {extra_place}".strip(), remote_hint=remote)
+    wp = (workplace or "").lower().replace("-", "").replace("_", "").replace(" ", "")
+    wp = {"remote": "remote", "hybrid": "hybrid", "onsite": "onsite", "inoffice": "onsite", "office": "onsite"}.get(wp)
+    if not wp:
+        if HYBRID_RE.search(loc) or HYBRID_RE.search(title):
+            wp = "hybrid"
+        elif ONSITE_RE.search(loc):
+            wp = "onsite"
+    rg, rm, aw = roles.place_of(f"{loc} {extra_place}".strip(), remote_hint=remote and wp in (None, "remote"))
+    if wp in ("hybrid", "onsite"):
+        rm, aw = False, False
     if not rg and not aw and not roles.OTHER_ASIA_RE.search(loc):
         # A city we do not cover. A title like "Engineer (London)" can still tell.
         rg2, rm2, _ = roles.place_of(title, strict=True)
@@ -385,6 +412,16 @@ def norm_job(board, jid, title, company, location, url, posted=None, remote=Fals
         j["rm"] = 1
     if aw:
         j["aw"] = 1
+    if wp == "hybrid":
+        j["wp"] = "h"
+    elif wp == "onsite":
+        j["wp"] = "o"
+    if "eu" in rg:
+        cn = roles.countries_of(f"{loc} {extra_place}")
+        if not cn and not loc:
+            cn = roles.countries_of(title)
+        if cn:
+            j["cn"] = cn
     ty = roles.type_of(title, raw_type)
     if ty:
         j["ty"] = ty
@@ -449,7 +486,8 @@ def board_lever(token, name):
         loc = cat.get("location") or ", ".join(cat.get("allLocations") or [])
         j = norm_job("lv", f"{token}:{r['id']}", r.get("text"), name, loc, r.get("hostedUrl"),
                      posted=iso_ts(r.get("createdAt")), remote=(r.get("workplaceType") == "remote"),
-                     salary=sal, raw_type=cat.get("commitment") or "")
+                     salary=sal, raw_type=cat.get("commitment") or "",
+                     workplace=r.get("workplaceType") if r.get("workplaceType") in ("remote", "hybrid", "onsite") else None)
         if j:
             out.append(j)
     return out
@@ -464,8 +502,9 @@ def board_ashby(token, name):
         locs = [r.get("location") or ""] + [(s.get("location") or "") for s in r.get("secondaryLocations") or []]
         sal = ((r.get("compensation") or {}).get("compensationTierSummary") or "").split("•")[0].strip() or None
         j = norm_job("ab", f"{token}:{r['id']}", r.get("title"), name, ", ".join(x for x in locs if x),
-                     r.get("jobUrl"), posted=iso_ts(r.get("publishedAt")), remote=bool(r.get("isRemote")),
-                     salary=sal, raw_type=r.get("employmentType") or "")
+                     r.get("jobUrl"), posted=iso_ts(r.get("publishedAt")),
+                     remote=bool(r.get("isRemote")) if not r.get("workplaceType") else r.get("workplaceType") == "Remote",
+                     salary=sal, raw_type=r.get("employmentType") or "", workplace=r.get("workplaceType"))
         if j:
             out.append(j)
     return out
@@ -481,7 +520,8 @@ def board_smartrecruiters(token, name):
         url = f"https://jobs.smartrecruiters.com/{token}/{r['id']}"
         j = norm_job("sr", f"{token}:{r['id']}", r.get("name"), name, place, url,
                      posted=iso_ts(r.get("releasedDate")), remote=bool(loc.get("remote")),
-                     raw_type=(r.get("typeOfEmployment") or {}).get("label") or "")
+                     raw_type=(r.get("typeOfEmployment") or {}).get("label") or "",
+                     workplace="remote" if loc.get("remote") and not loc.get("hybrid") else ("hybrid" if loc.get("hybrid") else None))
         if j:
             out.append(j)
     return out
@@ -804,6 +844,8 @@ BOARDS = {
     "j-adzuna": (6, board_adzuna),
 }
 COMPANY_HOURS = 3
+# Bump when the rules that turn a posting into a job change, so every board is read again at once.
+JOB_RULES = 2
 ATS = {"greenhouse": board_greenhouse, "lever": board_lever, "ashby": board_ashby, "smartrecruiters": board_smartrecruiters,
        "workday": board_workday}
 
@@ -817,13 +859,13 @@ def build_jobs(state, sources):
     for c in companies:
         key = f"co:{c['ats']}:{c['token']}"
         st = boards.get(key) or {}
-        if NOW - st.get("at", 0) >= COMPANY_HOURS * 3600 - 300:
+        if NOW - st.get("at", 0) >= COMPANY_HOURS * 3600 - 300 or st.get("v") != JOB_RULES:
             tasks[key] = (lambda c=c: ATS[c["ats"]](c["token"], c.get("name")))
     for sid, (hours, fn) in BOARDS.items():
         if sid not in live_ids:
             continue
         st = boards.get(sid) or {}
-        if NOW - st.get("at", 0) >= hours * 3600 - 300:
+        if NOW - st.get("at", 0) >= hours * 3600 - 300 or st.get("v") != JOB_RULES:
             tasks[sid] = fn
     results = {}
     with cf.ThreadPoolExecutor(10) as pool:
@@ -840,6 +882,7 @@ def build_jobs(state, sources):
         if jobs is not None:
             st["at"] = NOW
             st["ok"] = NOW
+            st["v"] = JOB_RULES
             st["jobs"] = jobs
             st["n"] = len(jobs)
     # Forget boards that were removed.
@@ -978,4 +1021,5 @@ def main():
     log(open(os.path.join(OUT, "report.md")).read()[:6000])
 
 
-main()
+if __name__ == "__main__":
+    main()

@@ -12,8 +12,10 @@ GROUPS = [
     ("product", "Product Management"),
     ("design", "UI/UX Design"),
     ("marketing", "Digital Marketing & SEO"),
+    ("sales", "Sales & Business Development"),
     ("finance", "Finance & Accounting"),
     ("hr", "HR & Recruiting"),
+    ("robotics", "Robotics & Automation"),
 ]
 GROUP_IDS = [g for g, _ in GROUPS]
 
@@ -28,7 +30,7 @@ TITLE = {
            r"web developer|mobile engineer|android|ios|flutter|react native|react|node\.?js|java|python developer|"
            r"golang|go engineer|rust|\.net|c\+\+|ruby|php|kotlin|swift|typescript|javascript|qa engineer|"
            r"test automation|sdet|quality engineer|game developer|engineering manager|member of technical staff|"
-           r"mts|solutions engineer|embedded software|firmware|application engineer|api engineer|product engineer)\b",
+           r"mts|embedded software|firmware|application engineer|api engineer|product engineer)\b",
     "data": r"\b(?:data scien\w*|data analy\w*|data engineer\w*|analytics engineer|business intelligence|bi developer|"
             r"bi analyst|bi engineer|analytics (?:engineer|manager|lead|specialist|consultant|analyst|director|intern)|"
             r"(?:data|product|business|marketing|reporting|insights) analy\w*|analyst,? (?:data|product|business|marketing)|"
@@ -53,13 +55,28 @@ TITLE = {
                  r"growth manager|demand gen\w*|lifecycle|crm manager|email marketing|content (?:marketing|strateg\w*|writer|manager|lead|creator)|"
                  r"copywriter|social media|community manager|brand manager|brand marketing|product marketing|pmm|"
                  r"communications (?:manager|lead|director|specialist|officer)|corporate communications|public relations|"
-                 r"media buyer|user acquisition|influencer|go-to-market|gtm|"
+                 r"media buyer|user acquisition|influencer|go-to-market marketing|"
                  r"field marketing|partner marketing|events? manager|digital marketing|aso|app store optimi[sz]ation)\b",
+    "sales": r"\b(?:sales|account executive|ae|sdr|bdr|sales development|business development|biz ?dev|"
+             r"account manager|key account|account director|enterprise account|strategic account|"
+             r"customer success|client success|partnerships?|partner manager|alliances|channel (?:manager|partner|sales)|"
+             r"revenue operations|revops|sales operations|sales ops|sales enablement|gtm|go-to-market|"
+             r"solutions? (?:engineer|consultant|architect)|pre-?sales|sales engineer|value engineer|"
+             r"inside sales|field sales|territory (?:manager|sales)|regional sales|area sales|"
+             r"deal desk|chief revenue officer|cro|head of sales|vp,? sales|sales director|sales manager|"
+             r"relationship manager|commercial (?:manager|director|lead)|lead generation)\b",
     "finance": r"\b(?:accountant|accounting|accounts (?:payable|receivable)|finance|financial|fp&a|controller|comptroller|"
                r"treasury|treasurer|tax|audit\w*|bookkeep\w*|chartered accountant|\bca\b|cpa|cfa|cfo|payroll|"
                r"billing|revenue (?:accountant|operations)|credit analyst|investment analyst|equity research|"
                r"actuar\w*|underwrit\w*|risk analyst|financial analyst|corporate development|m&a|valuation|"
                r"procurement|purchasing|reconciliation|order to cash|procure to pay)\b",
+    "robotics": r"\b(?:robotics?|robots?|robotic \w+|humanoid|autonomy|autonomous (?:vehicles?|systems?|driving|navigation)|"
+                r"self-driving|perception engineer|motion planning|path planning|controls? engineer|control systems|"
+                r"mechatronics?|slam|sensor fusion|manipulation|teleoperation|ros\b|ros 2|ros2|"
+                r"drones?|uav|uas|unmanned|flight (?:software|controls?)|avionics|"
+                r"automation engineer|industrial automation|plc|scada|factory automation|"
+                r"embedded (?:systems|hardware)|hardware engineer|electromechanical|actuator\w*|"
+                r"lidar|computer vision engineer|simulation engineer|digital twin|ev powertrain|battery systems)\b",
     "hr": r"\b(?:recruit\w*|talent acquisition|talent partner|sourcer|sourcing specialist|hr|h\.r\.|human resources|"
           r"people (?:partner|operations|ops|business partner|team|lead|manager|programs?)|hrbp|chief people|"
           r"head of people|compensation|benefits|total rewards|learning (?:and|&) development|l&d|"
@@ -74,16 +91,23 @@ NOT = {
           r"business development|product manager)\b",
     "dev": r"\b(?:sales|account executive|recruit\w*|marketing|support engineer|customer support|technical writer|"
            r"verkauf\w*|vertrieb\w*|kundenberat\w*|account manager|business development|"
-           r"java(?:script)? trainer|teacher|tutor|electrical|mechanical|civil|hardware engineer)\b",
+           r"java(?:script)? trainer|teacher|tutor|electrical|mechanical|civil|hardware engineer|plc|scada|"
+           r"solutions? engineer|pre-?sales)\b",
     "data": r"\b(?:sales|recruit\w*|account executive|data entry|data center technician|security analyst|"
             r"financial analyst|credit analyst|risk analyst|marketing analyst)\b",
-    "cloud": r"\b(?:sales|account executive|recruit\w*|marketing|cloud kitchen|customer success|security)\b",
+    "cloud": r"\b(?:sales|account executive|recruit\w*|marketing|cloud kitchen|customer success|security|embedded|"
+             r"solutions? engineer|pre-?sales)\b",
     "security": r"\b(?:security guard|security officer|social security|securities|loss prevention|recruit\w*|sales|"
                 r"account executive|marketing)\b",
     "product": r"\b(?:sales|recruit\w*|product marketing|production)\b",
     "design": r"\b(?:sales|recruit\w*|interior|fashion|hair|landscape|chip design|asic|vlsi|circuit|pcb|"
               r"mechanical design|design engineer|designer babies)\b",
     "marketing": r"\b(?:recruit\w*|software engineer|data scientist|telemarketing|network marketing|mlm)\b",
+    "sales": r"\b(?:recruit\w*|salesforce (?:developer|engineer|admin\w*|architect|consultant)|sales tax|"
+             r"point of sale|marketing|software engineer|data scientist|aesthetic\w*|ae(?:rospace|ronautic\w*))\b",
+    "robotics": r"\b(?:robotic process automation|rpa|marketing automation|test automation|qa automation|"
+                r"automation (?:tester|test|qa)|sales automation|recruit\w*|sales|account executive|"
+                r"process automation|workflow automation|it automation|automation (?:analyst|specialist|consultant))\b",
     "finance": r"\b(?:sales|recruit\w*|software engineer|engineering manager|data scientist|financial times|"
                r"tax(?:i|onomy)|product manager|designer)\b",
     "hr": r"\b(?:sales|software engineer|engineering|data scientist|hrv|hr? ?\d|chrome|marketing)\b",
@@ -105,6 +129,9 @@ def groups_for_title(title):
         out.remove("dev")
     if "product" in out and "design" in out and re.search(r"\bdesign", t, re.I):
         out.remove("product")
+    # A sales role at an AI or robotics company is sales work.
+    if "sales" in out:
+        out = [g for g in out if g in ("sales", "marketing")]
     return out[:2]
 
 # ---------------------------------------------------------------- seniority
@@ -168,6 +195,53 @@ EU_RE = re.compile(r"\b(?:europe|european union|eu|emea|eea|germany|deutschland|
                    r"romania|bucharest|cluj|hungary|budapest|greece|athens|estonia|tallinn|latvia|riga|lithuania|"
                    r"vilnius|bulgaria|sofia|croatia|zagreb|serbia|belgrade|slovakia|bratislava|slovenia|ljubljana|"
                    r"luxembourg|cyprus|malta|ukraine|kyiv)\b", re.I)
+# European countries people can pick one by one. Code -> words that name it (country, big cities).
+EU_COUNTRIES = {
+    "de": r"germany|deutschland|berlin|munich|münchen|hamburg|frankfurt|cologne|köln|stuttgart|düsseldorf|dusseldorf|leipzig|dresden|nuremberg|nürnberg|karlsruhe|bonn|hannover",
+    "fr": r"france|paris|lyon|toulouse|marseille|nantes|bordeaux|lille|nice|sophia antipolis|grenoble",
+    "nl": r"netherlands|the netherlands|holland|amsterdam|rotterdam|utrecht|eindhoven|the hague|den haag|delft|leiden",
+    "ie": r"ireland|dublin|cork|galway|limerick",
+    "es": r"spain|españa|madrid|barcelona|valencia|seville|sevilla|malaga|málaga|bilbao",
+    "it": r"italy|italia|milan|milano|rome|roma|turin|torino|bologna|florence",
+    "pl": r"poland|polska|warsaw|warszawa|krakow|kraków|wroclaw|wrocław|gdansk|gdańsk|poznan|poznań|lodz|łódź|katowice",
+    "pt": r"portugal|lisbon|lisboa|porto|braga",
+    "se": r"sweden|stockholm|gothenburg|göteborg|malmö|malmo|uppsala",
+    "dk": r"denmark|copenhagen|aarhus",
+    "fi": r"finland|helsinki|espoo|tampere|oulu",
+    "no": r"norway|oslo|bergen|trondheim",
+    "be": r"belgium|brussels|bruxelles|antwerp|ghent|leuven",
+    "at": r"austria|vienna|wien|graz|linz",
+    "ch": r"switzerland|zurich|zürich|geneva|genève|basel|lausanne|bern|zug",
+    "cz": r"czech republic|czechia|prague|praha|brno",
+    "ro": r"romania|bucharest|cluj|iasi|iași|timisoara",
+    "hu": r"hungary|budapest",
+    "gr": r"greece|athens|thessaloniki",
+    "ee": r"estonia|tallinn",
+    "lt": r"lithuania|vilnius",
+    "lv": r"latvia|riga",
+    "bg": r"bulgaria|sofia",
+    "hr": r"croatia|zagreb",
+    "rs": r"serbia|belgrade",
+    "sk": r"slovakia|bratislava",
+    "si": r"slovenia|ljubljana",
+    "lu": r"luxembourg",
+    "cy": r"cyprus|limassol|nicosia",
+    "mt": r"malta",
+    "ua": r"ukraine|kyiv|kiev|lviv",
+}
+EU_COUNTRY_RE = {c: re.compile(r"\b(?:" + p + r")\b", re.I) for c, p in EU_COUNTRIES.items()}
+EU_CODE_RE = re.compile(r"(?:,\s*|\(|\s-\s)(DE|FR|NL|IE|ES|IT|PL|PT|SE|DK|FI|NO|BE|AT|CH|CZ|RO)\b(?!\s*\d)")
+
+
+def countries_of(location):
+    """European country codes named in a location. Empty when it names only "Europe" or "EMEA"."""
+    loc = location or ""
+    out = {c for c, r in EU_COUNTRY_RE.items() if r.search(loc)}
+    for m in EU_CODE_RE.finditer(loc):
+        out.add(m.group(1).lower())
+    return sorted(out)
+
+
 REMOTE_RE = re.compile(r"\b(?:remote|anywhere|worldwide|work from home|wfh|distributed|global|fully remote|telecommute)\b", re.I)
 ANYWHERE_RE = re.compile(r"^\s*(?:remote|anywhere|worldwide|global|remote[ ,-]*(?:anywhere|worldwide|global))\s*$|"
                          r"\b(?:anywhere in the world|work from anywhere|worldwide|anywhere)\b", re.I)
@@ -244,6 +318,11 @@ TOPIC = {
                  r"influencers?|creators?|email marketing|newsletters?|crm|hubspot|analytics|ga4|conversion\w*|"
                  r"cro|growth|engagement|audiences?|agency|agencies|media buying|programmatic|aeo|geo|"
                  r"answer engines?|algorithm update|core update|traffic)\b",
+    "sales": r"\b(?:sales|sellers?|selling|salespeople|sdrs?|bdrs?|account executives?|quota|pipeline|"
+             r"prospect\w*|outbound|inbound leads?|cold (?:email|call\w*|outreach)|lead gen\w*|leads?|deals?|"
+             r"closing|negotiat\w*|crm|salesforce|hubspot|apollo|gong|outreach\.io|linkedin sales navigator|"
+             r"revenue|revops|go-to-market|gtm|b2b|saas|arr|churn|customer success|account management|"
+             r"partnerships?|channel|enablement|forecast\w*|discovery calls?|demos?|objections?|buyers?)\b",
     "finance": r"\b(?:finance|financial|accounting|accountants?|audit\w*|tax\w*|gst|income tax|tds|itr|vat|irs|hmrc|"
                r"cfo|controllers?|fp&a|budget\w*|forecast\w*|treasury|payroll|invoic\w*|bookkeeping|ledger|"
                r"ifrs|gaap|ind as|icai|ca exams?|cpa|cfa|acca|cma|chartered|revenue recognition|cash flow|"
@@ -257,6 +336,11 @@ TOPIC = {
           r"learning and development|l&d|upskill\w*|reskill\w*|leadership|managers?|chro|hris|ats|"
           r"interviews?|candidates?|job seekers?|gig workers?|labour codes?|epfo|pf|gratuity)\b",
 }
+TOPIC["robotics"] = (r"\b(?:robot\w*|humanoids?|autonomous|autonomy|self-driving|robotaxis?|waymo|tesla optimus|optimus|"
+                     r"figure ai|boston dynamics|unitree|agility robotics|drones?|uavs?|ros 2?|ros2|lidar|actuators?|"
+                     r"manipulat\w*|grippers?|embodied ai|physical ai|vla|vision-language-action|isaac|mujoco|"
+                     r"simulation|sim-to-real|warehouse automation|industrial automation|cobots?|plc|factory|"
+                     r"mechatronics|motion planning|perception|slam|evs?|electric vehicles?|battery|batteries)\b")
 TOPIC_RE = {g: re.compile(p, re.I) for g, p in TOPIC.items()}
 
 # Posts that are about careers and the job market in general. Sources marked "career" keep only these,
