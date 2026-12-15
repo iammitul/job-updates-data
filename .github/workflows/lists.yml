@@ -37,6 +37,11 @@ jobs:
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
+          USAJOBS_KEY: ${{ secrets.USAJOBS_KEY }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+          TALENT_FEED_URL: ${{ secrets.TALENT_FEED_URL }}
+          JOBCLOUD_FEED_URL: ${{ secrets.JOBCLOUD_FEED_URL }}
         run: python3 tools/build.py prev out
       - name: Report
         run: cat out/report.md >> "$GITHUB_STEP_SUMMARY" || true

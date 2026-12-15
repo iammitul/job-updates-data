@@ -223,7 +223,8 @@ def groups_of(src, title, summary):
     blob = f"{title} {summary or ''}"
     allowed = roles.GROUP_IDS if "all" in src["pf"] else src["pf"]
     if src.get("career"):
-        if not roles.CAREER_RE.search(title):
+        career = roles.LOCAL_CAREER_RE.get(src.get("lang"), roles.CAREER_RE)
+        if not career.search(title):
             return []
         # HR words (hiring, pay) overlap with job-market words, so they do not narrow a post down.
         hit = [g for g in roles.topics_for(blob, allowed) if g != "hr"]
@@ -997,11 +998,12 @@ def board_hn():
     return out
 
 
-ADZUNA = {"in": "India", "gb": "United Kingdom", "us": "United States", "de": "Germany", "nl": "Netherlands"}
+ADZUNA = {"in": "India", "gb": "United Kingdom", "us": "United States", "de": "Germany", "nl": "Netherlands", "fr": "France",
+          "es": "Spain", "it": "Italy", "pl": "Poland", "ch": "Switzerland", "at": "Austria", "be": "Belgium"}
 ADZUNA_WHAT = {"ai": "machine learning engineer", "dev": "software engineer", "data": "data analyst OR data scientist",
                "cloud": "devops engineer", "security": "security engineer", "product": "product manager",
                "design": "ux designer", "marketing": "digital marketing", "finance": "accountant OR financial analyst",
-               "hr": "recruiter OR hr"}
+               "hr": "recruiter OR hr", "sales": "account executive OR sales manager", "robotics": "robotics engineer OR automation engineer"}
 
 
 def board_adzuna():
@@ -1033,6 +1035,158 @@ def board_adzuna():
     return out
 
 
+EURES_KEYWORDS = {"dev": "software developer", "ai": "machine learning", "data": "data analyst", "cloud": "devops",
+                  "security": "cyber security", "product": "product manager", "design": "ux designer", "marketing": "digital marketing",
+                  "sales": "sales manager", "finance": "accountant", "hr": "recruiter", "robotics": "automation engineer"}
+EURES_COUNTRIES = ["de", "nl", "fr", "ie", "es", "pl", "ch", "se", "pt", "it", "dk", "be", "at", "fi", "no", "cz", "ro", "gr"]
+COUNTRY_NAME = {"de": "Germany", "nl": "Netherlands", "fr": "France", "ie": "Ireland", "es": "Spain", "pl": "Poland",
+                "ch": "Switzerland", "se": "Sweden", "pt": "Portugal", "it": "Italy", "dk": "Denmark", "be": "Belgium",
+                "at": "Austria", "fi": "Finland", "no": "Norway", "cz": "Czechia", "ro": "Romania", "gr": "Greece",
+                "gb": "United Kingdom", "uk": "United Kingdom", "in": "India", "us": "United States"}
+
+
+def post_json(url, body, headers=None):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                 headers={"User-Agent": BROWSER_UA, "Accept": "application/json",
+                                          "Content-Type": "application/json", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read())
+
+
+def board_eures():
+    """EURES, the EU's job mobility portal: openings from Europe's public job services."""
+    seen, out = set(), []
+    for g, kw in EURES_KEYWORDS.items():
+        for page in (1, 2):
+            body = {"resultsPerPage": 50, "page": page, "sortSearch": "MOST_RECENT",
+                    "keywords": [{"keyword": kw, "specificSearchCode": "EVERYWHERE"}], "publicationPeriod": None,
+                    "occupationUris": [], "skillUris": [], "requiredExperienceCodes": [], "positionScheduleCodes": [],
+                    "sectorCodes": [], "educationAndQualificationLevelCodes": [], "positionOfferingCodes": [],
+                    "locationCodes": EURES_COUNTRIES, "euresFlagCodes": [], "otherBenefitsCodes": [], "requiredLanguages": [],
+                    "minNumberPost": None, "sessionId": "jobupdates"}
+            try:
+                d = post_json("https://europa.eu/eures/api/jv-searchengine/public/jv-search/search", body)
+            except Exception as ex:
+                log("eures", g, ex)
+                break
+            for jv in d.get("jvs", []):
+                if jv.get("id") in seen:
+                    continue
+                seen.add(jv.get("id"))
+                tr = (jv.get("translations") or {}).get("en") or {}
+                title = tr.get("title") or jv.get("title")
+                countries = [COUNTRY_NAME.get(c.lower(), c) for c in (jv.get("locationMap") or {})]
+                j = norm_job("eu", jv["id"][:40], title, (jv.get("employer") or {}).get("name"), ", ".join(countries),
+                             f"https://europa.eu/eures/portal/jv-se/jv-details/{jv['id']}?lang=en",
+                             posted=(jv.get("creationDate") or 0) / 1000 or None)
+                if j:
+                    out.append(j)
+            time.sleep(1)
+    return out
+
+
+JOOBLE_COUNTRIES = ["India", "United Kingdom", "Germany", "Netherlands", "France", "Spain", "Italy", "Poland", "Portugal",
+                    "Sweden", "Ireland", "Switzerland"]
+JOOBLE_WHAT = {"dev": "software developer", "ai": "machine learning engineer", "data": "data analyst", "cloud": "devops engineer",
+               "security": "security engineer", "product": "product manager", "design": "ux designer", "marketing": "digital marketing",
+               "sales": "sales executive", "finance": "accountant", "hr": "recruiter", "robotics": "robotics engineer"}
+
+
+def board_jooble():
+    key = os.environ.get("JOOBLE_KEY")
+    if not key:
+        raise RuntimeError("no key")
+    host = os.environ.get("JOOBLE_HOST") or "jooble.org"
+    out = []
+    for country in JOOBLE_COUNTRIES:
+        for g, what in JOOBLE_WHAT.items():
+            try:
+                d = post_json(f"https://{host}/api/{key}", {"keywords": what, "location": country, "page": "1"})
+            except Exception as ex:
+                log("jooble", country, g, ex)
+                continue
+            for r in d.get("jobs", []):
+                loc = r.get("location") or country
+                if country.lower() not in loc.lower():
+                    loc = f"{loc}, {country}"
+                j = norm_job("jo", str(r.get("id") or hid(r.get("link", ""))), r.get("title"), r.get("company"), loc,
+                             r.get("link"), posted=iso_ts(r.get("updated")), salary=(r.get("salary") or None),
+                             raw_type=r.get("type") or "")
+                if j:
+                    out.append(j)
+            time.sleep(0.5)
+    return out
+
+
+USAJOBS_KEYWORDS = ["information technology", "software", "cybersecurity", "data scientist", "data analyst", "cloud",
+                    "product manager", "user experience", "marketing", "contract specialist", "accountant", "financial",
+                    "human resources", "robotics", "automation", "machine learning", "artificial intelligence"]
+
+
+def board_usajobs():
+    key, email = os.environ.get("USAJOBS_KEY"), os.environ.get("USAJOBS_EMAIL")
+    if not key or not email:
+        raise RuntimeError("no key")
+    out, seen = [], set()
+    for kw in USAJOBS_KEYWORDS:
+        url = "https://data.usajobs.gov/api/search?" + urllib.parse.urlencode({"Keyword": kw, "ResultsPerPage": 100, "DatePosted": 7})
+        req = urllib.request.Request(url, headers={"Host": "data.usajobs.gov", "User-Agent": email, "Authorization-Key": key})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                d = json.loads(r.read())
+        except Exception as ex:
+            log("usajobs", kw, ex)
+            continue
+        for item in (d.get("SearchResult") or {}).get("SearchResultItems", []):
+            m = item.get("MatchedObjectDescriptor") or {}
+            if m.get("PositionID") in seen:
+                continue
+            seen.add(m.get("PositionID"))
+            pay = (m.get("PositionRemuneration") or [{}])[0]
+            sal = money(pay.get("MinimumRange"), pay.get("MaximumRange"), "USD",
+                        "hourly" if pay.get("RateIntervalCode") == "PH" else "")
+            j = norm_job("ua", str(m.get("PositionID")), m.get("PositionTitle"), m.get("OrganizationName"),
+                         f"{m.get('PositionLocationDisplay') or ''}, United States", m.get("PositionURI"),
+                         posted=iso_ts(m.get("PublicationStartDate")), salary=sal)
+            if j:
+                out.append(j)
+        time.sleep(0.5)
+    return out
+
+
+def board_xml(code, env):
+    """A publisher XML job feed (Talent.com, JobCloud): one element per job, with the usual tag names."""
+    url = os.environ.get(env)
+    if not url:
+        raise RuntimeError("no key")
+    import xml.etree.ElementTree as ET
+    req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        root = ET.fromstring(r.read())
+    def pick(el, *names):
+        for n in names:
+            for c in el:
+                if c.tag.split("}")[-1].lower() == n and (c.text or "").strip():
+                    return c.text.strip()
+        return ""
+    out = []
+    for el in root.iter():
+        if el.tag.split("}")[-1].lower() not in ("job", "item", "offer", "vacancy", "ad"):
+            continue
+        title = pick(el, "title", "jobtitle", "name")
+        link = pick(el, "url", "link", "joburl", "apply_url", "applyurl")
+        if not title or not link:
+            continue
+        place = ", ".join(x for x in (pick(el, "city", "location"), pick(el, "state", "region"), pick(el, "country")) if x)
+        j = norm_job(code, pick(el, "id", "referencenumber", "jobid") or hid(link), title,
+                     pick(el, "company", "employer", "companyname"), place, link,
+                     posted=iso_ts(pick(el, "date", "pubdate", "dateposted", "date_posted", "published")),
+                     salary=pick(el, "salary") or None)
+        if j:
+            out.append(j)
+    return out
+
+
 # Each board: how often to read it (hours), and the function.
 BOARDS = {
     "j-remotive": (6, board_remotive),
@@ -1059,6 +1213,11 @@ BOARDS = {
     "j-salesjobsnow": (3, board_salesjobsnow),
     "j-authenticjobs": (6, board_authentic),
     "j-jobtech-se": (3, board_jobtech),
+    "j-eures": (6, board_eures),
+    "j-jooble": (6, board_jooble),
+    "j-usajobs": (6, board_usajobs),
+    "j-talent": (6, lambda: board_xml("tl", "TALENT_FEED_URL")),
+    "j-jobcloud": (6, lambda: board_xml("jc", "JOBCLOUD_FEED_URL")),
 }
 COMPANY_HOURS = 3
 # Bump when the rules that turn a posting into a job change, so every board is read again at once.
@@ -1217,7 +1376,7 @@ def main():
                 st = boards.get(s["id"]) or {}
                 ok = bool(st.get("ok")) and not st.get("err")
                 n, err = st.get("n", 0), st.get("err")
-            if s["id"] == "j-adzuna" and err == "RuntimeError: no key":
+            if err == "RuntimeError: no key":
                 continue
         else:
             entries, err = fetched.get(s["id"], ([], None))
@@ -1228,6 +1387,7 @@ def main():
             "id": s["id"], "name": s["name"], "tab": s["tab"], "group": s.get("group", ""), "home": s.get("home", ""),
             "desc": s.get("desc"), "pf": s["pf"], "rg": s.get("rg") or [], "on": s.get("on", True), "ok": ok,
             "perDay": s.get("perDay", PER_DAY) if s["tab"] != "jobs" else None,
+            "lang": s.get("lang") if s.get("lang") not in (None, "en") else None,
         }.items() if v is not None})
         report.append(f"| {s['tab']} | {s['id']} | {'ok' if ok else 'FAIL'} | {n} | {s.get('_kept', '')} | {(err or '')[:80]} |")
     save("sources.json", {"updated": NOW, "groups": [{"id": g, "name": n} for g, n in roles.GROUPS], "sources": out_sources})
