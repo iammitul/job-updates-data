@@ -11710,5 +11710,394 @@
    "eu"
   ],
   "on": true
+ },
+ {
+  "id": "n-de-heise-it",
+  "name": "heise IT",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.heise.de/",
+  "desc": "German IT news",
+  "url": "https://www.heise.de/rss/heise-Rubrik-IT.rdf",
+  "pf": [
+   "dev",
+   "cloud",
+   "security"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "de",
+  "topic": "none"
+ },
+ {
+  "id": "n-de-t3n-startups",
+  "name": "t3n Startups",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://t3n.de/",
+  "desc": "German startups, hiring and layoffs",
+  "url": "https://t3n.de/tag/startups-wirtschaft/rss.xml",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "de",
+  "career": true
+ },
+ {
+  "id": "n-de-iab",
+  "name": "IAB",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://iab.de/",
+  "desc": "German labour market research",
+  "url": "https://iab.de/feed/",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "de",
+  "career": true
+ },
+ {
+  "id": "n-de-handelsblatt-tech",
+  "name": "Handelsblatt Technologie",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.handelsblatt.com/technik/",
+  "desc": "German tech business, job stories",
+  "url": "https://www.handelsblatt.com/contentexport/feed/technologie",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "de",
+  "career": true
+ },
+ {
+  "id": "n-de-welt-wirtschaft",
+  "name": "Welt Wirtschaft",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.welt.de/wirtschaft/",
+  "desc": "German economy, job market stories",
+  "url": "https://www.welt.de/feeds/section/wirtschaft.rss",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "de",
+  "career": true
+ },
+ {
+  "id": "n-sv-breakit",
+  "name": "Breakit",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.breakit.se/",
+  "desc": "Swedish startups and tech jobs",
+  "url": "https://www.breakit.se/feed/artiklar",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "sv",
+  "career": true
+ },
+ {
+  "id": "n-sv-nyteknik",
+  "name": "Ny Teknik",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.nyteknik.se/",
+  "desc": "Swedish engineering and tech",
+  "url": "https://www.nyteknik.se/nt-rss.xml",
+  "pf": [
+   "dev",
+   "robotics",
+   "ai"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "sv",
+  "topic": "none"
+ },
+ {
+  "id": "n-sv-di",
+  "name": "Dagens industri",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.di.se/",
+  "desc": "Swedish business, job market stories",
+  "url": "https://www.di.se/rss",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "sv",
+  "career": true
+ },
+ {
+  "id": "n-it-sole-lavoro",
+  "name": "Il Sole 24 Ore Lavoro",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.ilsole24ore.com/",
+  "desc": "Italian work and jobs",
+  "url": "https://www.ilsole24ore.com/rss/economia-lavoro.xml",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "it",
+  "career": true
+ },
+ {
+  "id": "n-it-corriere-economia",
+  "name": "Corriere Economia",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.corriere.it/economia/",
+  "desc": "Italian economy, job market stories",
+  "url": "https://www.corriere.it/dynamic-feed/rss/section/Economia.xml",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "it",
+  "career": true
+ },
+ {
+  "id": "n-fr-lemonde-eco",
+  "name": "Le Monde Économie",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.lemonde.fr/economie/",
+  "desc": "French economy, job market stories",
+  "url": "https://www.lemonde.fr/economie/rss_full.xml",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "fr",
+  "career": true
+ },
+ {
+  "id": "n-es-cincodias",
+  "name": "Cinco Días",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://cincodias.elpais.com/",
+  "desc": "Spanish business, job market stories",
+  "url": "https://cincodias.elpais.com/rss/cincodias/portada.xml",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "es",
+  "career": true
+ },
+ {
+  "id": "n-es-expansion",
+  "name": "Expansión Economía",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.expansion.com/economia.html",
+  "desc": "Spanish economy, job market stories",
+  "url": "https://www.expansion.com/rss/economia.xml",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "es",
+  "career": true
+ },
+ {
+  "id": "n-nl-nu-economie",
+  "name": "NU.nl Economie",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.nu.nl/economie",
+  "desc": "Dutch economy, job market stories",
+  "url": "https://www.nu.nl/rss/Economie",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "nl",
+  "career": true
+ },
+ {
+  "id": "n-nl-computable",
+  "name": "Computable",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.computable.nl/",
+  "desc": "Dutch IT news and the IT job market",
+  "url": "https://www.computable.nl/rss",
+  "pf": [
+   "dev",
+   "cloud",
+   "security",
+   "data"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "nl",
+  "topic": "none"
+ },
+ {
+  "id": "n-pl-bankier",
+  "name": "Bankier.pl",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://www.bankier.pl/",
+  "desc": "Polish economy, job market stories",
+  "url": "https://www.bankier.pl/rss/wiadomosci.xml",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "pl",
+  "career": true
+ },
+ {
+  "id": "n-pt-eco",
+  "name": "ECO",
+  "tab": "news",
+  "group": "News in your language",
+  "home": "https://eco.sapo.pt/",
+  "desc": "Portuguese economy, job market stories",
+  "url": "https://eco.sapo.pt/feed/",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "lang": "pt",
+  "career": true
+ },
+ {
+  "id": "j-eures",
+  "name": "EURES",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://europa.eu/eures/",
+  "desc": "Openings from Europe's public job services",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-jooble",
+  "name": "Jooble",
+  "tab": "jobs",
+  "group": "Job search engines",
+  "home": "https://jooble.org/",
+  "desc": "Job search across India, UK and Europe",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-usajobs",
+  "name": "USAJOBS",
+  "tab": "jobs",
+  "group": "Government",
+  "home": "https://www.usajobs.gov/",
+  "desc": "US government jobs",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-talent",
+  "name": "Talent.com",
+  "tab": "jobs",
+  "group": "Job search engines",
+  "home": "https://www.talent.com/",
+  "desc": "Job search across many countries",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-jobcloud",
+  "name": "jobs.ch and jobup.ch",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://www.jobs.ch/",
+  "desc": "Switzerland's biggest job boards",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
  }
 ]

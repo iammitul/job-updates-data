@@ -371,3 +371,24 @@ CAREER_RE = re.compile(r"\b(?:jobs?|hiring|hires?|layoffs?|laid off|lays? off|la
 def topics_for(text, allowed):
     """Groups out of [allowed] whose words appear in text."""
     return [g for g in allowed if TOPIC_RE[g].search(text)]
+
+
+# Job-market news in other languages: hiring, layoffs, pay, skills shortages, work permits.
+LOCAL_CAREER = {
+    "de": r"\b(?:job\w*|stellen\w*|arbeitsmarkt\w*|arbeitslos\w*|entlass\w*|stellenabbau|kündig\w*|einstell\w*|fachkräfte\w*|"
+          r"gehalt\w*|gehälter|löhne|lohn\w*|tarif\w*|personal\w*|recruiting|bewerb\w*|karriere\w*|beschäftig\w*|"
+          r"homeoffice|ki|künstliche intelligenz|weiterbildung|ausbildung|visum|blaue karte|kurzarbeit)",
+    "sv": r"\b(?:jobb\w*|anställ\w*|varsel\w*|varslar|uppsäg\w*|rekryt\w*|arbetsmarknad\w*|arbetslös\w*|lön\w*|kompetens\w*|"
+          r"arbetstillstånd|personal\w*|tjänst\w*|ai|distansarbete)",
+    "it": r"\b(?:lavor\w*|occupazion\w*|assunzion\w*|licenziament\w*|disoccupazion\w*|stipend\w*|salari\w*|"
+          r"competenz\w*|carriera|smart working|ia|intelligenza artificiale|personale|contratt\w*)",
+    "fr": r"\b(?:emploi\w*|embauche\w*|recrut\w*|licenci\w*|chômage|salaire\w*|salarié\w*|télétravail|plan social|"
+          r"compétences|carrière|ia|intelligence artificielle|métier\w*)",
+    "es": r"\b(?:empleo\w*|contrat\w*|despid\w*|ere|paro|salario\w*|sueldo\w*|teletrabajo|plantilla\w*|"
+          r"trabajador\w*|ia|inteligencia artificial|talento)",
+    "nl": r"\b(?:baan|banen|vacature\w*|ontslag\w*|werkloos\w*|salaris\w*|loon\w*|cao|personeel\w*|arbeidsmarkt\w*|"
+          r"thuiswerk\w*|ai|kenniswerker\w*|reorganisatie)",
+    "pl": r"(?:prac\w*|zatrudni\w*|zwolni\w*|rekrut\w*|wynagrodz\w*|pensj\w*|bezroboci\w*|etat\w*|zdalna|\bai\b|sztuczn\w* inteligencj\w*)",
+    "pt": r"\b(?:emprego\w*|contrat\w*|despedi\w*|desemprego|salári\w*|trabalh\w*|teletrabalho|recrut\w*|ia|inteligência artificial)",
+}
+LOCAL_CAREER_RE = {k: re.compile(v, re.I) for k, v in LOCAL_CAREER.items()}

@@ -1201,7 +1201,7 @@ BOARDS = {
     "j-berlinstartupjobs": (3, lambda: board_rss_at("bs", "https://berlinstartupjobs.com/feed/", "Berlin, Germany", False)),
     "j-hasjob": (2, board_hasjob),
     "j-hn": (2, board_hn),
-    "j-adzuna": (6, board_adzuna),
+    "j-adzuna": (24, board_adzuna),     # free plan: 250 calls a day
     "j-germantechjobs": (3, lambda: board_at_feed("gt", "https://germantechjobs.de/rss", "Germany")),
     "j-devitjobs-nl": (3, lambda: board_at_feed("dn", "https://devitjobs.nl/rss", "Netherlands")),
     "j-swissdevjobs": (6, lambda: board_at_feed("sw", "https://swissdevjobs.ch/rss", "Switzerland")),
@@ -1214,7 +1214,7 @@ BOARDS = {
     "j-authenticjobs": (6, board_authentic),
     "j-jobtech-se": (3, board_jobtech),
     "j-eures": (6, board_eures),
-    "j-jooble": (6, board_jooble),
+    "j-jooble": (12, board_jooble),
     "j-usajobs": (6, board_usajobs),
     "j-talent": (6, lambda: board_xml("tl", "TALENT_FEED_URL")),
     "j-jobcloud": (6, lambda: board_xml("jc", "JOBCLOUD_FEED_URL")),
