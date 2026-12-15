@@ -276,6 +276,7 @@ def posts_from(src, tab, entries):
         if not raw and e.get("media_description"):
             raw = text(e.get("media_description"))
         summary = "" if src.get("nosummary") else trim(JUNK.sub("", raw))
+        summary = re.sub(r"\s*Discussion\s*\|\s*Link\s*$", "", summary)
         if summary:
             summary = re.sub(r"^\s*(?:\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}|[A-Z][a-z]{2,8} \d{1,2},? \d{4})\s*[-–:|]?\s*", "", summary)
             low, tl = summary.lower(), title.lower()
@@ -404,6 +405,11 @@ def norm_job(board, jid, title, company, location, url, posted=None, remote=Fals
     rg, rm, aw = roles.place_of(f"{loc} {extra_place}".strip(), remote_hint=remote and wp in (None, "remote"))
     if wp in ("hybrid", "onsite"):
         rm, aw = False, False
+    if aw:
+        # "Engineer (UK Based)" on a board that says Worldwide: the title wins.
+        rg_t, _, _ = roles.place_of(title, strict=True)
+        if rg_t:
+            rg, aw = rg_t, False
     if not rg and not aw and not roles.OTHER_ASIA_RE.search(loc):
         # A city we do not cover. A title like "Engineer (London)" can still tell.
         rg2, rm2, _ = roles.place_of(title, strict=True)
