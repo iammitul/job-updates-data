@@ -924,10 +924,15 @@ JOBTECH_QUERIES = ["utvecklare", "developer", "data", "devops", "cloud", "säker
 
 def board_jobtech():
     """Platsbanken, Sweden's public job service (JobTech open data, CC0)."""
-    seen, out = set(), []
+    seen, out, errors = set(), [], []
     for q in JOBTECH_QUERIES:
-        d = get_json("https://jobsearch.api.jobtechdev.se/search?" + urllib.parse.urlencode(
-            {"q": q, "limit": 100, "sort": "pubdate-desc"}))
+        try:
+            d = get_json("https://jobsearch.api.jobtechdev.se/search?" + urllib.parse.urlencode(
+                {"q": q, "limit": 100, "sort": "pubdate-desc"}))
+        except Exception as ex:
+            errors.append(str(ex)[:60])
+            time.sleep(2)
+            continue
         for h in d.get("hits", []):
             if h.get("id") in seen:
                 continue
@@ -942,6 +947,8 @@ def board_jobtech():
             if j:
                 out.append(j)
         time.sleep(0.3)
+    if errors and not out:
+        raise RuntimeError(errors[0])
     return out
 
 
