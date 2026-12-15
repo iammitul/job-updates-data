@@ -40,7 +40,8 @@ def describe(url):
     if re.search(r"(youtube\.com|youtu\.be)/", url):
         try:
             d = json.loads(fetch("https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(url, safe=""), "application/json"))
-            return d.get("title", ""), d.get("author_name", ""), d.get("thumbnail_url", "")
+            who = d.get("author_name", "")
+            return d.get("title", ""), (f"Video by {who} on YouTube" if who else ""), d.get("thumbnail_url", "")
         except Exception:
             pass
     try:
