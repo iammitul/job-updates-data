@@ -3098,5 +3098,10 @@
 "name": "Shift Technology",
 "ats": "greenhouse",
 "token": "shifttechnology"
+},
+{
+"name": "Spotify",
+"ats": "lever",
+"token": "spotify"
 }
 ]
