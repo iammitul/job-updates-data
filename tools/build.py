@@ -353,6 +353,9 @@ def build_posts(tab, sources, fetched, prev_items):
         if it["ts"] < base_cut and it["seen"] < base_cut:
             # Old posts stay only as a quiet source's latest two; the fresh fetch decides that.
             continue
+        # Carried-over posts meet today's rules too, so a tightened filter clears them at once.
+        if not passes(by_id[it["src"]], tab, it["t"], it.get("s"), it.get("u")):
+            continue
         merged[pid] = it
     # One post under two links from the same source: keep the first.
     first = {}

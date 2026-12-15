@@ -2142,8 +2142,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-appledev",
@@ -2158,8 +2157,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-python",
@@ -2318,8 +2316,7 @@
    "design"
   ],
   "rg": [],
-  "on": false,
-  "filter": "product"
+  "on": false
  },
  {
   "id": "t-supabase",
@@ -2349,8 +2346,7 @@
   ],
   "rg": [],
   "on": false,
-  "perDay": 3,
-  "filter": "product"
+  "perDay": 3
  },
  {
   "id": "t-postman",
@@ -2427,8 +2423,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-fabric",
@@ -2524,8 +2519,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-awsnew",
@@ -2737,8 +2731,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-mssecurity",
@@ -2783,8 +2776,7 @@
    "security"
   ],
   "rg": [],
-  "on": false,
-  "filter": "product"
+  "on": false
  },
  {
   "id": "t-ghidra",
@@ -2945,8 +2937,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-searchcentral",
@@ -2961,8 +2952,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-gmp",
@@ -2977,8 +2967,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-youtube",
@@ -3023,8 +3012,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-yoast",
@@ -3069,8 +3057,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-zohobooks",
@@ -3085,8 +3072,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "filter": "product"
+  "topic": "none"
  },
  {
   "id": "t-tally",
