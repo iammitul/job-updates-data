@@ -372,9 +372,9 @@ def norm_job(board, jid, title, company, location, url, posted=None, remote=Fals
         return None
     loc = text(location)[:120]
     rg, rm, aw = roles.place_of(f"{loc} {extra_place}".strip(), remote_hint=remote)
-    if not rg and not aw:
+    if not rg and not aw and not roles.OTHER_ASIA_RE.search(loc):
         # A city we do not cover. A title like "Engineer (London)" can still tell.
-        rg2, rm2, _ = roles.place_of(title)
+        rg2, rm2, _ = roles.place_of(title, strict=True)
         rg = rg2
         rm = rm or rm2
     if not rg and not aw:

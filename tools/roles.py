@@ -177,9 +177,11 @@ OTHER_ASIA_RE = re.compile(r"\b(?:singapore|australia|sydney|melbourne|japan|tok
                            r"taiwan|taipei|new zealand|auckland|dubai|uae)\b", re.I)
 
 
-def place_of(location, remote_hint=False):
+def place_of(location, remote_hint=False, strict=False):
     """Returns (regions, remote, anywhere) for a location text. regions is a sorted list of
-    "in", "us", "uk", "eu". anywhere is True when a remote opening names no country limit."""
+    "in", "us", "uk", "eu". anywhere is True when a remote opening names no country limit.
+    strict: for text that is not a location (a job title). Skips state codes like "MA" and
+    broad areas like "APAC", which name a place there far less often."""
     loc = (location or "").strip()
     regions = set()
     if IN_RE.search(loc):
@@ -191,11 +193,11 @@ def place_of(location, remote_hint=False):
         if re.search(r"\b(?:emea|europe)\b", loc, re.I) and not re.search(r"\b(?:eu|european union)\b", loc, re.I):
             regions.add("uk")
     us_text = re.sub(r"\b(?:new south wales|washington state university)\b", "", loc, flags=re.I)
-    if US_RE.search(us_text) or US_ABBR_RE.search(loc):
+    if US_RE.search(us_text) or (not strict and US_ABBR_RE.search(loc)):
         # "Georgia" alone could be the country, "America" could be Latin America; keep it simple.
         if not re.search(r"\b(?:latin america|south america|latam)\b", loc, re.I) or re.search(r"\b(?:united states|usa|us)\b", loc, re.I):
             regions.add("us")
-    if (APAC_RE.search(loc) or re.search(r"\bsouth asia\b", loc, re.I)) and not OTHER_ASIA_RE.search(loc):
+    if not strict and (APAC_RE.search(loc) or re.search(r"\bsouth asia\b", loc, re.I)) and not OTHER_ASIA_RE.search(loc):
         regions.add("in")
     remote = bool(remote_hint or REMOTE_RE.search(loc))
     anywhere = remote and not regions and (not loc or bool(ANYWHERE_RE.search(loc)) or loc.lower() in ("remote", "remote job"))
