@@ -917,6 +917,34 @@ def board_solidjobs():
     return out
 
 
+JOBTECH_QUERIES = ["utvecklare", "developer", "data", "devops", "cloud", "säkerhet", "security", "produktägare",
+                   "product manager", "ux", "designer", "marknadsföring", "marketing", "säljare", "sales", "account manager",
+                   "ekonom", "redovisning", "controller", "rekryterare", "hr", "automation", "robot", "machine learning", "ai"]
+
+
+def board_jobtech():
+    """Platsbanken, Sweden's public job service (JobTech open data, CC0)."""
+    seen, out = set(), []
+    for q in JOBTECH_QUERIES:
+        d = get_json("https://jobsearch.api.jobtechdev.se/search?" + urllib.parse.urlencode(
+            {"q": q, "limit": 100, "sort": "pubdate-desc"}))
+        for h in d.get("hits", []):
+            if h.get("id") in seen:
+                continue
+            seen.add(h.get("id"))
+            addr = h.get("workplace_address") or {}
+            place = ", ".join(x for x in (addr.get("municipality"), addr.get("region")) if x) or "Sweden"
+            url = (h.get("application_details") or {}).get("url") or h.get("webpage_url")
+            j = norm_job("se", str(h.get("id")), h.get("headline"), (h.get("employer") or {}).get("name"),
+                         f"{place}, Sweden", url, posted=iso_ts(h.get("publication_date")),
+                         remote=bool(h.get("remote_work")) if h.get("remote_work") is not None else False,
+                         logo=h.get("logo_url"))
+            if j:
+                out.append(j)
+        time.sleep(0.3)
+    return out
+
+
 def board_hasjob():
     entries, err = fetch_feed("https://hasjob.co/feed")
     if err and not entries:
@@ -1023,11 +1051,12 @@ BOARDS = {
     "j-devremotely-devops": (3, lambda: board_devremotely("https://devremotely.com/feeds/devops.xml")),
     "j-salesjobsnow": (3, board_salesjobsnow),
     "j-authenticjobs": (6, board_authentic),
+    "j-jobtech-se": (3, board_jobtech),
 }
 COMPANY_HOURS = 3
 # Bump when the rules that turn a posting into a job change, so every board is read again at once.
 JOB_RULES = 3
-WORKDAY_PER_RUN = 8
+WORKDAY_PER_RUN = 16
 ATS = {"greenhouse": board_greenhouse, "lever": board_lever, "ashby": board_ashby, "smartrecruiters": board_smartrecruiters,
        "workday": board_workday}
 

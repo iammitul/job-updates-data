@@ -2413,5 +2413,690 @@
 "name": "Lumine Group / MACH",
 "ats": "workday",
 "token": "luminegrp|wd3|TOMIA"
+},
+{
+"name": "Lonza Group",
+"ats": "workday",
+"token": "lonza|wd3|Lonza_Careers"
+},
+{
+"name": "Roche",
+"ats": "workday",
+"token": "roche|wd3|roche-ext"
+},
+{
+"name": "Johnson & Johnson",
+"ats": "workday",
+"token": "jj|wd5|JJ"
+},
+{
+"name": "Julius Baer",
+"ats": "workday",
+"token": "juliusbaer|wd3|External"
+},
+{
+"name": "Swisscom",
+"ats": "workday",
+"token": "swisscom|wd103|SwisscomExternalCareers"
+},
+{
+"name": "Novartis",
+"ats": "workday",
+"token": "novartis|wd3|Novartis_Careers"
+},
+{
+"name": "Takeda Pharmaceuticals",
+"ats": "workday",
+"token": "takeda|wd502|External"
+},
+{
+"name": "MSD Switzerland",
+"ats": "workday",
+"token": "msd|wd5|SearchJobs"
+},
+{
+"name": "NXP Semiconductors",
+"ats": "workday",
+"token": "nxp|wd3|careers"
+},
+{
+"name": "Royal Philips",
+"ats": "workday",
+"token": "philips|wd3|jobs-and-careers"
+},
+{
+"name": "ING",
+"ats": "workday",
+"token": "ing|wd3|ICSGBLCOR"
+},
+{
+"name": "Rabobank",
+"ats": "workday",
+"token": "rabobank|wd3|jobs"
+},
+{
+"name": "Shell",
+"ats": "workday",
+"token": "shell|wd3|ShellCareers"
+},
+{
+"name": "Wolters Kluwer",
+"ats": "workday",
+"token": "wk|wd3|External"
+},
+{
+"name": "Coolblue",
+"ats": "workday",
+"token": "coolblue|wd103|Careers-at-Coolblue"
+},
+{
+"name": "AstraZeneca",
+"ats": "workday",
+"token": "astrazeneca|wd3|Careers"
+},
+{
+"name": "bol (bol.com)",
+"ats": "greenhouse",
+"token": "bolcomen"
+},
+{
+"name": "WPP Media",
+"ats": "greenhouse",
+"token": "wppmedia"
+},
+{
+"name": "Catawiki",
+"ats": "greenhouse",
+"token": "catawiki"
+},
+{
+"name": "Backbase",
+"ats": "greenhouse",
+"token": "workatbackbase"
+},
+{
+"name": "Sytac",
+"ats": "greenhouse",
+"token": "sytac"
+},
+{
+"name": "Workwize",
+"ats": "greenhouse",
+"token": "workwize"
+},
+{
+"name": "Suitsupply",
+"ats": "greenhouse",
+"token": "suitsupply"
+},
+{
+"name": "Crisp",
+"ats": "ashby",
+"token": "crisp"
+},
+{
+"name": "Manychat",
+"ats": "ashby",
+"token": "manychat"
+},
+{
+"name": "Inter IKEA Group",
+"ats": "smartrecruiters",
+"token": "InterIKEAGroup"
+},
+{
+"name": "Boskalis",
+"ats": "smartrecruiters",
+"token": "Boskalis"
+},
+{
+"name": "GSK",
+"ats": "workday",
+"token": "gsk|wd5|GSKCareers"
+},
+{
+"name": "Netcompany UK",
+"ats": "smartrecruiters",
+"token": "Netcompany1"
+},
+{
+"name": "Lloyds Banking Group",
+"ats": "workday",
+"token": "lbg|wd3|LBG_Careers"
+},
+{
+"name": "Rolls-Royce",
+"ats": "workday",
+"token": "rollsroyce|wd3|professional"
+},
+{
+"name": "Capital.com",
+"ats": "lever",
+"token": "capital"
+},
+{
+"name": "London Stock Exchange Group (LSEG)",
+"ats": "workday",
+"token": "lseg|wd3|Careers"
+},
+{
+"name": "Thought Machine",
+"ats": "ashby",
+"token": "thought-machine"
+},
+{
+"name": "PhysicsX",
+"ats": "greenhouse",
+"token": "physicsx"
+},
+{
+"name": "Visa",
+"ats": "workday",
+"token": "visa|wd5|Visa"
+},
+{
+"name": "Dyson",
+"ats": "workday",
+"token": "dyson|wd3|dyson_careers"
+},
+{
+"name": "Bitpanda",
+"ats": "greenhouse",
+"token": "bitpanda"
+},
+{
+"name": "BESIX",
+"ats": "smartrecruiters",
+"token": "BESIX"
+},
+{
+"name": "fiskaly",
+"ats": "greenhouse",
+"token": "fiskaly"
+},
+{
+"name": "Cognite",
+"ats": "greenhouse",
+"token": "cognite"
+},
+{
+"name": "Mews",
+"ats": "greenhouse",
+"token": "mewssystems"
+},
+{
+"name": "Storyblok",
+"ats": "greenhouse",
+"token": "storyblok"
+},
+{
+"name": "Smartly",
+"ats": "greenhouse",
+"token": "smartlyio"
+},
+{
+"name": "Dialectica",
+"ats": "greenhouse",
+"token": "dqoh38hs82jhvfueho23cxnal"
+},
+{
+"name": "Showpad",
+"ats": "greenhouse",
+"token": "showpad"
+},
+{
+"name": "Make",
+"ats": "greenhouse",
+"token": "make"
+},
+{
+"name": "Trustpilot",
+"ats": "greenhouse",
+"token": "trustpilot"
+},
+{
+"name": "Pleo",
+"ats": "ashby",
+"token": "pleo"
+},
+{
+"name": "Sutherland",
+"ats": "smartrecruiters",
+"token": "Sutherland"
+},
+{
+"name": "Oura Health (OURA)",
+"ats": "greenhouse",
+"token": "oura"
+},
+{
+"name": "Swift",
+"ats": "workday",
+"token": "swift|wd3|Join-Swift"
+},
+{
+"name": "A.P. Moller - Maersk",
+"ats": "workday",
+"token": "maersk|wd3|Maersk_Careers"
+},
+{
+"name": "KONE",
+"ats": "workday",
+"token": "kone|wd3|Careers"
+},
+{
+"name": "Equinor",
+"ats": "workday",
+"token": "equinor|wd3|EQNR"
+},
+{
+"name": "AutoStore",
+"ats": "workday",
+"token": "autostore|wd3|autostore"
+},
+{
+"name": "Banco Santander",
+"ats": "workday",
+"token": "santander|wd3|SantanderCareers"
+},
+{
+"name": "Perk (formerly TravelPerk)",
+"ats": "ashby",
+"token": "Perk"
+},
+{
+"name": "Sanofi",
+"ats": "workday",
+"token": "sanofi|wd3|sanoficareers"
+},
+{
+"name": "Fever",
+"ats": "greenhouse",
+"token": "feverup"
+},
+{
+"name": "DDB Spain",
+"ats": "greenhouse",
+"token": "uneteaddbspain"
+},
+{
+"name": "Alantra",
+"ats": "workday",
+"token": "alantra|wd3|alantra"
+},
+{
+"name": "Socialpoint",
+"ats": "greenhouse",
+"token": "spcareers"
+},
+{
+"name": "BBVA",
+"ats": "workday",
+"token": "bbva|wd3|BBVA"
+},
+{
+"name": "Wallapop",
+"ats": "greenhouse",
+"token": "wallapop"
+},
+{
+"name": "Preply",
+"ats": "ashby",
+"token": "preply"
+},
+{
+"name": "Doctoralia Spain",
+"ats": "ashby",
+"token": "doctoralia-spain"
+},
+{
+"name": "Amadeus",
+"ats": "workday",
+"token": "amadeus|wd502|jobs"
+},
+{
+"name": "Lodgify",
+"ats": "lever",
+"token": "lodgify"
+},
+{
+"name": "Tines",
+"ats": "greenhouse",
+"token": "tines"
+},
+{
+"name": "Wayflyer",
+"ats": "ashby",
+"token": "wayflyer"
+},
+{
+"name": "Northern Trust",
+"ats": "workday",
+"token": "ntrs|wd1|northerntrust"
+},
+{
+"name": "Stryker",
+"ats": "workday",
+"token": "stryker|wd1|StrykerCareers"
+},
+{
+"name": "Medtronic",
+"ats": "workday",
+"token": "medtronic|wd1|MedtronicCareers"
+},
+{
+"name": "Saab AB",
+"ats": "workday",
+"token": "saabgroup|wd116|Saab_careers"
+},
+{
+"name": "Sandvik",
+"ats": "workday",
+"token": "sandvik|wd3|coromant-jobs"
+},
+{
+"name": "H&M Group",
+"ats": "smartrecruiters",
+"token": "HMGroup"
+},
+{
+"name": "Vattenfall",
+"ats": "smartrecruiters",
+"token": "Vattenfall"
+},
+{
+"name": "AFRY",
+"ats": "smartrecruiters",
+"token": "AFRY"
+},
+{
+"name": "Legora",
+"ats": "ashby",
+"token": "legora"
+},
+{
+"name": "Tandem Health",
+"ats": "ashby",
+"token": "tandem-health"
+},
+{
+"name": "Trustly",
+"ats": "ashby",
+"token": "trustly"
+},
+{
+"name": "Truecaller",
+"ats": "greenhouse",
+"token": "truecaller"
+},
+{
+"name": "EQT Partners",
+"ats": "greenhouse",
+"token": "eqtpartners"
+},
+{
+"name": "Mentimeter",
+"ats": "greenhouse",
+"token": "mentimeter"
+},
+{
+"name": "Validio",
+"ats": "ashby",
+"token": "validio"
+},
+{
+"name": "Electrolux Group",
+"ats": "workday",
+"token": "electrolux|wd3|ElectroluxCareerSite"
+},
+{
+"name": "Elekta",
+"ats": "workday",
+"token": "elekta|wd3|Elekta_Careers"
+},
+{
+"name": "Telia Company",
+"ats": "workday",
+"token": "teliacompany|wd3|Telia_careers"
+},
+{
+"name": "Alfa Laval",
+"ats": "workday",
+"token": "alfalaval|wd3|Alfa_Laval_jobs"
+},
+{
+"name": "CD PROJEKT RED",
+"ats": "smartrecruiters",
+"token": "CDPROJEKTRED"
+},
+{
+"name": "Xebia CEE",
+"ats": "greenhouse",
+"token": "xebiacee"
+},
+{
+"name": "Software Mind",
+"ats": "smartrecruiters",
+"token": "softwaremind"
+},
+{
+"name": "Box",
+"ats": "greenhouse",
+"token": "boxinc"
+},
+{
+"name": "Unisys",
+"ats": "workday",
+"token": "unisys|wd5|External"
+},
+{
+"name": "Miratech",
+"ats": "smartrecruiters",
+"token": "Miratech1"
+},
+{
+"name": "Motorola Solutions",
+"ats": "workday",
+"token": "motorolasolutions|wd5|Careers"
+},
+{
+"name": "Natixis in Portugal",
+"ats": "smartrecruiters",
+"token": "NatixisInPortugal"
+},
+{
+"name": "Inetum Portugal",
+"ats": "smartrecruiters",
+"token": "Inetum2"
+},
+{
+"name": "Devoteam Portugal",
+"ats": "smartrecruiters",
+"token": "Devoteam"
+},
+{
+"name": "Indie Campers",
+"ats": "greenhouse",
+"token": "indiecampers"
+},
+{
+"name": "Sword Health",
+"ats": "greenhouse",
+"token": "swordhealth"
+},
+{
+"name": "Talkdesk",
+"ats": "greenhouse",
+"token": "talkdesk2"
+},
+{
+"name": "Vestas Wind Systems",
+"ats": "smartrecruiters",
+"token": "VESTASWINDSYSTEMSAS1"
+},
+{
+"name": "OutSystems",
+"ats": "workday",
+"token": "outsystems|wd503|OutSystems"
+},
+{
+"name": "Riskified",
+"ats": "greenhouse",
+"token": "riskified"
+},
+{
+"name": "Bitsight",
+"ats": "workday",
+"token": "bitsight|wd1|Bitsight"
+},
+{
+"name": "Sector Alarm Portugal",
+"ats": "greenhouse",
+"token": "sectoralarmportugalsales"
+},
+{
+"name": "SingleStore",
+"ats": "greenhouse",
+"token": "singlestore"
+},
+{
+"name": "HiddenLayer",
+"ats": "greenhouse",
+"token": "hiddenlayer"
+},
+{
+"name": "R+V Allgemeine Versicherung AG",
+"ats": "smartrecruiters",
+"token": "RVAllgemeineVersicherungenAG"
+},
+{
+"name": "AUTO1 Group",
+"ats": "greenhouse",
+"token": "auto1group"
+},
+{
+"name": "Redcare Pharmacy",
+"ats": "smartrecruiters",
+"token": "Redcare-Pharmacy"
+},
+{
+"name": "ZEISS Group",
+"ats": "workday",
+"token": "zeissgroup|wd3|External"
+},
+{
+"name": "Trade Republic",
+"ats": "greenhouse",
+"token": "traderepublicbank"
+},
+{
+"name": "Zalando",
+"ats": "workday",
+"token": "zalando|wd3|ZalandoSiteWD"
+},
+{
+"name": "Covestro",
+"ats": "workday",
+"token": "covestro|wd3|cov_external"
+},
+{
+"name": "Bertelsmann / Arvato",
+"ats": "smartrecruiters",
+"token": "Bertelsmann-Jobs"
+},
+{
+"name": "Bread Financial",
+"ats": "workday",
+"token": "alliancedata|wd5|breadfinancial_India"
+},
+{
+"name": "NielsenIQ",
+"ats": "smartrecruiters",
+"token": "NielsenIQ"
+},
+{
+"name": "Leonardo",
+"ats": "workday",
+"token": "leonardocompany|wd3|LeonardoCareerSite"
+},
+{
+"name": "Prysmian",
+"ats": "workday",
+"token": "prysmiangroup|wd3|Careers"
+},
+{
+"name": "Lexroom",
+"ats": "ashby",
+"token": "lexroom"
+},
+{
+"name": "Sibill",
+"ats": "ashby",
+"token": "sibill"
+},
+{
+"name": "Fastweb + Vodafone (Swisscom Italy)",
+"ats": "workday",
+"token": "swisscom|wd103|FWVFJOBExternal"
+},
+{
+"name": "Scalapay",
+"ats": "greenhouse",
+"token": "scalapaysrl"
+},
+{
+"name": "Doctrine",
+"ats": "lever",
+"token": "doctrine"
+},
+{
+"name": "Kering / Gucci Italy",
+"ats": "workday",
+"token": "kering|wd3|Kering"
+},
+{
+"name": "Onepoint",
+"ats": "workday",
+"token": "onepoint|wd3|OnepointFR"
+},
+{
+"name": "Renault Group",
+"ats": "workday",
+"token": "alliancewd|wd3|renault-group-careers"
+},
+{
+"name": "Valeo",
+"ats": "workday",
+"token": "valeo|wd3|valeo_jobs"
+},
+{
+"name": "Artefact",
+"ats": "greenhouse",
+"token": "artefactjobs"
+},
+{
+"name": "Pernod Ricard",
+"ats": "workday",
+"token": "pernodricard|wd3|pernod-ricard"
+},
+{
+"name": "Michelin",
+"ats": "workday",
+"token": "michelinhr|wd3|Michelin"
+},
+{
+"name": "Air Liquide",
+"ats": "workday",
+"token": "airliquidehr|wd3|AirLiquideExternalCareer"
+},
+{
+"name": "Sia Partners",
+"ats": "smartrecruiters",
+"token": "sia"
+},
+{
+"name": "Shift Technology",
+"ats": "greenhouse",
+"token": "shifttechnology"
 }
 ]

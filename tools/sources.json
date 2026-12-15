@@ -11524,5 +11524,191 @@
   ],
   "on": true,
   "url": ""
+ },
+ {
+  "id": "n-thelocal-se",
+  "name": "The Local Sweden",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.thelocal.se/",
+  "desc": "Sweden in English: work, permits and jobs",
+  "url": "https://feeds.thelocal.com/rss/se",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-thelocal-es",
+  "name": "The Local Spain",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.thelocal.es/",
+  "desc": "Spain in English: work, permits and jobs",
+  "url": "https://feeds.thelocal.com/rss/es",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-irishtimes-biz",
+  "name": "Irish Times Business",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.irishtimes.com/business/",
+  "desc": "Irish business and jobs news",
+  "url": "https://www.irishtimes.com/rss/the-irish-times-business-1.1319195",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-irishexaminer-biz",
+  "name": "Irish Examiner Business",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.irishexaminer.com/business/",
+  "desc": "Irish business and jobs news",
+  "url": "https://www.irishexaminer.com/feed/17-business.xml",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-techbuzz-ireland",
+  "name": "TechBuzz Ireland",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://techbuzzireland.com/",
+  "desc": "Irish tech companies and hiring",
+  "url": "https://techbuzzireland.com/feed",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-thejournal-ie",
+  "name": "TheJournal.ie",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.thejournal.ie/",
+  "desc": "Irish news, job market stories only",
+  "url": "https://www.thejournal.ie/feed/",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-notesfrompoland",
+  "name": "Notes from Poland",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://notesfrompoland.com/",
+  "desc": "Poland in English: economy and work",
+  "url": "https://notesfrompoland.com/feed/",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-dutchnews",
+  "name": "DutchNews.nl",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.dutchnews.nl/",
+  "desc": "The Netherlands in English: work and permits",
+  "url": "https://www.dutchnews.nl/feed/",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-france24-biz",
+  "name": "France 24 Business",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.france24.com/en/business-tech/",
+  "desc": "French and EU business news in English",
+  "url": "https://www.france24.com/en/business-tech/rss",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "n-fintechnews-ch",
+  "name": "Fintech News Switzerland",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://fintechnews.ch/",
+  "desc": "Swiss fintech companies and hiring",
+  "url": "https://fintechnews.ch/feed",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true,
+  "career": true
+ },
+ {
+  "id": "j-jobtech-se",
+  "name": "Platsbanken (Sweden)",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://arbetsformedlingen.se/platsbanken/",
+  "desc": "Sweden's public job service, open data",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
  }
 ]
