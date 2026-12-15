@@ -49,6 +49,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          # A pick may have been added while this run was building.
+          if git fetch -q --depth 1 origin main && git show FETCH_HEAD:tools/picks.json > /tmp/picks.json; then
+            python3 tools/picks.py apply out /tmp/picks.json || true
+          fi
           cd out
           git init -q -b feeds
           git add -A

@@ -1,0 +1,70 @@
+name: Our picks
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: add or remove
+        default: add
+      tab:
+        description: news, tools or learn
+        default: news
+      url:
+        description: The link (add)
+        default: ""
+      note:
+        description: Title to show instead of the page's own (optional)
+        default: ""
+      fields:
+        description: all, or field ids joined by commas
+        default: all
+      id:
+        description: The pick to remove (remove)
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: picks
+  cancel-in-progress: false
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update the picks
+        env:
+          PICK_ACTION: ${{ inputs.action }}
+          PICK_TAB: ${{ inputs.tab }}
+          PICK_URL: ${{ inputs.url }}
+          PICK_NOTE: ${{ inputs.note }}
+          PICK_FIELDS: ${{ inputs.fields }}
+          PICK_ID: ${{ inputs.id }}
+        run: python3 tools/picks.py change
+      - name: Save the picks
+        env:
+          PICK_ACTION: ${{ inputs.action }}
+        run: |
+          git add tools/picks.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Our picks: ${PICK_ACTION}"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+      - name: Put them in the lists now
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir out
+          git fetch -q --depth 1 origin feeds
+          git archive FETCH_HEAD | tar -x -C out
+          python3 tools/picks.py apply out tools/picks.json
+          cd out
+          git init -q -b feeds
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Data $(date -u +%Y-%m-%dT%H:%MZ) with picks"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" feeds

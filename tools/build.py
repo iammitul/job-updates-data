@@ -13,6 +13,7 @@ import concurrent.futures as cf
 import feedparser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import picks
 import roles
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -1344,7 +1345,7 @@ def main():
     if state.get("v") != STATE_VERSION:
         state = {"v": STATE_VERSION}
 
-    feed_sources = [s for s in sources if s["tab"] != "jobs"]
+    feed_sources = [s for s in sources if s["tab"] != "jobs" and not s.get("picks")]
     by_url, fetched = {}, {}
     with cf.ThreadPoolExecutor(16) as pool:
         futs = {}
@@ -1372,6 +1373,7 @@ def main():
         data["jobs"] = [{k: v for k, v in j.items() if k not in ("pf",)} for j in gj]
         save(f"p-{g}.json", data)
     save("all.json", {"updated": NOW, **{t: items for t, items in tabs.items()}})
+    picks.apply(OUT, load(os.path.join(HERE, "picks.json"), []))
 
     health = state.setdefault("health", {})
     boards = state.get("boards", {})

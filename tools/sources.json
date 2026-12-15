@@ -1,5 +1,53 @@
 [
  {
+  "id": "picks-learn",
+  "name": "Our picks",
+  "tab": "learn",
+  "group": "Our picks",
+  "home": "https://play.google.com/store/apps/developer?id=Elite+Products",
+  "desc": "Courses and lessons we recommend",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true,
+  "picks": true,
+  "perDay": 10
+ },
+ {
+  "id": "picks-tools",
+  "name": "Our picks",
+  "tab": "tools",
+  "group": "Our picks",
+  "home": "https://play.google.com/store/apps/developer?id=Elite+Products",
+  "desc": "Tools and updates we recommend",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true,
+  "picks": true,
+  "perDay": 10
+ },
+ {
+  "id": "picks-news",
+  "name": "Our picks",
+  "tab": "news",
+  "group": "Our picks",
+  "home": "https://play.google.com/store/apps/developer?id=Elite+Products",
+  "desc": "News we think is worth your time",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [],
+  "on": true,
+  "picks": true,
+  "perDay": 10
+ },
+ {
   "id": "n-techcrunch-ai",
   "name": "TechCrunch AI",
   "tab": "news",
