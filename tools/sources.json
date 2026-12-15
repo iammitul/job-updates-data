@@ -737,21 +737,6 @@
   "on": false
  },
  {
-  "id": "n-platformeng",
-  "name": "PlatformEngineering.org",
-  "tab": "news",
-  "group": "Communities",
-  "home": "https://platformengineering.org",
-  "desc": "Platform engineering",
-  "url": "https://platformengineering.org/blog/rss.xml",
-  "pf": [
-   "cloud"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none"
- },
- {
   "id": "n-etcio",
   "name": "ETCIO",
   "tab": "news",
@@ -4558,20 +4543,6 @@
   "free": true
  },
  {
-  "id": "l-offsec-offensive-security-bl",
-  "name": "OffSec (Offensive Security) Blog",
-  "tab": "learn",
-  "group": "Certifications",
-  "home": "https://www.offsec.com/blog/",
-  "desc": "Official OffSec course/exam announcements (OSCP, OSEP, OSWE, AI-300",
-  "url": "https://www.offensive-security.com/feed/",
-  "pf": [
-   "security"
-  ],
-  "rg": [],
-  "on": true
- },
- {
   "id": "l-christian-lempa-youtube",
   "name": "Christian Lempa on YouTube",
   "tab": "learn",
@@ -5990,23 +5961,6 @@
   "topic": "none"
  },
  {
-  "id": "n-us-federal-register-api-ai-v",
-  "name": "US Federal Register API (AI & Visa Rules)",
-  "tab": "news",
-  "group": "US news",
-  "home": "https://www.federalregister.gov/",
-  "desc": "US federal rules, executive orders, export controls, AI safety",
-  "url": "https://www.federalregister.gov/api/v1/documents.json",
-  "pf": [
-   "ai",
-   "hr"
-  ],
-  "rg": [
-   "us"
-  ],
-  "on": false
- },
- {
   "id": "n-uktech-news-uktn",
   "name": "UKTech News (UKTN)",
   "tab": "news",
@@ -6123,21 +6077,6 @@
   "changelog": true
  },
  {
-  "id": "t-openrouter-models-api",
-  "name": "OpenRouter Models API",
-  "tab": "tools",
-  "group": "Product updates",
-  "home": "https://openrouter.ai/models",
-  "desc": "Live JSON catalog of newly launched frontier and open-weight LLM APIs",
-  "url": "https://openrouter.ai/api/v1/models",
-  "pf": [
-   "ai"
-  ],
-  "rg": [],
-  "on": true,
-  "topic": "none"
- },
- {
   "id": "t-langgraph-releases",
   "name": "LangGraph Releases",
   "tab": "tools",
@@ -6251,20 +6190,6 @@
   "changelog": true
  },
  {
-  "id": "l-microsoft-learn-catalog-api",
-  "name": "Microsoft Learn Catalog API",
-  "tab": "learn",
-  "group": "Certifications",
-  "home": "https://learn.microsoft.com/en-us/training/",
-  "desc": "Structured JSON catalog of free Azure AI learning paths, modules, and",
-  "url": "https://learn.microsoft.com/api/catalog/?locale=en-us&type=certifications,exams,learningPaths,modules",
-  "pf": [
-   "ai"
-  ],
-  "rg": [],
-  "on": true
- },
- {
   "id": "l-machine-learning-mastery",
   "name": "Machine Learning Mastery",
   "tab": "learn",
@@ -6279,22 +6204,6 @@
   "rg": [],
   "on": true,
   "topic": "none"
- },
- {
-  "id": "l-hugging-face-daily-papers-ap",
-  "name": "Hugging Face Daily Papers API",
-  "tab": "learn",
-  "group": "Courses and guides",
-  "home": "https://huggingface.co/papers",
-  "desc": "Daily community-curated arXiv ML/AI papers linked to Hugging Face",
-  "url": "https://huggingface.co/api/daily_papers",
-  "pf": [
-   "ai"
-  ],
-  "rg": [],
-  "on": true,
-  "topic": "none",
-  "free": true
  },
  {
   "id": "n-personalwirtschaft",
@@ -6344,21 +6253,6 @@
   "rg": [
    "eu"
   ],
-  "on": true,
-  "topic": "none"
- },
- {
-  "id": "t-bamboohr-product-updates",
-  "name": "BambooHR Product Updates",
-  "tab": "tools",
-  "group": "Product updates",
-  "home": "https://www.bamboohr.com/product-updates/",
-  "desc": "Official BambooHR HRIS, Payroll, EOR, Hiring, Compensation Planning",
-  "url": "https://www.bamboohr.com/product-updates/query-index.json",
-  "pf": [
-   "hr"
-  ],
-  "rg": [],
   "on": true,
   "topic": "none"
  },
@@ -6526,72 +6420,6 @@
   ],
   "on": false,
   "topic": "none"
- },
- {
-  "id": "t-nvd-cve-api-2-0-nist",
-  "name": "NVD CVE API 2.0 (NIST)",
-  "tab": "tools",
-  "group": "Product updates",
-  "home": "https://nvd.nist.gov/",
-  "desc": "Official US National Vulnerability Database REST API serving CVE",
-  "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
-  "pf": [
-   "security"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none",
-  "changelog": true
- },
- {
-  "id": "t-enisa-eu-vulnerability-datab",
-  "name": "ENISA EU Vulnerability Database (EUVD) API",
-  "tab": "tools",
-  "group": "Product updates",
-  "home": "https://euvd.enisa.europa.eu/",
-  "desc": "Official EU vulnerability database REST API with CVSS v4.0, EPSS",
-  "url": "https://euvdservices.enisa.europa.eu/api/lastvulnerabilities",
-  "pf": [
-   "security"
-  ],
-  "rg": [
-   "eu"
-  ],
-  "on": true,
-  "topic": "none",
-  "changelog": true
- },
- {
-  "id": "t-github-advisory-database-ghs",
-  "name": "GitHub Advisory Database (GHSA) API",
-  "tab": "tools",
-  "group": "Product updates",
-  "home": "https://github.com/advisories",
-  "desc": "Curated open-source package security advisories across npm, PyPI, Go",
-  "url": "https://api.github.com/advisories",
-  "pf": [
-   "security"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none",
-  "changelog": true
- },
- {
-  "id": "t-first-epss-api",
-  "name": "FIRST EPSS API",
-  "tab": "tools",
-  "group": "Product updates",
-  "home": "https://www.first.org/epss/",
-  "desc": "Daily machine-learning probability and percentile scores predicting",
-  "url": "https://api.first.org/data/v1/epss",
-  "pf": [
-   "security"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none",
-  "changelog": true
  },
  {
   "id": "t-aws-security-blog",
@@ -6767,20 +6595,6 @@
   ],
   "rg": [],
   "on": false
- },
- {
-  "id": "l-microsoft-learn-catalog-api-2",
-  "name": "Microsoft Learn Catalog API",
-  "tab": "learn",
-  "group": "Certifications",
-  "home": "https://learn.microsoft.com/en-us/credentials/",
-  "desc": "Official unauthenticated REST JSON catalog of Microsoft",
-  "url": "https://learn.microsoft.com/api/catalog/?locale=en-us&type=certifications,exams,learningPaths",
-  "pf": [
-   "data"
-  ],
-  "rg": [],
-  "on": true
  },
  {
   "id": "n-data-center-dynamics-dcd",
@@ -7892,102 +7706,6 @@
   "on": true,
   "topic": "none",
   "free": true
- },
- {
-  "id": "t-vllm-releases",
-  "name": "vLLM Releases",
-  "tab": "tools",
-  "group": "Releases",
-  "home": "https://github.com/vllm-project/vllm",
-  "desc": "vLLM inference server releases, model support, serving performance",
-  "url": "https://api.github.com/repos/vllm-project/vllm/releases",
-  "pf": [
-   "ai"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none",
-  "changelog": true
- },
- {
-  "id": "t-langchain-releases",
-  "name": "LangChain Releases",
-  "tab": "tools",
-  "group": "Releases",
-  "home": "https://github.com/langchain-ai/langchain",
-  "desc": "LangChain agent framework, middleware, model integrations and",
-  "url": "https://api.github.com/repos/langchain-ai/langchain/releases",
-  "pf": [
-   "ai"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none",
-  "changelog": true
- },
- {
-  "id": "t-mlflow-releases",
-  "name": "MLflow Releases",
-  "tab": "tools",
-  "group": "Releases",
-  "home": "https://github.com/mlflow/mlflow",
-  "desc": "MLflow model, agent, evaluation, tracing, experiment tracking and",
-  "url": "https://api.github.com/repos/mlflow/mlflow/releases",
-  "pf": [
-   "ai"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none",
-  "changelog": true
- },
- {
-  "id": "t-milvus-releases",
-  "name": "Milvus Releases",
-  "tab": "tools",
-  "group": "Releases",
-  "home": "https://github.com/milvus-io/milvus",
-  "desc": "Milvus vector database releases, indexing, vector search, storage and",
-  "url": "https://api.github.com/repos/milvus-io/milvus/releases",
-  "pf": [
-   "ai"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none",
-  "changelog": true
- },
- {
-  "id": "t-langfuse-releases-2",
-  "name": "Langfuse Releases",
-  "tab": "tools",
-  "group": "Releases",
-  "home": "https://github.com/langfuse/langfuse",
-  "desc": "LLM observability, tracing, evaluations, prompt management and",
-  "url": "https://api.github.com/repos/langfuse/langfuse/releases",
-  "pf": [
-   "ai"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none",
-  "changelog": true
- },
- {
-  "id": "t-owasp-zap-releases",
-  "name": "OWASP ZAP Releases",
-  "tab": "tools",
-  "group": "Releases",
-  "home": "https://www.zaproxy.org/",
-  "desc": "Official OWASP ZAP release metadata for the widely used web",
-  "url": "https://api.github.com/repos/zaproxy/zaproxy/releases",
-  "pf": [
-   "security"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none",
-  "changelog": true
  },
  {
   "id": "n-google-research-blog",
@@ -11209,23 +10927,6 @@
   ],
   "rg": [],
   "on": false
- },
- {
-  "id": "n-finansinspektionen-swedish-f",
-  "name": "Finansinspektionen (Swedish FSA)",
-  "tab": "news",
-  "group": "Europe news",
-  "home": "https://www.fi.se/",
-  "desc": "Swedish financial supervisory rulings, capital adequacy, AML",
-  "url": "https://www.fi.se/sv/publicerat/allt-publicerat//rss",
-  "pf": [
-   "finance"
-  ],
-  "rg": [
-   "eu"
-  ],
-  "on": false,
-  "topic": "none"
  },
  {
   "id": "n-livemint-ai",
