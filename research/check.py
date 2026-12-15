@@ -68,7 +68,7 @@ def company(c):
             if r.ok and r.json() == []:
                 r2 = S.get(f"https://api.eu.lever.co/v0/postings/{t}?mode=json", timeout=25)
                 if r2.ok and r2.json():
-                    r = r2; out["eu"] = 1
+                    r = r2; out["leu"] = 1
             out["st"] = r.status_code
             jobs = r.json() if r.ok else []
             titles = [j["text"] for j in jobs]
@@ -108,7 +108,8 @@ def company(c):
         out["f"] = fields_of(titles)
         locs = " | ".join(out.pop("loc", []))
         out["in"] = len(re.findall(r"india|bengaluru|bangalore|hyderabad|pune|chennai|gurugram|gurgaon|noida|mumbai", locs, re.I))
-        out["eu"] = sum(1 for x in out.get("loc", []) if False)
+        out["eu"] = len(re.findall(r"germany|berlin|munich|netherlands|amsterdam|france|paris|ireland|dublin|spain|madrid|barcelona|poland|warsaw|krak|switzerland|zurich|sweden|stockholm|portugal|lisbon|italy|milan|europe|emea", locs, re.I))
+        out["uk"] = len(re.findall(r"united kingdom|\buk\b|london|manchester|edinburgh|cambridge", locs, re.I))
     except Exception as ex:
         out["err"] = f"{type(ex).__name__}: {str(ex)[:80]}"
     return out
