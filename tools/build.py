@@ -372,6 +372,12 @@ def build_posts(tab, sources, fetched, prev_items):
             it["seen"] = it["ts"] + LATE_SECS
     items = day_ranks(list(merged.values()), {i["id"]: i.get("dr") for i in prev.values()})
     for i in items:
+        if (i.get("img") or "").startswith("http://"):
+            i["img"] = "https://" + i["img"][7:]
+        s_, t_ = (i.get("s") or ""), i["t"]
+        if s_ and s_.lower().startswith(t_.lower()[:40]):
+            rest = s_[len(t_):].lstrip(" .:-–|")
+            i["s"] = rest if len(rest) > 40 else ""
         for k in ("img", "s"):
             if not i.get(k):
                 i.pop(k, None)
@@ -384,7 +390,7 @@ HYBRID_RE = re.compile(r"\bhybrid\b", re.I)
 ONSITE_RE = re.compile(r"\b(?:on-?site|in[- ]office|office[- ]based|in person)\b", re.I)
 
 
-GENDER_RE = re.compile(r"\s*[\(\[]\s*(?:all genders?|[mwfdxhk](?:\s*[/|,]\s*(?:[mwfdxhk]|div|i|nb))+)\s*[\)\]]", re.I)
+GENDER_RE = re.compile(r"\s*[\(\[]\s*(?:all genders?|(?=[^\)\]]*[/|])(?:(?:[mwfdxhko]\*?|div\.?|divers)\s*[/|,]?\s*){2,})(?:\s*,?\s*\d+\s*[–-]\s*\d+\s*%)?\s*[\)\]]", re.I)
 
 
 def norm_job(board, jid, title, company, location, url, posted=None, remote=False, salary=None, raw_type="",
@@ -393,7 +399,7 @@ def norm_job(board, jid, title, company, location, url, posted=None, remote=Fals
     or the word Remote in a list of locations, because boards often mark hybrid jobs as remote."""
     title = GENDER_RE.sub("", text(title)).strip(" -–,")[:140]
     company = text(company)[:80]
-    if not title or not company or not url:
+    if not title or not company or not url or not str(url).startswith("http"):
         return None
     pf = roles.groups_for_title(title)
     if not pf:
@@ -940,7 +946,9 @@ def board_jobtech():
             seen.add(h.get("id"))
             addr = h.get("workplace_address") or {}
             place = ", ".join(x for x in (addr.get("municipality"), addr.get("region")) if x) or "Sweden"
-            url = (h.get("application_details") or {}).get("url") or h.get("webpage_url")
+            url = (h.get("application_details") or {}).get("url") or ""
+            if not url.startswith("http"):
+                url = h.get("webpage_url")
             j = norm_job("se", str(h.get("id")), h.get("headline"), (h.get("employer") or {}).get("name"),
                          f"{place}, Sweden", url, posted=iso_ts(h.get("publication_date")),
                          remote=bool(h.get("remote_work")) if h.get("remote_work") is not None else False,
@@ -962,7 +970,9 @@ def board_hasjob():
         t, link = text(e.get("title")), e.get("link")
         summ = text(e.get("summary") or "")
         m = re.match(r"^(.*?)\s+at\s+(.*)$", t)
-        title, company = (m.group(1), m.group(2)) if m else (t, (e.get("author") or "Startup"))
+        title, company = (m.group(1), m.group(2)) if m else (t, (e.get("author") or ""))
+        if not company.strip():
+            continue
         loc = text(e.get("location") or "") or (re.search(r"\b(Bangalore|Bengaluru|Mumbai|Pune|Delhi|Gurgaon|Hyderabad|Chennai|Noida|Remote)\b", summ, re.I) or [None])[0] or "India"
         j = norm_job("hj", hid(link), title, company, f"{loc}, India" if "india" not in loc.lower() else loc, link,
                      posted=when(e), remote=bool(re.search(r"remote", f"{t} {loc}", re.I)))
@@ -986,7 +996,8 @@ def board_hn():
         company = parts[0][:60].strip("* ")
         if re.search(r"no longer|closed|filled", first, re.I) or parts[0].startswith("*"):
             continue
-        role = next((p for p in parts[1:] if roles.groups_for_title(p)), None)
+        role = next((p for p in parts[1:] if roles.groups_for_title(p) and len(p) <= 90
+                     and not re.match(r"^\s*[$€£₹\d]", p) and not re.search(r"\bwe('| a)re\b|\bhiring\b", p, re.I)), None)
         if not role:
             continue
         place = " ".join(p for p in parts[1:] if p != role)
@@ -1221,7 +1232,7 @@ BOARDS = {
 }
 COMPANY_HOURS = 3
 # Bump when the rules that turn a posting into a job change, so every board is read again at once.
-JOB_RULES = 3
+JOB_RULES = 4
 WORKDAY_PER_RUN = 16
 ATS = {"greenhouse": board_greenhouse, "lever": board_lever, "ashby": board_ashby, "smartrecruiters": board_smartrecruiters,
        "workday": board_workday}
