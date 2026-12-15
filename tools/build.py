@@ -268,6 +268,8 @@ def posts_from(src, tab, entries):
     entries = sorted(entries, key=lambda e: -(when(e) or 0))
     for e in entries[:src.get("max", 40)]:
         link, title = e.get("link"), text(e.get("title"))
+        if src.get("gnews") and title:
+            title = re.sub(r"\s+[-–|]\s+[^-–|]{2,60}$", "", title)
         if not link or not title:
             continue
         raw = text(e.get("summary") or "")
@@ -562,7 +564,7 @@ def board_workday(token, name):
                 out.append(j)
         if len(rows) < 20:
             break
-        time.sleep(0.5)
+        time.sleep(1.5)
     return out
 
 
@@ -846,6 +848,7 @@ BOARDS = {
 COMPANY_HOURS = 3
 # Bump when the rules that turn a posting into a job change, so every board is read again at once.
 JOB_RULES = 2
+WORKDAY_PER_RUN = 8
 ATS = {"greenhouse": board_greenhouse, "lever": board_lever, "ashby": board_ashby, "smartrecruiters": board_smartrecruiters,
        "workday": board_workday}
 
@@ -856,11 +859,17 @@ def build_jobs(state, sources):
     companies = load(os.path.join(HERE, "companies.json"), [])
     live_ids = {s["id"] for s in sources if s["tab"] == "jobs"}
     tasks = {}
+    workday = []
     for c in companies:
         key = f"co:{c['ats']}:{c['token']}"
         st = boards.get(key) or {}
         if NOW - st.get("at", 0) >= COMPANY_HOURS * 3600 - 300 or st.get("v") != JOB_RULES:
-            tasks[key] = (lambda c=c: ATS[c["ats"]](c["token"], c.get("name")))
+            if c["ats"] == "workday":
+                workday.append((st.get("at", 0), key, c))
+            else:
+                tasks[key] = (lambda c=c: ATS[c["ats"]](c["token"], c.get("name")))
+    # Workday answers 429 when its sites are read side by side, so read the most overdue few, in turn.
+    workday = sorted(workday, key=lambda t: t[0])[:WORKDAY_PER_RUN]
     for sid, (hours, fn) in BOARDS.items():
         if sid not in live_ids:
             continue
@@ -868,7 +877,18 @@ def build_jobs(state, sources):
         if NOW - st.get("at", 0) >= hours * 3600 - 300 or st.get("v") != JOB_RULES:
             tasks[sid] = fn
     results = {}
+
+    def read_workday():
+        for i, (_, key, c) in enumerate(workday):
+            if i:
+                time.sleep(2)
+            try:
+                results[key] = (board_workday(c["token"], c.get("name")), None)
+            except Exception as ex:
+                results[key] = (None, f"{type(ex).__name__}: {str(ex)[:120]}")
+
     with cf.ThreadPoolExecutor(10) as pool:
+        wd = pool.submit(read_workday)
         futs = {pool.submit(fn): key for key, fn in tasks.items()}
         for f in cf.as_completed(futs):
             key = futs[f]
@@ -876,6 +896,7 @@ def build_jobs(state, sources):
                 results[key] = (f.result(), None)
             except Exception as ex:
                 results[key] = (None, f"{type(ex).__name__}: {str(ex)[:120]}")
+        wd.result()
     for key, (jobs, err) in results.items():
         st = boards.setdefault(key, {})
         st["err"] = err

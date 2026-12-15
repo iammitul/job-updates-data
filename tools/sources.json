@@ -4169,12 +4169,14 @@
   "group": "Search and SEO",
   "home": "https://searchengineland.com/",
   "desc": "SEO, PPC and AI search news",
-  "url": "https://searchengineland.com/feed",
+  "url": "https://news.google.com/rss/search?q=site:searchengineland.com+when:7d&hl=en-US&gl=US&ceid=US:en",
   "pf": [
    "marketing"
   ],
   "rg": [],
-  "on": true
+  "on": true,
+  "gnews": true,
+  "nosummary": true
  },
  {
   "id": "n-gsearchstatus",
@@ -4214,21 +4216,6 @@
   "home": "https://blog.hubspot.com/sales",
   "desc": "Selling, prospecting and sales teams",
   "url": "https://blog.hubspot.com/sales/rss.xml",
-  "pf": [
-   "sales"
-  ],
-  "topic": "none",
-  "rg": [],
-  "on": true
- },
- {
-  "id": "n-gong",
-  "name": "Gong Labs",
-  "tab": "news",
-  "group": "Sales and GTM",
-  "home": "https://www.gong.io/blog/",
-  "desc": "What works on sales calls, from data",
-  "url": "https://www.gong.io/blog/feed/",
   "pf": [
    "sales"
   ],
@@ -4313,21 +4300,6 @@
   "on": true
  },
  {
-  "id": "t-apollo",
-  "name": "Apollo.io",
-  "tab": "tools",
-  "group": "Prospecting",
-  "home": "https://www.apollo.io/blog",
-  "desc": "Apollo product updates",
-  "url": "https://www.apollo.io/blog/rss.xml",
-  "pf": [
-   "sales"
-  ],
-  "filter": "product",
-  "on": false,
-  "rg": []
- },
- {
   "id": "l-hubspot-sales",
   "name": "HubSpot Sales Blog guides",
   "tab": "learn",
@@ -4366,13 +4338,15 @@
   "group": "Robotics news",
   "home": "https://www.therobotreport.com/",
   "desc": "Robotics industry news",
-  "url": "https://www.therobotreport.com/feed/",
+  "url": "https://news.google.com/rss/search?q=site:therobotreport.com+when:7d&hl=en-US&gl=US&ceid=US:en",
   "pf": [
    "robotics"
   ],
   "topic": "none",
   "rg": [],
-  "on": true
+  "on": true,
+  "gnews": true,
+  "nosummary": true
  },
  {
   "id": "n-ieee-robotics",
@@ -4416,7 +4390,7 @@
    "robotics"
   ],
   "topic": "none",
-  "on": false,
+  "on": true,
   "rg": []
  },
  {
@@ -4554,22 +4528,6 @@
   "home": "https://www.theconstruct.ai/blog/",
   "desc": "ROS courses and tutorials",
   "url": "https://www.theconstruct.ai/feed/",
-  "pf": [
-   "robotics"
-  ],
-  "topic": "none",
-  "learn": "all",
-  "rg": [],
-  "on": true
- },
- {
-  "id": "l-roboticsbackend",
-  "name": "Robotics Back-End",
-  "tab": "learn",
-  "group": "Tutorials",
-  "home": "https://roboticsbackend.com/",
-  "desc": "ROS 2 tutorials for beginners",
-  "url": "https://roboticsbackend.com/feed/",
   "pf": [
    "robotics"
   ],

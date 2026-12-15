@@ -775,11 +775,6 @@
 "token": "nuro"
 },
 {
-"name": "Skydio",
-"ats": "greenhouse",
-"token": "skydio"
-},
-{
 "name": "Zipline",
 "ats": "greenhouse",
 "token": "flyzipline"
@@ -788,26 +783,6 @@
 "name": "Agility Robotics",
 "ats": "greenhouse",
 "token": "agilityrobotics"
-},
-{
-"name": "Applied Intuition",
-"ats": "greenhouse",
-"token": "appliedintuition"
-},
-{
-"name": "Aurora",
-"ats": "greenhouse",
-"token": "aurorainnovation"
-},
-{
-"name": "Gecko Robotics",
-"ats": "greenhouse",
-"token": "geckorobotics"
-},
-{
-"name": "Boston Dynamics",
-"ats": "greenhouse",
-"token": "bostondynamics"
 },
 {
 "name": "Apptronik",
@@ -820,24 +795,9 @@
 "token": "figureai"
 },
 {
-"name": "Sanctuary AI",
-"ats": "greenhouse",
-"token": "sanctuaryai"
-},
-{
-"name": "Serve Robotics",
-"ats": "greenhouse",
-"token": "serverobotics"
-},
-{
 "name": "Path Robotics",
 "ats": "greenhouse",
 "token": "pathrobotics"
-},
-{
-"name": "Machina Labs",
-"ats": "greenhouse",
-"token": "machinalabs"
 },
 {
 "name": "Locus Robotics",
@@ -850,11 +810,6 @@
 "token": "saronic"
 },
 {
-"name": "Shield AI",
-"ats": "lever",
-"token": "shieldai"
-},
-{
 "name": "Physical Intelligence",
 "ats": "ashby",
 "token": "physicalintelligence"
@@ -863,11 +818,6 @@
 "name": "1X",
 "ats": "ashby",
 "token": "1x"
-},
-{
-"name": "Skild AI",
-"ats": "ashby",
-"token": "skild-ai"
 },
 {
 "name": "Bedrock Robotics",
@@ -890,88 +840,13 @@
 "token": "formic"
 },
 {
-"name": "Carbon Robotics",
-"ats": "greenhouse",
-"token": "carbonrobotics"
-},
-{
-"name": "Kodiak Robotics",
-"ats": "lever",
-"token": "kodiak"
-},
-{
-"name": "Collaborative Robotics",
-"ats": "ashby",
-"token": "collaborative-robotics"
-},
-{
 "name": "The Bot Company",
 "ats": "ashby",
 "token": "thebotcompany"
 },
 {
-"name": "GreyOrange",
-"ats": "lever",
-"token": "greyorange"
-},
-{
-"name": "Ati Motors",
-"ats": "lever",
-"token": "atimotors"
-},
-{
-"name": "Addverb",
-"ats": "lever",
-"token": "addverb"
-},
-{
-"name": "Unitree",
-"ats": "lever",
-"token": "unitree"
-},
-{
-"name": "Pudu Robotics",
-"ats": "lever",
-"token": "pudurobotics"
-},
-{
-"name": "Exotec",
-"ats": "lever",
-"token": "exotec"
-},
-{
-"name": "NEURA Robotics",
-"ats": "greenhouse",
-"token": "neurarobotics"
-},
-{
-"name": "Agile Robots",
-"ats": "smartrecruiters",
-"token": "AgileRobotsSE"
-},
-{
-"name": "Starship Technologies",
-"ats": "greenhouse",
-"token": "starshiptechnologies"
-},
-{
 "name": "Wing",
 "ats": "greenhouse",
 "token": "wing"
-},
-{
-"name": "Verity",
-"ats": "lever",
-"token": "verity"
-},
-{
-"name": "Ocado Technology",
-"ats": "smartrecruiters",
-"token": "Ocado"
-},
-{
-"name": "Ather Energy",
-"ats": "lever",
-"token": "atherenergy"
 }
 ]

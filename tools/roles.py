@@ -74,7 +74,7 @@ TITLE = {
                 r"self-driving|perception engineer|motion planning|path planning|controls? engineer|control systems|"
                 r"mechatronics?|slam|sensor fusion|manipulation|teleoperation|ros\b|ros 2|ros2|"
                 r"drones?|uav|uas|unmanned|flight (?:software|controls?)|avionics|"
-                r"automation engineer|industrial automation|plc|scada|factory automation|"
+                r"(?:industrial|factory|plc|robotic|manufacturing|warehouse) automation|plc|scada|"
                 r"embedded (?:systems|hardware)|hardware engineer|electromechanical|actuator\w*|"
                 r"lidar|computer vision engineer|simulation engineer|digital twin|ev powertrain|battery systems)\b",
     "hr": r"\b(?:recruit\w*|talent acquisition|talent partner|sourcer|sourcing specialist|hr|h\.r\.|human resources|"
