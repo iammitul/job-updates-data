@@ -5684,7 +5684,7 @@
   "group": "US news",
   "home": "https://www.cpajournal.com/",
   "desc": "Peer-reviewed technical articles on US GAAP, tax law, audit",
-  "url": "https://www.cpajournal.com/feed/",
+  "url": "https://news.google.com/rss/search?q=site:cpajournal.com+when:14d&hl=en-US&gl=US&ceid=US:en",
   "pf": [
    "finance"
   ],
@@ -5692,7 +5692,9 @@
    "us"
   ],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "gnews": true,
+  "nosummary": true
  },
  {
   "id": "n-us-sec-press-releases",
