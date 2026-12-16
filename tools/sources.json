@@ -1960,7 +1960,7 @@
  {
   "id": "t-anthropic",
   "name": "Anthropic",
-  "tab": "tools",
+  "tab": "news",
   "group": "AI labs",
   "home": "https://www.anthropic.com/news",
   "desc": "Claude launches",
@@ -1970,8 +1970,7 @@
    "dev"
   ],
   "rg": [],
-  "on": true,
-  "filter": "product"
+  "on": true
  },
  {
   "id": "t-googleai",
@@ -2976,8 +2975,8 @@
  {
   "id": "t-youtube",
   "name": "YouTube Official Blog",
-  "tab": "tools",
-  "group": "Social platforms",
+  "tab": "news",
+  "group": "Platforms",
   "home": "https://blog.youtube",
   "desc": "YouTube features for creators",
   "url": "https://blog.youtube/rss/",
@@ -2985,14 +2984,13 @@
    "marketing"
   ],
   "rg": [],
-  "on": true,
-  "filter": "product"
+  "on": true
  },
  {
   "id": "t-meta",
   "name": "Meta Newsroom",
-  "tab": "tools",
-  "group": "Social platforms",
+  "tab": "news",
+  "group": "Platforms",
   "home": "https://about.fb.com/news/",
   "desc": "Facebook, Instagram and WhatsApp launches",
   "url": "https://about.fb.com/feed/",
@@ -3000,8 +2998,7 @@
    "marketing"
   ],
   "rg": [],
-  "on": true,
-  "filter": "product"
+  "on": true
  },
  {
   "id": "t-semrush",
@@ -3145,26 +3142,10 @@
   "filter": "product"
  },
  {
-  "id": "t-bersin",
-  "name": "Josh Bersin",
-  "tab": "tools",
-  "group": "HR technology",
-  "home": "https://joshbersin.com",
-  "desc": "New HR tech and AI tools",
-  "url": "https://joshbersin.com/feed/",
-  "pf": [
-   "hr"
-  ],
-  "rg": [],
-  "on": true,
-  "topic": "none",
-  "filter": "product"
- },
- {
   "id": "t-hrgrapevine-tech",
   "name": "HR Grapevine HR Tech",
-  "tab": "tools",
-  "group": "HR technology",
+  "tab": "news",
+  "group": "HR news",
   "home": "https://www.hrgrapevine.com",
   "desc": "HR software in practice",
   "url": "https://www.hrgrapevine.com/rss",
@@ -3911,24 +3892,6 @@
   "free": true
  },
  {
-  "id": "l-rachana",
-  "name": "CA Rachana Ranade",
-  "tab": "learn",
-  "group": "Finance learning",
-  "home": "https://www.youtube.com/@CARachanaRanade",
-  "desc": "Finance and markets, simply",
-  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCe3qdG0A_gr-sEdat5y2twQ",
-  "pf": [
-   "finance"
-  ],
-  "rg": [
-   "in"
-  ],
-  "on": true,
-  "topic": "none",
-  "free": true
- },
- {
   "id": "l-aihr",
   "name": "AIHR",
   "tab": "learn",
@@ -4261,15 +4224,14 @@
  {
   "id": "t-salesforce",
   "name": "Salesforce News",
-  "tab": "tools",
-  "group": "CRM",
+  "tab": "news",
+  "group": "Sales and GTM",
   "home": "https://www.salesforce.com/news/",
   "desc": "Salesforce product launches",
   "url": "https://www.salesforce.com/news/feed/",
   "pf": [
    "sales"
   ],
-  "filter": "product",
   "rg": [],
   "on": true
  },
@@ -4513,8 +4475,8 @@
  {
   "id": "t-palo-alto-unit-42-threat-res",
   "name": "Palo Alto Unit 42 Threat Research",
-  "tab": "tools",
-  "group": "Product updates",
+  "tab": "news",
+  "group": "Research",
   "home": "https://unit42.paloaltonetworks.com/",
   "desc": "Technical threat intelligence, IOCs, malware analysis, agentic AI",
   "url": "https://unit42.paloaltonetworks.com/feed/",
@@ -4523,8 +4485,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "changelog": true
+  "topic": "none"
  },
  {
   "id": "l-professor-messer-youtube",
@@ -4660,7 +4621,7 @@
   "id": "n-t3n",
   "name": "t3n",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://t3n.de",
   "desc": "German digital industry trade press (German) covering software, AI",
   "url": "https://t3n.de/rss.xml",
@@ -4672,7 +4633,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "de"
  },
  {
   "id": "t-penpot-releases",
@@ -4726,8 +4688,8 @@
  {
   "id": "l-salesforce-ben",
   "name": "Salesforce Ben",
-  "tab": "learn",
-  "group": "Certifications",
+  "tab": "news",
+  "group": "Sales and GTM",
   "home": "https://www.salesforceben.com",
   "desc": "Salesforce certification pathways, exam updates (Admin II, Agentforce",
   "url": "https://www.salesforceben.com/feed/",
@@ -4803,7 +4765,8 @@
   ],
   "on": false,
   "topic": "none",
-  "changelog": true
+  "changelog": true,
+  "lang": "nl"
  },
  {
   "id": "t-ardupilot-firmware-releases",
@@ -4889,7 +4852,7 @@
   "id": "n-ncsc-nl-nieuwsberichten",
   "name": "NCSC-NL Nieuwsberichten",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.ncsc.nl/",
   "desc": "Official Dutch National Cyber Security Centre threat news, urgent",
   "url": "https://feeds.ncsc.nl/nieuws.rss",
@@ -4900,7 +4863,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "nl"
  },
  {
   "id": "n-itpro",
@@ -4923,7 +4887,7 @@
   "id": "n-heise-online-news",
   "name": "heise online News",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.heise.de",
   "desc": "Leading German-language IT journalism covering cloud, databases, AI",
   "url": "https://www.heise.de/rss/heise-atom.xml",
@@ -4935,13 +4899,14 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "de"
  },
  {
   "id": "n-parlons-rh",
   "name": "Parlons RH",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.parlonsrh.com/",
   "desc": "French HR media covering AI in HR, pay transparency, skills-based",
   "url": "https://www.parlonsrh.com/feed/",
@@ -4952,7 +4917,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "fr"
  },
  {
   "id": "n-ars-technica-security",
@@ -4973,7 +4939,7 @@
   "id": "n-it-connect-s-curit",
   "name": "IT-Connect Sécurité",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.it-connect.fr/actualites/actu-securite/",
   "desc": "French cybersecurity news, Patch Tuesday analyses, zero-day alerts",
   "url": "https://www.it-connect.fr/actualites/actu-securite/feed/",
@@ -4984,7 +4950,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "fr"
  },
  {
   "id": "t-seclists-oss-security",
@@ -5112,7 +5079,7 @@
   "id": "n-wirtualnemedia-pl",
   "name": "Wirtualnemedia.pl",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.wirtualnemedia.pl/",
   "desc": "Polish media, advertising agencies, digital marketing, ad spend",
   "url": "https://www.wirtualnemedia.pl/rss/aktualnosci",
@@ -5122,7 +5089,8 @@
   "rg": [
    "eu"
   ],
-  "on": true
+  "on": true,
+  "lang": "pl"
  },
  {
   "id": "n-european-central-bank-ecb-pr",
@@ -5145,7 +5113,7 @@
   "id": "n-breakit",
   "name": "Breakit",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.breakit.se/",
   "desc": "Swedish AI startups, Stockholm tech hiring/poaching, Lovable and",
   "url": "https://www.breakit.se/feed/artiklar",
@@ -5160,7 +5128,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "sv"
  },
  {
   "id": "l-real-python-ai-ml-data-filte",
@@ -5213,7 +5182,7 @@
   "id": "n-just-geek-it",
   "name": "Just Geek IT",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://geek.justjoin.it",
   "desc": "Polish IT career guides, streaming/database engineering (Kafka",
   "url": "https://geek.justjoin.it/feed/",
@@ -5223,7 +5192,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "pl"
  },
  {
   "id": "l-eevblog-youtube",
@@ -5309,8 +5279,8 @@
  {
   "id": "t-oracle-press-releases-fusion",
   "name": "Oracle Press Releases (Fusion Cloud ERP & NetSuite)",
-  "tab": "tools",
-  "group": "Releases",
+  "tab": "news",
+  "group": "Newsrooms",
   "home": "https://www.oracle.com/news/",
   "desc": "Official launches across Oracle Fusion Cloud ERP/EPM, NetSuite",
   "url": "https://www.oracle.com/corporate/press/rss/rss-pr.xml",
@@ -5446,26 +5416,10 @@
   "topic": "none"
  },
  {
-  "id": "n-hm-revenue-customs-hmrc-acti",
-  "name": "HM Revenue & Customs (HMRC) Activity",
-  "tab": "news",
-  "group": "UK news",
-  "home": "https://www.gov.uk/government/organisations/hm-revenue-customs",
-  "desc": "Official UK tax manuals (Capital Gains, COTAX, International)",
-  "url": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom",
-  "pf": [
-   "finance"
-  ],
-  "rg": [
-   "uk"
-  ],
-  "on": true
- },
- {
   "id": "n-ipsoa-quotidiano-area-fisco",
   "name": "IPSOA Quotidiano - Area Fisco",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.ipsoa.it/",
   "desc": "Italian fiscal decrees, IVA/VAT Testo Unico updates, flat-tax regime",
   "url": "https://www.ipsoa.it/RSS-Feeds/Fisco.aspx",
@@ -5476,7 +5430,8 @@
    "eu"
   ],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "lang": "it"
  },
  {
   "id": "n-startupticker-ch",
@@ -5501,7 +5456,7 @@
   "id": "n-pplware",
   "name": "Pplware",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://pplware.sapo.pt/",
   "desc": "Portuguese tech and AI news, European AI data center energy in",
   "url": "https://pplware.sapo.pt/feed/",
@@ -5514,13 +5469,14 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "pt"
  },
  {
   "id": "t-cisco-talos-intelligence",
   "name": "Cisco Talos Intelligence",
-  "tab": "tools",
-  "group": "Product updates",
+  "tab": "news",
+  "group": "Research",
   "home": "https://blog.talosintelligence.com/",
   "desc": "Malware analysis, Snort detection rule updates, Patch Tuesday",
   "url": "https://blog.talosintelligence.com/rss/",
@@ -5529,8 +5485,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "changelog": true
+  "topic": "none"
  },
  {
   "id": "l-realpars-youtube",
@@ -5568,7 +5523,7 @@
   "id": "n-page-online",
   "name": "PAGE online",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://page-online.de",
   "desc": "German design trade magazine (German) covering human-centered design",
   "url": "https://page-online.de/feed/",
@@ -5578,13 +5533,14 @@
   "rg": [
    "eu"
   ],
-  "on": true
+  "on": true,
+  "lang": "de"
  },
  {
   "id": "n-page-online-kreation",
   "name": "PAGE Online - Kreation",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://page-online.de/kreation/",
   "desc": "German design trade coverage filtered to digital product, UX/UI",
   "url": "https://page-online.de/kreation/feed",
@@ -5594,7 +5550,8 @@
   "rg": [
    "eu"
   ],
-  "on": true
+  "on": true,
+  "lang": "de"
  },
  {
   "id": "l-malewicz",
@@ -5717,7 +5674,7 @@
   "id": "n-haufe-controlling",
   "name": "Haufe Controlling",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.haufe.de/controlling",
   "desc": "German FP&A, management accounting, budgeting, KPI design, ESG",
   "url": "https://www.haufe.de/xml/rss_129134.xml",
@@ -5728,7 +5685,8 @@
    "eu"
   ],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "lang": "de"
  },
  {
   "id": "l-sirc-of-icai-cpe-tax-audit-s",
@@ -5763,7 +5721,7 @@
   "rg": [
    "us"
   ],
-  "on": true,
+  "on": false,
   "topic": "none",
   "learn": "all",
   "free": true
@@ -5821,8 +5779,8 @@
  {
   "id": "t-check-point-research",
   "name": "Check Point Research",
-  "tab": "tools",
-  "group": "Product updates",
+  "tab": "news",
+  "group": "Research",
   "home": "https://research.checkpoint.com/",
   "desc": "Original malware reverse engineering, zero-day vulnerability",
   "url": "https://research.checkpoint.com/feed/",
@@ -5831,8 +5789,7 @@
   ],
   "rg": [],
   "on": true,
-  "topic": "none",
-  "changelog": true
+  "topic": "none"
  },
  {
   "id": "n-computer-weekly-2",
@@ -6065,7 +6022,7 @@
   "id": "n-agenda-digitale",
   "name": "Agenda Digitale",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.agendadigitale.eu/",
   "desc": "Italian enterprise AI, EU AI Act implementation in Italy",
   "url": "https://www.agendadigitale.eu/feed/",
@@ -6075,7 +6032,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "it"
  },
  {
   "id": "n-medianama",
@@ -6259,7 +6217,7 @@
   "id": "n-personalwirtschaft",
   "name": "Personalwirtschaft",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.personalwirtschaft.de/",
   "desc": "German HR management news covering Arbeitsrecht, Comp & Ben, works",
   "url": "https://www.personalwirtschaft.de/feed/",
@@ -6270,13 +6228,14 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "de"
  },
  {
   "id": "n-hrstandard-pl",
   "name": "HRstandard.pl",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://hrstandard.pl/",
   "desc": "Polish HR and talent market news covering Polish Labour Code updates",
   "url": "https://hrstandard.pl/feed/",
@@ -6287,7 +6246,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "pl"
  },
  {
   "id": "n-hr-headquarters-hrhq",
@@ -6406,7 +6366,7 @@
   "id": "n-heise-security",
   "name": "heise Security",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.heise.de/security/",
   "desc": "German-language cybersecurity news covering DACH breaches, critical",
   "url": "https://www.heise.de/security/news/news-atom.xml",
@@ -6417,13 +6377,14 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "de"
  },
  {
   "id": "n-cyber-security-360",
   "name": "Cyber Security 360",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.cybersecurity360.it/",
   "desc": "Italian cybersecurity journalism covering ACN bulletins, NIS2",
   "url": "https://www.cybersecurity360.it/feed/",
@@ -6434,13 +6395,14 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "it"
  },
  {
   "id": "n-sekurak",
   "name": "Sekurak",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://sekurak.pl/",
   "desc": "Polish offensive and defensive security news, vulnerability",
   "url": "https://sekurak.pl/feed/",
@@ -6452,13 +6414,14 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "pl"
  },
  {
   "id": "n-cert-se-news",
   "name": "CERT-SE News",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.cert.se/",
   "desc": "Official Swedish national CSIRT security news, weekly NCSC-SE threat",
   "url": "https://www.cert.se/feed.rss",
@@ -6469,7 +6432,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "sv"
  },
  {
   "id": "t-aws-security-blog",
@@ -6572,8 +6536,8 @@
  {
   "id": "l-cloud-security-alliance-csa-",
   "name": "Cloud Security Alliance (CSA) Blog",
-  "tab": "learn",
-  "group": "Courses and guides",
+  "tab": "news",
+  "group": "Industry news",
   "home": "https://cloudsecurityalliance.org/blog/",
   "desc": "Official CSA cloud & AI governance frameworks, STAR for AI Level 2",
   "url": "https://cloudsecurityalliance.org/feed/",
@@ -6712,7 +6676,7 @@
   "id": "n-heise-ix-germany",
   "name": "heise iX (Germany)",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.heise.de/ix/",
   "desc": "German-language professional enterprise IT, Linux administration",
   "url": "https://www.heise.de/ix/rss/news-atom.xml",
@@ -6722,13 +6686,14 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "de"
  },
  {
   "id": "n-inside-it-switzerland",
   "name": "Inside IT (Switzerland)",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.inside-it.ch",
   "desc": "Swiss enterprise IT, cloud providers, FINMA regulatory warnings",
   "url": "https://www.inside-it.ch/rss.xml",
@@ -6739,7 +6704,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "de"
  },
  {
   "id": "n-muycomputer-spain",
@@ -7022,7 +6988,7 @@
   "id": "n-heise-developer",
   "name": "heise developer",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.heise.de/developer/",
   "desc": "",
   "url": "https://www.heise.de/developer/rss/news-atom.xml",
@@ -7033,7 +6999,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "de"
  },
  {
   "id": "n-punto-informatico",
@@ -7150,7 +7117,7 @@
   "id": "n-design-tagebuch",
   "name": "Design Tagebuch",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.designtagebuch.de",
   "desc": "German design critique journal (German) analyzing corporate and brand",
   "url": "https://www.designtagebuch.de/feed/",
@@ -7160,7 +7127,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "de"
  },
  {
   "id": "n-emerce",
@@ -7217,7 +7185,7 @@
   "id": "n-seo-s-dwest",
   "name": "SEO Südwest",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.seo-suedwest.de/",
   "desc": "German-language SEO, Google Search, Search Console, analytics and",
   "url": "https://www.seo-suedwest.de/?format=feed&type=rss",
@@ -7228,13 +7196,14 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "de"
  },
  {
   "id": "n-abondance",
   "name": "Abondance",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.abondance.com/",
   "desc": "French-language SEO, Google Search, Search Console, AI search and",
   "url": "https://www.abondance.com/feed",
@@ -7245,13 +7214,14 @@
    "eu"
   ],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "lang": "fr"
  },
  {
   "id": "n-puromarketing",
   "name": "PuroMarketing",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.puromarketing.com/",
   "desc": "Spanish-language marketing, advertising, digital, social, brands and",
   "url": "https://www.puromarketing.com/feed/rss2.xml",
@@ -7261,7 +7231,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "es"
  },
  {
   "id": "l-analytics-mania-on-youtube",
@@ -7452,7 +7423,7 @@
   "id": "n-onlinemarketing-de",
   "name": "OnlineMarketing.de",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://onlinemarketing.de/",
   "desc": "German digital marketing, SEO, SEA, social commerce",
   "url": "https://onlinemarketing.de/feed",
@@ -7463,13 +7434,14 @@
    "eu"
   ],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "lang": "de"
  },
  {
   "id": "n-marketingfacts",
   "name": "Marketingfacts",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.marketingfacts.nl/",
   "desc": "Dutch digital marketing, AI marketing tools, social media",
   "url": "https://www.marketingfacts.nl/feed/",
@@ -7480,13 +7452,14 @@
    "eu"
   ],
   "on": true,
-  "topic": "none"
+  "topic": "none",
+  "lang": "nl"
  },
  {
   "id": "n-persoenlich-com",
   "name": "Persoenlich.com",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.persoenlich.com/",
   "desc": "Swiss advertising, marketing, communications industry news, agency",
   "url": "http://www.persoenlich.com/rss/news.xml",
@@ -7496,7 +7469,8 @@
   "rg": [
    "eu"
   ],
-  "on": true
+  "on": true,
+  "lang": "de"
  },
  {
   "id": "n-exchangewire",
@@ -7661,23 +7635,6 @@
   "topic": "none"
  },
  {
-  "id": "n-banco-de-espana-noticias",
-  "name": "Banco de Espana - Noticias",
-  "tab": "news",
-  "group": "Europe news",
-  "home": "https://www.bde.es/",
-  "desc": "Spanish banking supervision, ECB capital requirements, balance of",
-  "url": "https://www.bde.es/bde/es/utiles/Canal_RSS/noticias/",
-  "pf": [
-   "finance"
-  ],
-  "rg": [
-   "eu"
-  ],
-  "on": false,
-  "topic": "none"
- },
- {
   "id": "n-et-cfo-etcfo-com",
   "name": "ET CFO (ETCFO.com)",
   "tab": "news",
@@ -7775,8 +7732,8 @@
  {
   "id": "l-cipd-official-youtube",
   "name": "CIPD Official on YouTube",
-  "tab": "learn",
-  "group": "YouTube",
+  "tab": "news",
+  "group": "HR news",
   "home": "https://www.youtube.com/channel/UCEyTdguP_af2lt-O33qEt0g",
   "desc": "Official CIPD HR/L&D podcast episodes, UK & Ireland Employment Rights",
   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEyTdguP_af2lt-O33qEt0g",
@@ -7787,8 +7744,7 @@
    "uk"
   ],
   "on": true,
-  "topic": "none",
-  "learn": "all"
+  "topic": "none"
  },
  {
   "id": "l-atd-association-for-talent-d",
@@ -7822,7 +7778,8 @@
   ],
   "on": false,
   "topic": "none",
-  "changelog": true
+  "changelog": true,
+  "lang": "pt"
  },
  {
   "id": "t-defectdojo-releases",
@@ -7981,23 +7938,6 @@
   "topic": "none"
  },
  {
-  "id": "n-european-banking-authority-e-2",
-  "name": "European Banking Authority (EBA)",
-  "tab": "news",
-  "group": "Europe news",
-  "home": "https://www.eba.europa.eu/",
-  "desc": "EU banking prudential guidelines, CRR/Basel reporting, DORA",
-  "url": "https://eba.europa.eu/rss.xml",
-  "pf": [
-   "finance"
-  ],
-  "rg": [
-   "eu"
-  ],
-  "on": false,
-  "topic": "none"
- },
- {
   "id": "t-milvus-releases-2",
   "name": "Milvus Releases",
   "tab": "tools",
@@ -8049,7 +7989,7 @@
   "id": "n-eco-economia-online-portugal",
   "name": "ECO - Economia Online (Portugal Labour Filter)",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://eco.sapo.pt/",
   "desc": "Portuguese business and economic news filtered strictly for labour",
   "url": "https://eco.sapo.pt/feed/",
@@ -8063,7 +8003,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "pt"
  },
  {
   "id": "n-cybersecurity-dive",
@@ -8086,7 +8027,7 @@
   "id": "n-incibe-cert-empresas-blog",
   "name": "INCIBE-CERT Empresas Blog",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.incibe.es/empresas/blog",
   "desc": "Official Spanish National Cybersecurity Institute enterprise security",
   "url": "https://www.incibe.es/empresas/blog/feed",
@@ -8097,7 +8038,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "es"
  },
  {
   "id": "t-zero-day-initiative-zdi-publ",
@@ -8292,7 +8234,7 @@
   "id": "n-seokratie",
   "name": "Seokratie",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.seokratie.de/",
   "desc": "German-language SEO, Google algorithm analysis, content optimization",
   "url": "https://www.seokratie.de/feed/",
@@ -8303,7 +8245,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "de"
  },
  {
   "id": "n-the-wordstream-blog",
@@ -8336,23 +8279,6 @@
   "rg": [],
   "on": true,
   "changelog": true
- },
- {
-  "id": "n-narodowy-bank-polski-nbp-tab",
-  "name": "Narodowy Bank Polski (NBP) - Table A FX Reference Rates",
-  "tab": "news",
-  "group": "Europe news",
-  "home": "https://nbp.pl/",
-  "desc": "Daily official NBP average foreign exchange rates (Table A) mandated",
-  "url": "https://rss.nbp.pl/kursy/TabelaA.xml",
-  "pf": [
-   "finance"
-  ],
-  "rg": [
-   "eu"
-  ],
-  "on": false,
-  "topic": "none"
  },
  {
   "id": "l-analystprep-cfa-frm-exam-pre",
@@ -8421,8 +8347,8 @@
  {
   "id": "l-ai-explained-youtube",
   "name": "AI Explained on YouTube",
-  "tab": "learn",
-  "group": "YouTube",
+  "tab": "news",
+  "group": "Industry news",
   "home": "https://www.youtube.com/channel/UCNJ1Ymd5yFuUPtn21xtRbbw",
   "desc": "Rigorous empirical evaluations, benchmark critiques, and frontier",
   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -8432,7 +8358,6 @@
   "rg": [],
   "on": true,
   "topic": "none",
-  "learn": "all",
   "free": true
  },
  {
@@ -8498,22 +8423,6 @@
    "robotics"
   ],
   "rg": [],
-  "on": false
- },
- {
-  "id": "n-easa-newsroom",
-  "name": "EASA Newsroom",
-  "tab": "news",
-  "group": "Europe news",
-  "home": "https://www.easa.europa.eu/en/newsroom-and-events/news",
-  "desc": "Official European Union Aviation Safety Agency regulatory updates on",
-  "url": "https://www.easa.europa.eu/en/newsroom-and-events/news/feed.xml",
-  "pf": [
-   "robotics"
-  ],
-  "rg": [
-   "eu"
-  ],
   "on": false
  },
  {
@@ -8643,7 +8552,7 @@
   "id": "n-haufe-finance",
   "name": "Haufe Finance",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.haufe.de/finance",
   "desc": "German accounting (HGB/IFRS), corporate finance, treasury",
   "url": "https://www.haufe.de/xml/rss_129146.xml",
@@ -8654,24 +8563,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
- },
- {
-  "id": "n-skatteverket-swedish-tax-age",
-  "name": "Skatteverket (Swedish Tax Agency)",
-  "tab": "news",
-  "group": "Europe news",
-  "home": "https://www.skatteverket.se/",
-  "desc": "Official Swedish tax authority rules on interest deductions, employer",
-  "url": "https://www.skatteverket.se//4.dfe345a107ebcc9baf800017640/12.dfe345a107ebcc9baf800017646.portlet?state=rss&sv.contenttype=text/xml;charset=UTF-8",
-  "pf": [
-   "finance"
-  ],
-  "rg": [
-   "eu"
-  ],
-  "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "de"
  },
  {
   "id": "t-mlflow-releases-2",
@@ -8893,23 +8786,6 @@
   "on": false
  },
  {
-  "id": "l-the-plain-bagel",
-  "name": "The Plain Bagel",
-  "tab": "learn",
-  "group": "YouTube",
-  "home": "https://www.youtube.com/channel/UCFCEuCsyWP0YkP3CZ3Mr01Q",
-  "desc": "CFA charterholder breakdowns of IPO prospectuses, corporate debt",
-  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFCEuCsyWP0YkP3CZ3Mr01Q",
-  "pf": [
-   "finance"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none",
-  "learn": "all",
-  "free": true
- },
- {
   "id": "n-microsoft-research-blog",
   "name": "Microsoft Research Blog",
   "tab": "news",
@@ -8958,8 +8834,8 @@
  {
   "id": "l-two-minute-papers-youtube",
   "name": "Two Minute Papers on YouTube",
-  "tab": "learn",
-  "group": "YouTube",
+  "tab": "news",
+  "group": "Industry news",
   "home": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
   "desc": "Accessible visual walkthroughs of landmark AI, computer graphics",
   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
@@ -8969,7 +8845,6 @@
   "rg": [],
   "on": true,
   "topic": "none",
-  "learn": "all",
   "free": true
  },
  {
@@ -9003,7 +8878,8 @@
   ],
   "on": false,
   "topic": "none",
-  "changelog": true
+  "changelog": true,
+  "lang": "fr"
  },
  {
   "id": "t-misp-releases",
@@ -9338,7 +9214,7 @@
   "id": "n-cert-fr",
   "name": "CERT-FR",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.cert.ssi.gouv.fr/",
   "desc": "French national CERT advisories, vulnerabilities, alerts and security",
   "url": "https://www.cert.ssi.gouv.fr/feed/",
@@ -9349,7 +9225,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "fr"
  },
  {
   "id": "t-fortinet-psirt-advisories",
@@ -9402,8 +9279,8 @@
  {
   "id": "t-google-cloud-threat-intellig",
   "name": "Google Cloud Threat Intelligence (Mandiant)",
-  "tab": "tools",
-  "group": "Product updates",
+  "tab": "news",
+  "group": "Research",
   "home": "https://cloud.google.com/blog/topics/threat-intelligence",
   "desc": "Mandiant and Google Threat Intelligence Group (GTIG) frontline",
   "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
@@ -9412,8 +9289,7 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none",
-  "changelog": true
+  "topic": "none"
  },
  {
   "id": "t-semgrep-releases",
@@ -9625,7 +9501,7 @@
   "id": "n-mini-marketing",
   "name": "[mini]marketing",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.minimarketing.it/",
   "desc": "Italian marketing strategy, consumer behavior, budgets, and digital",
   "url": "https://www.minimarketing.it/feed",
@@ -9636,7 +9512,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "it"
  },
  {
   "id": "n-ppc-hero",
@@ -9770,8 +9647,8 @@
  {
   "id": "t-sentinellabs-research",
   "name": "SentinelLabs Research",
-  "tab": "tools",
-  "group": "Product updates",
+  "tab": "news",
+  "group": "Research",
   "home": "https://www.sentinelone.com/labs/",
   "desc": "Malware reverse engineering, APT campaign telemetry",
   "url": "https://www.sentinelone.com/labs/feed/",
@@ -9780,8 +9657,7 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none",
-  "changelog": true
+  "topic": "none"
  },
  {
   "id": "t-incibe-cert-vulnerabilities",
@@ -10052,7 +9928,7 @@
   "id": "n-belastingdienst-actueel-voor",
   "name": "Belastingdienst - Actueel voor Intermediairs",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.belastingdienst.nl/",
   "desc": "Official Dutch Tax Administration bulletins specifically curated for",
   "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/rss/nieuwsfeed_actueel_intermediairs.xml",
@@ -10063,7 +9939,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "nl"
  },
  {
   "id": "n-eset-welivesecurity",
@@ -10099,7 +9976,7 @@
   "id": "n-xataka",
   "name": "Xataka",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.xataka.com/",
   "desc": "Spanish-language AI model releases, data center investments, chip",
   "url": "https://www.xataka.com/feedburner.xml",
@@ -10111,7 +9988,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "es"
  },
  {
   "id": "t-sglang-releases",
@@ -10133,7 +10011,7 @@
   "id": "n-haufe-recht-german-employmen",
   "name": "Haufe Recht (German Employment Law Filter)",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.haufe.de/recht/",
   "desc": "German statutory and court updates filtered strictly for",
   "url": "https://www.haufe.de/xml/rss_129128.xml",
@@ -10143,7 +10021,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "de"
  },
  {
   "id": "t-google-cloud-security-bullet",
@@ -10293,8 +10172,8 @@
  {
   "id": "l-fireship-on-youtube",
   "name": "Fireship on YouTube",
-  "tab": "learn",
-  "group": "YouTube",
+  "tab": "news",
+  "group": "Industry news",
   "home": "https://www.youtube.com/@Fireship",
   "desc": "Fast-paced full-stack tutorials, language/framework 100-second",
   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
@@ -10303,8 +10182,7 @@
   ],
   "rg": [],
   "on": false,
-  "topic": "none",
-  "learn": "all"
+  "topic": "none"
  },
  {
   "id": "t-ros2-control-releases",
@@ -10349,21 +10227,6 @@
   ],
   "rg": [],
   "on": false
- },
- {
-  "id": "n-ux-magazine",
-  "name": "UX Magazine",
-  "tab": "news",
-  "group": "Industry news",
-  "home": "https://uxmag.com/",
-  "desc": "UX strategy, design practice, research, product experience and",
-  "url": "https://uxmag.com/feed",
-  "pf": [
-   "design"
-  ],
-  "rg": [],
-  "on": false,
-  "topic": "none"
  },
  {
   "id": "t-cert-manager-releases",
@@ -10449,7 +10312,7 @@
   "id": "n-frenchweb",
   "name": "FrenchWeb",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.frenchweb.fr/",
   "desc": "French AI ecosystem, Mistral, sovereign EU compute, Paris AI funding",
   "url": "https://www.frenchweb.fr/feed",
@@ -10461,7 +10324,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "fr"
  },
  {
   "id": "l-ai-engineer-youtube",
@@ -10703,7 +10567,7 @@
   "id": "n-blog-du-mod-rateur-bdm",
   "name": "Blog du Modérateur (BDM)",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.blogdumoderateur.com",
   "desc": "French digital professions media (French) covering AI design tools",
   "url": "https://www.blogdumoderateur.com/feed/",
@@ -10714,7 +10578,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "fr"
  },
  {
   "id": "l-surfside-ppc-on-youtube",
@@ -10884,8 +10749,8 @@
  {
   "id": "t-sap-news-center-erp-finance-",
   "name": "SAP News Center (ERP, Finance & Business AI)",
-  "tab": "tools",
-  "group": "Product updates",
+  "tab": "news",
+  "group": "Newsrooms",
   "home": "https://news.sap.com/",
   "desc": "Official SAP S/4HANA, RISE with SAP, SAP Business AI, data migration",
   "url": "https://news.sap.com/feed/",
@@ -11034,7 +10899,7 @@
   "id": "n-golem-de",
   "name": "Golem.de",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.golem.de",
   "desc": "German IT, defense drones, embedded firmware security, industrial",
   "url": "https://rss.golem.de/rss.php?feed=RSS2.0",
@@ -11044,29 +10909,14 @@
   "rg": [
    "eu"
   ],
-  "on": false
- },
- {
-  "id": "l-robotics-stackexchange-q-a-f",
-  "name": "Robotics StackExchange (Q&A forum)",
-  "tab": "learn",
-  "group": "Courses and guides",
-  "home": "robotics.stackexchange.com",
-  "desc": "Community Q&A on robotics algorithms and development",
-  "url": "https://robotics.stackexchange.com/feeds",
-  "pf": [
-   "robotics"
-  ],
-  "rg": [],
   "on": false,
-  "topic": "none",
-  "free": true
+  "lang": "de"
  },
  {
   "id": "n-golem-de-security",
   "name": "Golem.de Security",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.golem.de/specials/security/",
   "desc": "German IT security reporting on DACH corporate breaches",
   "url": "https://rss.golem.de/rss.php?ms=security&feed=RSS2.0",
@@ -11077,13 +10927,14 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "de"
  },
  {
   "id": "n-tweakers-nieuws",
   "name": "Tweakers Nieuws",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://tweakers.net",
   "desc": "Premier Dutch tech community news covering enterprise cloud, AI",
   "url": "https://tweakers.net/feeds/nieuws.xml",
@@ -11096,7 +10947,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "nl"
  },
  {
   "id": "n-finextra-payments",
@@ -11135,7 +10987,7 @@
   "id": "n-security-nl",
   "name": "Security.NL",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.security.nl/",
   "desc": "Daily Dutch cybersecurity news covering breaches, vulnerabilities",
   "url": "https://www.security.nl/rss/headlines.xml",
@@ -11146,13 +10998,14 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "nl"
  },
  {
   "id": "n-le-monde-informatique-s-curi",
   "name": "Le Monde Informatique Sécurité",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.lemondeinformatique.fr/securite-informatique-3.html",
   "desc": "French enterprise cybersecurity news covering ransomware, CNIL/ANSSI",
   "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml",
@@ -11163,13 +11016,14 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "fr"
  },
  {
   "id": "n-le-monde-informatique-france",
   "name": "Le Monde Informatique (France)",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.lemondeinformatique.fr",
   "desc": "French enterprise IT, cloud computing, DevOps, cybersecurity, and",
   "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml",
@@ -11179,13 +11033,14 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "fr"
  },
  {
   "id": "n-spider-s-web",
   "name": "Spider's Web",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://spidersweb.pl",
   "desc": "Polish tech, robotics, drones, industrial digitalization, and",
   "url": "https://spidersweb.pl/api/post/feed/feed-gn",
@@ -11196,7 +11051,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "pl"
  },
  {
   "id": "n-indian-startup-news",
@@ -11234,7 +11090,7 @@
   "id": "n-silicon-fr",
   "name": "Silicon.fr",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.silicon.fr/",
   "desc": "French enterprise technology; filter to cloud, infrastructure",
   "url": "https://www.silicon.fr/feed",
@@ -11244,7 +11100,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "fr"
  },
  {
   "id": "l-scrum-org-community-blog-and",
@@ -11274,24 +11131,6 @@
   "rg": [],
   "on": false,
   "free": true
- },
- {
-  "id": "n-livelaw-india-labour-service",
-  "name": "LiveLaw India (Labour & Service Law Filter)",
-  "tab": "news",
-  "group": "India news",
-  "home": "https://www.livelaw.in/labour-service",
-  "desc": "Indian Supreme Court and High Court judgments filtered for labour",
-  "url": "https://www.livelaw.in/google_feeds.xml",
-  "pf": [
-   "finance",
-   "hr",
-   "security"
-  ],
-  "rg": [
-   "in"
-  ],
-  "on": false
  },
  {
   "id": "n-the-hindu-business-industry",
@@ -11361,7 +11200,7 @@
   "id": "n-marketingdirecto",
   "name": "MarketingDirecto",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.marketingdirecto.com/",
   "desc": "Spanish advertising, digital marketing, Meta/Google/AI investments",
   "url": "https://www.marketingdirecto.com/feed",
@@ -11372,7 +11211,8 @@
    "eu"
   ],
   "on": false,
-  "topic": "none"
+  "topic": "none",
+  "lang": "es"
  },
  {
   "id": "t-microsoft-365-dynamics-365-r",
@@ -11409,7 +11249,7 @@
   "id": "n-heise-online-news-2",
   "name": "heise online News",
   "tab": "news",
-  "group": "Europe news",
+  "group": "News in your language",
   "home": "https://www.heise.de/",
   "desc": "German KI/AI engineering news, DACH tech layoffs, IT labor trends",
   "url": "https://www.heise.de/newsticker/heise-atom.xml",
@@ -11419,7 +11259,8 @@
   "rg": [
    "eu"
   ],
-  "on": false
+  "on": false,
+  "lang": "de"
  },
  {
   "id": "j-germantechjobs",

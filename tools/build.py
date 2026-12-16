@@ -240,11 +240,20 @@ def groups_of(src, title, summary):
     return roles.topics_for(check, allowed)
 
 
+PRERELEASE_RE = re.compile(r"\bnightly\b|\bnightly-dev\b|^(?:latest|stable|latest-oss)$|\bcollab-(?:staging|production)\b|\.dev\d|\bdev\d+\b", re.I)
+
+
 def passes(src, tab, title, summary, link):
     blob = f"{title} {summary or ''}"
     if SPAM_RE.search(blob):
         return False
     if "/shorts/" in (link or ""):
+        return False
+    # Category pages that some feeds list as posts ("Agentic AI Archives").
+    if re.search(r"\bArchives?$", title.strip()):
+        return False
+    # Nightly, dev and staging builds: nobody tracking their field needs these.
+    if tab == "tools" and PRERELEASE_RE.search(title):
         return False
     if src.get("require") and not re.search(src["require"], blob, re.I):
         return False
@@ -1421,6 +1430,23 @@ def main():
             for r in j["rg"] or (["anywhere"] if j.get("aw") else []):
                 rc[r] = rc.get(r, 0) + 1
         f.write("Openings by region: " + ", ".join(f"{r} {n}" for r, n in sorted(rc.items())) + "\n\n")
+        # Sources marked English whose titles read like another language: English readers would see them.
+        foreign = []
+        for t in ("news", "tools", "learn"):
+            seen_src = {}
+            for i in tabs[t]:
+                seen_src.setdefault(i["src"], []).append(i["t"])
+            for sid, titles in seen_src.items():
+                s0 = next((x for x in sources if x["id"] == sid), {})
+                if s0.get("lang", "en") != "en":
+                    continue
+                blob = " ".join(titles[:10]).lower()
+                en = len(re.findall(r"\b(the|and|for|with|to|of|in|is|how|your|on|new|a)\b", blob))
+                other = max(len(re.findall(r"\b(der|die|und|für|le|les|des|pour|el|los|para|il|della|het|een|och|för|się|não)\b", blob)), 0)
+                if other >= 3 and other > en:
+                    foreign.append(sid)
+        if foreign:
+            f.write("Sources that look non-English but have no lang: " + ", ".join(sorted(foreign)) + "\n\n")
         f.write("| tab | source | status | entries | kept | error |\n|---|---|---|---|---|---|\n")
         f.write("\n".join(report) + "\n")
         f.write("\n## Company boards\n\n")
