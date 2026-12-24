@@ -410,6 +410,7 @@ def norm_job(board, jid, title, company, location, url, posted=None, remote=Fals
     """workplace: "remote", "hybrid" or "onsite" when the board says so. It wins over a remote flag
     or the word Remote in a list of locations, because boards often mark hybrid jobs as remote."""
     title = GENDER_RE.sub("", text(title)).strip(" -–,")[:140]
+    title = re.sub(r"\s*[-–:(]*\s*\bjob description\b\)?\s*$", "", title, flags=re.I) or title
     company = text(company)[:80]
     if not title or not company or not url or not str(url).startswith("http"):
         return None
