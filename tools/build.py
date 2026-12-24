@@ -1523,6 +1523,7 @@ def main():
     save("sources.json", {"updated": NOW, "groups": [{"id": g, "name": n} for g, n in roles.GROUPS], "sources": out_sources})
     meta = load(os.path.join(HERE, "meta.json"), {"latest": 1, "minimum": 1})
     meta["pay"] = pay_table(jobs)
+    meta["open"] = {g: sum(1 for j in jobs if g in j["pf"]) for g in roles.GROUP_IDS}
     save("closed.json", {"updated": NOW, "ids": sorted(state.get("closed", {}))})
     save("meta.json", meta)
     save("state.json", state)

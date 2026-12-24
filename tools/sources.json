@@ -11992,21 +11992,6 @@
   "on": true
  },
  {
-  "id": "n-department-of-product",
-  "name": "Department of Product",
-  "tab": "news",
-  "group": "Newsletters",
-  "home": "https://departmentofproduct.substack.com/",
-  "desc": "Product news and how products are built",
-  "url": "https://departmentofproduct.substack.com/feed",
-  "pf": [
-   "product"
-  ],
-  "rg": [],
-  "on": true,
-  "topic": "none"
- },
- {
   "id": "n-growth-unhinged",
   "name": "Growth Unhinged",
   "tab": "news",
@@ -12018,21 +12003,6 @@
    "product",
    "marketing",
    "sales"
-  ],
-  "rg": [],
-  "on": true,
-  "topic": "none"
- },
- {
-  "id": "n-the-beautiful-mess",
-  "name": "The Beautiful Mess",
-  "tab": "news",
-  "group": "Newsletters",
-  "home": "https://cutlefish.substack.com/",
-  "desc": "John Cutler on product teams",
-  "url": "https://cutlefish.substack.com/feed",
-  "pf": [
-   "product"
   ],
   "rg": [],
   "on": true,
@@ -12115,26 +12085,6 @@
   "topic": "none"
  },
  {
-  "id": "n-tech-eu",
-  "name": "Tech.eu",
-  "tab": "news",
-  "group": "Europe news",
-  "home": "https://tech.eu/",
-  "desc": "European tech",
-  "url": "https://tech.eu/feed/",
-  "pf": [
-   "product",
-   "finance",
-   "sales",
-   "ai"
-  ],
-  "rg": [
-   "eu",
-   "uk"
-  ],
-  "on": true
- },
- {
   "id": "n-eu-startups",
   "name": "EU-Startups",
   "tab": "news",
@@ -12165,37 +12115,6 @@
   "url": "https://docs.getdbt.com/blog/rss.xml",
   "pf": [
    "data"
-  ],
-  "rg": [],
-  "on": true,
-  "topic": "none"
- },
- {
-  "id": "n-seattle-data-guy",
-  "name": "Seattle Data Guy",
-  "tab": "news",
-  "group": "Newsletters",
-  "home": "https://seattledataguy.substack.com/",
-  "desc": "Data engineering and consulting",
-  "url": "https://seattledataguy.substack.com/feed",
-  "pf": [
-   "data"
-  ],
-  "rg": [],
-  "on": true,
-  "topic": "none"
- },
- {
-  "id": "n-data-science-weekly",
-  "name": "Data Science Weekly",
-  "tab": "news",
-  "group": "Newsletters",
-  "home": "https://datascienceweekly.substack.com/",
-  "desc": "Weekly data science links",
-  "url": "https://datascienceweekly.substack.com/feed",
-  "pf": [
-   "data",
-   "ai"
   ],
   "rg": [],
   "on": true,
@@ -12759,23 +12678,6 @@
   "topic": "none"
  },
  {
-  "id": "n-personnel-today",
-  "name": "Personnel Today",
-  "tab": "news",
-  "group": "HR news",
-  "home": "https://www.personneltoday.com/",
-  "desc": "UK HR news",
-  "url": "https://www.personneltoday.com/feed/",
-  "pf": [
-   "hr"
-  ],
-  "rg": [
-   "uk"
-  ],
-  "on": true,
-  "topic": "none"
- },
- {
   "id": "n-tlnt",
   "name": "TLNT",
   "tab": "news",
@@ -12819,21 +12721,6 @@
   "rg": [
    "us"
   ],
-  "on": true,
-  "topic": "none"
- },
- {
-  "id": "n-recruiting-brainfood",
-  "name": "Recruiting Brainfood",
-  "tab": "news",
-  "group": "Newsletters",
-  "home": "https://recruitingbrainfood.substack.com/",
-  "desc": "Recruiting",
-  "url": "https://recruitingbrainfood.substack.com/feed",
-  "pf": [
-   "hr"
-  ],
-  "rg": [],
   "on": true,
   "topic": "none"
  },
