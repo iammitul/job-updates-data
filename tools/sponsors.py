@@ -1,6 +1,7 @@
 """Which employers are on an official visa sponsor register.
 
 UK: the Home Office register of licensed sponsors (Skilled Worker route), a CSV on GOV.UK.
+US: employers in the Department of Labor's H-1B filings.
 NL: the IND public register of recognised sponsors for work, a table on ind.nl.
 
 Being on a register means the employer may sponsor visas, not that a given job comes with one.
@@ -8,7 +9,10 @@ Names are matched exactly once legal endings (Ltd, B.V.) and country words are g
 brands whose registered name differs are listed in ALIASES, each checked against the register.
 A register is read once a day; if it can't be read, the last good answer stays.
 """
-import csv, html, io, re, urllib.request
+import csv, html, io, json, os, re, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+WORDS = set(open(os.path.join(HERE, "common_words.txt")).read().split())
 
 UK_PAGE = "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers"
 NL_PAGE = "https://ind.nl/en/public-register-recognised-sponsors/public-register-work"
@@ -95,26 +99,34 @@ def read_nl():
     return out
 
 
-def match(companies, register, aliases):
+def match(companies, register, aliases, known=()):
     """The companies (names as the job boards write them) that are on the register."""
-    known = {k: v for k, v in aliases.items()}
-    return sorted({c for c in companies if keys(c) & register or (c in known and keys(known[c]) & register)})
+    # "Shield" or "League" is on every register, but it may well be another firm: plain words need an alias,
+    # or a place among the well [known] employers this list began with.
+    return sorted({c for c in companies if (keys(c) if c in known else keys(c) - WORDS) & register or (c in aliases and keys(aliases[c]) & register)})
 
 
-def update(state, companies, now, log=print):
+def read_us():
+    """US employers with at least two certified H-1B filings in the last fiscal year (tools/official_pay.py)."""
+    return set(json.load(open(os.path.join(HERE, "h1b.json"))))
+
+
+def update(state, companies, now, log=print, known=()):
     """Fills state["sponsors"] = {"uk": [names], "nl": [names], "at": time}. [companies] maps "uk"/"nl" to names."""
     st = state.setdefault("sponsors", {})
-    if now - st.get("at", 0) < 23 * 3600:
+    total = sum(len(v) for v in companies.values())
+    # Once a day, or sooner when many new companies came in.
+    if now - st.get("at", 0) < 23 * 3600 and total < st.get("of", 0) * 1.1 + 50:
         return st
     ok = True
-    for code, read in (("uk", read_uk), ("nl", read_nl)):
+    for code, read in (("uk", read_uk), ("nl", read_nl), ("us", read_us)):
         try:
-            st[code] = match(companies.get(code, set()), read(), ALIASES[code])
+            st[code] = match(companies.get(code, set()), read(), ALIASES.get(code, {}), known)
             log(f"sponsors {code}: {len(st[code])} of {len(companies.get(code, set()))} companies")
         except Exception as ex:
             ok = False
             log(f"sponsors {code}: {type(ex).__name__}: {str(ex)[:120]}")
     # After a failure try again in the next run, not a day later.
     if ok:
-        st["at"] = now
+        st["at"], st["of"] = now, total
     return st

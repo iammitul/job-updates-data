@@ -40,7 +40,7 @@ TITLE = {
              r"kubernetes|k8s|aws|azure|gcp|systems engineer|system administrator|sysadmin|linux engineer|"
              r"network engineer|release engineer|build engineer|production engineer|observability|"
              r"reliability engineer|devex|developer productivity|storage engineer)\b",
-    "security": r"it-säkerhet\\w*|informationssäkerhet\\w*|\b(?:security|cyber\w*|infosec|penetration|pentest\w*|soc analyst|soc engineer|appsec|application security|"
+    "security": r"it-säkerhet\w*|informationssäkerhet\w*|\b(?:security|cyber\w*|infosec|penetration|pentest\w*|soc analyst|soc engineer|appsec|application security|"
                 r"product security|threat|incident respon\w*|vulnerability|red team|blue team|iam engineer|"
                 r"identity and access|grc|governance,? risk|detection engineer|malware|forensic\w*|ciso|trust and safety engineer)\b",
     "product": r"produktägare|produktchef|\b(?:product manager|product management|product owner|product lead|head of product|vp,? product|"
@@ -157,6 +157,10 @@ SENIOR_RE = re.compile(r"\b(?:senior|sr\.?|staff|principal|lead|head|director|vp
                        r"distinguished|fellow)\b", re.I)
 
 
+# A title that names the middle itself.
+MID_RE = re.compile(r"\b(?:mid|mid[- ]level|intermediate|ii|iii|2|3|manager)\b", re.I)
+
+
 def level_of(title):
     t = title or ""
     if ENTRY_RE.search(t):
@@ -167,7 +171,7 @@ def level_of(title):
 
 
 INTERN_RE = re.compile(r"\b(?:intern|internship|stagiaire|praktikum|praktikant\w*|werkstudent|working student|placement|co-?op)\b", re.I)
-CONTRACT_RE = re.compile(r"\b(?:contract|contractor|freelance|temporary|temp|fixed[- ]term|part[- ]time)\b", re.I)
+CONTRACT_RE = re.compile(r"\b(?:contract|contractor|freelance|temporary|temp|fixed[- ]term|befristet\w*|interim)\b", re.I)
 
 
 def type_of(title, raw_type=""):
@@ -243,6 +247,8 @@ EU_COUNTRIES = {
     "mt": r"malta",
     "ua": r"ukraine|kyiv|kiev|lviv",
 }
+EU_NAMES = {"ee": "Estonia", "lt": "Lithuania", "lv": "Latvia", "bg": "Bulgaria", "hr": "Croatia", "rs": "Serbia",
+            "sk": "Slovakia", "si": "Slovenia", "lu": "Luxembourg", "cy": "Cyprus", "mt": "Malta", "ua": "Ukraine"}
 EU_COUNTRY_RE = {c: re.compile(r"\b(?:" + p + r")\b", re.I) for c, p in EU_COUNTRIES.items()}
 EU_CODE_RE = re.compile(r"(?:,\s*|\(|\s-\s)(DE|FR|NL|IE|ES|IT|PL|PT|SE|DK|FI|NO|BE|AT|CH|CZ|RO)\b(?!\s*\d)")
 
@@ -280,8 +286,10 @@ def place_of(location, remote_hint=False, strict=False):
         regions.add("eu")
         if re.search(r"\b(?:emea|europe)\b", loc, re.I) and not re.search(r"\b(?:eu|european union)\b", loc, re.I):
             regions.add("uk")
-    us_text = re.sub(r"\b(?:new south wales|washington state university)\b", "", loc, flags=re.I)
-    if US_RE.search(us_text) or (not strict and US_ABBR_RE.search(loc)):
+    # "Chennai, TN, India" is Tamil Nadu, not Tennessee.
+    us_text = re.sub(r"\b(?:new south wales|washington state university)\b", "",
+                     "; ".join(x for x in re.split(r"[;|/]| or | and ", loc) if not IN_RE.search(x)), flags=re.I)
+    if US_RE.search(us_text) or (not strict and US_ABBR_RE.search(us_text)):
         # "Georgia" alone could be the country, "America" could be Latin America; keep it simple.
         if not re.search(r"\b(?:latin america|south america|latam)\b", loc, re.I) or re.search(r"\b(?:united states|usa|us)\b", loc, re.I):
             regions.add("us")

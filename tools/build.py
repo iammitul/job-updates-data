@@ -7,13 +7,17 @@ post stays for a few days after it leaves its source's feed and an opening stays
 board drops it. Only titles, a short summary and links are kept; the full page stays on the
 publisher's or employer's site.
 """
-import sys, os, re, json, time, html, hashlib, calendar, urllib.request, urllib.parse, urllib.error
+import sys, os, re, gzip, json, time, html, hashlib, calendar, urllib.request, urllib.parse, urllib.error
 import html.entities as HE
 import concurrent.futures as cf
+import multiprocessing
 import statistics
+import unicodedata
+import xml.etree.ElementTree as ET
 import feedparser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import facts
 import picks
 import sponsors
 import roles
@@ -32,7 +36,6 @@ MAX_PER_DAY = 10                      # the most any reader can pick ("More")
 LATE_SECS = 3 * 3600
 SUMMARY_LEN = 240
 JOB_DAYS = 30                         # openings first seen in the last 30 days
-JOB_CAP = 2500                        # most openings per group file
 STATE_VERSION = 2
 report = []
 
@@ -47,6 +50,14 @@ def load(path, default):
             return json.load(f)
     except Exception:
         return default
+
+
+def load_gz(path):
+    try:
+        with gzip.open(path, "rt") as f:
+            return json.load(f)
+    except Exception:
+        return None
 
 
 def save(name, data):
@@ -405,12 +416,30 @@ ONSITE_RE = re.compile(r"\b(?:on-?site|in[- ]office|office[- ]based|in person)\b
 GENDER_RE = re.compile(r"\s*[\(\[]\s*(?:all genders?|(?=[^\)\]]*[/|])(?:(?:[mwfdxhko]\*?|div\.?|divers)\s*[/|,]?\s*){2,})(?:\s*,?\s*\d+\s*[–-]\s*\d+\s*%)?\s*[\)\]]", re.I)
 
 
+CITY = {}   # town -> country name, for towns the place rules do not list (GeoNames, CC BY 4.0)
+for _cc, _names in load(os.path.join(HERE, "cities.json"), {}).items():
+    for _n in _names.split("|"):
+        CITY[_n] = _cc.lower()
+
+
+def city_country(loc):
+    """"Augsburg" is in Germany. Only for a place name with no country in it."""
+    for part in re.split(r"[,/|;()•·]| - | or | and ", loc or ""):
+        k = "".join(c for c in unicodedata.normalize("NFKD", part.lower()) if not unicodedata.combining(c))
+        k = re.sub(r"\s+", " ", k.replace("ß", "ss").replace("ø", "o").replace("ł", "l")).strip()
+        k = re.sub(r"^(?:greater|metro|city of|area) | (?:area|office|hq|city)$", "", k)
+        if k in CITY:
+            return COUNTRY_CODES.get(CITY[k]) or roles.EU_NAMES.get(CITY[k], "")
+    return ""
+
+
 def norm_job(board, jid, title, company, location, url, posted=None, remote=False, salary=None, raw_type="",
-             logo=None, extra_place="", workplace=None):
+             logo=None, extra_place="", workplace=None, desc=None, closes=None):
     """workplace: "remote", "hybrid" or "onsite" when the board says so. It wins over a remote flag
     or the word Remote in a list of locations, because boards often mark hybrid jobs as remote."""
     title = GENDER_RE.sub("", text(title)).strip(" -–,")[:140]
     title = re.sub(r"\s*[-–:(]*\s*\bjob description\b\)?\s*$", "", title, flags=re.I) or title
+    title = facts.clean_title(title)
     company = text(company)[:80]
     if not title or not company or not url or not str(url).startswith("http"):
         return None
@@ -438,6 +467,11 @@ def norm_job(board, jid, title, company, location, url, posted=None, remote=Fals
         rg2, rm2, _ = roles.place_of(title, strict=True)
         rg = rg2
         rm = rm or rm2
+    if not rg and not aw and not roles.OTHER_ASIA_RE.search(loc):
+        town = city_country(loc)
+        if town:
+            extra_place = f"{extra_place} {town}".strip()
+            rg, _, _ = roles.place_of(town)
     if not rg and not aw:
         return None
     j = {"id": f"{board}:{jid}", "t": title, "c": company, "ck": re.sub(r"[^a-z0-9]+", "", company.lower())[:40],
@@ -463,6 +497,46 @@ def norm_job(board, jid, title, company, location, url, posted=None, remote=Fals
         j["sal"] = salary[:40]
     if posted:
         j["ts"] = posted
+    hours = facts.hours_of(raw_type)
+    if hours and ty != "intern":
+        j["hr"] = hours
+    if closes and NOW - DAY < closes < NOW + 400 * DAY:
+        j["cl"] = closes
+    if desc:
+        old = READ_BEFORE.get(j["id"])
+        # Posts hardly change once they are up: most keep what was read before, a few are read again each time.
+        if old is not None and (NOW // 3600 + int(hid(j["id"]), 16)) % 24:
+            for k, v in old.items():
+                if k == "lv" or not j.get(k):
+                    j[k] = v
+        else:
+            add_facts(j, facts.plain(desc))
+    return j
+
+
+READ_BEFORE = {}   # job id -> the facts read from its text in an earlier run
+
+
+def add_facts(j, body):
+    """Short facts from the post's text. The text itself is not kept."""
+    if len(body) < 200:
+        return j
+    sk = facts.skills_of(j["t"], body, j["pf"])
+    if sk:
+        j["sk"] = sk
+    yr = facts.years_of(body)
+    if yr:
+        j["yr"] = yr
+        # A title that says nothing about level: the years asked for can.
+        if j["lv"] == "mid" and not roles.MID_RE.search(j["t"]):
+            j["lv"] = "senior" if yr >= 7 else "entry" if yr == 1 else "mid"
+    la = facts.languages_of(body)
+    if la:
+        j["la"] = la
+    if not j.get("sal"):
+        sal = facts.pay_of(body, j["l"])
+        if sal:
+            j["sal"] = sal
     return j
 
 
@@ -530,22 +604,54 @@ PAY_REGION = {"us": "USD", "uk": "GBP", "eu": "EUR", "in": "INR"}
 PAY_MIN = 8
 
 
+# Sister sites with one owner count as one source of pay.
+PAY_FAMILY = {k: "devit" for k in ("j-germantechjobs", "j-devitjobs-nl", "j-devitjobs-uk", "j-devitjobs-us", "j-devitjobs-fr",
+                                   "j-swissdevjobs", "j-devjob-ro")}
+PAY_SKIP = {"j-adzuna"}   # its terms do not allow figures made from its listings
+
+
+def fair_sample(rows):
+    """No employer counts more than five times, and no single job site makes up more than half."""
+    per, kept = {}, []
+    for r in rows:
+        per[r["ck"]] = per.get(r["ck"], 0) + 1
+        if per[r["ck"]] <= 5:
+            kept.append(r)
+    by = {}
+    for r in kept:
+        by.setdefault(r["fam"], []).append(r)
+    if not by:
+        return []
+    big = max((f for f in by if f != "co"), key=lambda f: len(by[f]), default=None)
+    if big and len(by[big]) > len(kept) / 2:
+        rest = [r for r in kept if r["fam"] != big]
+        if len(rest) < PAY_MIN:
+            return []
+        part, n = sorted(by[big], key=lambda r: r["v"]), len(rest)
+        kept = rest + [part[int((i + 0.5) * len(part) / n)] for i in range(n)]
+    return kept
+
+
 def pay_table(jobs):
-    """Usual yearly pay per field and region from the openings that show pay: the middle of the
-    ranges, for everyone and for each level with enough jobs. {"marketing": {"us": {"n": 70, "m": 175000, ...}}}"""
+    """Usual yearly pay per field and region from the openings that show pay: middle, usual range and
+    the middle for each level with enough jobs. {"marketing": {"us": {"n": 70, "m": 175000, ...}}}"""
     out = {}
+    def at(vals, q):
+        return int(vals[int(q * (len(vals) - 1))])
     for g in roles.GROUP_IDS:
         for rg, cur in PAY_REGION.items():
-            mids = [((j["pa"][0] + j["pa"][1]) / 2, j["lv"]) for j in jobs
-                    if g in j["pf"] and rg in j["rg"] and j.get("pa") and j.get("pc") == cur]
-            if len(mids) < PAY_MIN:
+            rows = fair_sample([{"v": (j["pa"][0] + j["pa"][1]) / 2, "lv": j["lv"], "ck": j["ck"],
+                                 "fam": "co" if j["src"] == "j-companies" else PAY_FAMILY.get(j["src"], j["src"])} for j in jobs
+                                if g in j["pf"] and rg in j["rg"] and j.get("pa") and j.get("pc") == cur and j["src"] not in PAY_SKIP
+                                and j.get("ty") != "intern"])
+            if len(rows) < PAY_MIN:
                 continue
-            vals = sorted(v for v, _ in mids)
-            row = {"n": len(vals), "m": int(statistics.median(vals)), "lo": int(vals[int(0.1 * (len(vals) - 1))]),
-                   "hi": int(vals[int(0.9 * (len(vals) - 1))])}
+            vals = sorted(r["v"] for r in rows)
+            row = {"n": len(vals), "c": len({r["ck"] for r in rows}), "m": int(statistics.median(vals)),
+                   "lo": at(vals, 0.1), "hi": at(vals, 0.9), "q1": at(vals, 0.25), "q3": at(vals, 0.75)}
             levels = {}
             for lv in ("entry", "mid", "senior"):
-                part = [v for v, l in mids if l == lv]
+                part = [r["v"] for r in rows if r["lv"] == lv]
                 if len(part) >= PAY_MIN:
                     levels[lv] = [int(statistics.median(part)), len(part)]
             # A few very high paying employers can push mid above senior. Then only the overall figure is fair.
@@ -556,13 +662,38 @@ def pay_table(jobs):
     return out
 
 
+# How many openings of each region a field's file holds, newest first: a busy country must not push out a quiet one.
+JOB_QUOTA = {"us": 1100, "uk": 900, "eu": 1300, "in": 700, "any": 400}
+PER_COMPANY = 25
+
+
+def pick_jobs(jobs, g):
+    """The newest openings of a field, fair to every region and every European country, no employer filling the list."""
+    left, firm, land, out = dict(JOB_QUOTA), {}, {}, []
+    for j in jobs:
+        if g not in j["pf"] or firm.get(j["ck"], 0) >= PER_COMPANY:
+            continue
+        rgs = j["rg"] or ["any"]
+        small = "eu" in rgs and any(land.get(c, 0) < 60 for c in j.get("cn", []))
+        if not small and not any(left[r] > 0 for r in rgs):
+            continue
+        for r in rgs:
+            left[r] -= 1
+        for c in j.get("cn", []):
+            land[c] = land.get(c, 0) + 1
+        firm[j["ck"]] = firm.get(j["ck"], 0) + 1
+        out.append(j)
+    return out
+
+
 def board_greenhouse(token, name):
-    d = get_json(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs")
+    d = get_json(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true", timeout=60)
     out = []
     for r in d.get("jobs", []):
         j = norm_job("gh", f"{token}:{r['id']}", r.get("title"), name or r.get("company_name") or token,
                      (r.get("location") or {}).get("name"), r.get("absolute_url"),
-                     posted=iso_ts(r.get("first_published") or r.get("updated_at")))
+                     posted=iso_ts(r.get("first_published") or r.get("updated_at")), desc=r.get("content"),
+                     closes=iso_ts(r.get("application_deadline")))
         if j:
             out.append(j)
     return out
@@ -588,7 +719,9 @@ def board_lever(token, name):
         j = norm_job("lv", f"{token}:{r['id']}", r.get("text"), name, loc, r.get("hostedUrl"),
                      posted=iso_ts(r.get("createdAt")), remote=(r.get("workplaceType") == "remote"),
                      salary=sal, raw_type=cat.get("commitment") or "",
-                     workplace=r.get("workplaceType") if r.get("workplaceType") in ("remote", "hybrid", "onsite") else None)
+                     workplace=r.get("workplaceType") if r.get("workplaceType") in ("remote", "hybrid", "onsite") else None,
+                     desc="\n".join([r.get("description") or "", r.get("additional") or ""] +
+                                    [f"{x.get('text')}\n{x.get('content')}" for x in r.get("lists") or []]))
         if j:
             out.append(j)
     return out
@@ -605,16 +738,22 @@ def board_ashby(token, name):
         j = norm_job("ab", f"{token}:{r['id']}", r.get("title"), name, ", ".join(x for x in locs if x),
                      r.get("jobUrl"), posted=iso_ts(r.get("publishedAt")),
                      remote=bool(r.get("isRemote")) if not r.get("workplaceType") else r.get("workplaceType") == "Remote",
-                     salary=sal, raw_type=r.get("employmentType") or "", workplace=r.get("workplaceType"))
+                     salary=sal, raw_type=re.sub(r"(?<=[a-z])(?=[A-Z])", "-", r.get("employmentType") or ""), workplace=r.get("workplaceType"),
+                     desc=r.get("descriptionHtml") or r.get("descriptionPlain"), closes=iso_ts(r.get("applicationDeadline")))
         if j:
             out.append(j)
     return out
 
 
 def board_smartrecruiters(token, name):
-    d = get_json(f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100")
+    rows = []
+    for offset in (0, 100, 200):
+        d = get_json(f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100&offset={offset}")
+        rows += d.get("content", [])
+        if len(d.get("content", [])) < 100:
+            break
     out = []
-    for r in d.get("content", []):
+    for r in rows:
         loc = r.get("location") or {}
         country = COUNTRY_CODES.get((loc.get("country") or "").lower(), "")
         place = ", ".join(x for x in [loc.get("city"), country] if x)
@@ -665,6 +804,243 @@ def board_workday(token, name):
             break
         time.sleep(1.5)
     return out
+
+
+def _tag(el, *names):
+    for n in names:
+        x = el.find(n)
+        if x is not None and (x.text or "").strip():
+            return x.text.strip()
+    return ""
+
+
+def board_recruitee(token, name):
+    d = get_json(f"https://{token}.recruitee.com/api/offers/", timeout=40)
+    out = []
+    for r in d.get("offers", []):
+        if r.get("status") not in (None, "published"):
+            continue
+        place = ", ".join(x for x in [r.get("city"), r.get("country")] if x) or r.get("location") or ""
+        sr, sal = r.get("salary") or {}, None
+        if (sr.get("min") or sr.get("max")) and (sr.get("period") or "year") in ("year", "yearly", "annual"):
+            sal = money(sr.get("min"), sr.get("max"), sr.get("currency") or "EUR")
+        wp = "remote" if r.get("remote") and not r.get("hybrid") and not r.get("on_site") else "hybrid" if r.get("hybrid") else "onsite" if r.get("on_site") else None
+        j = norm_job("rc", f"{token}:{r['id']}", r.get("title"), name or r.get("company_name") or token, place, r.get("careers_url"),
+                     posted=iso_ts(r.get("published_at") or r.get("created_at")), remote=wp == "remote", salary=sal,
+                     raw_type=(r.get("employment_type_code") or "").replace("_", "-"), workplace=wp,
+                     desc=f"{r.get('description') or ''}\n{r.get('requirements') or ''}", closes=iso_ts(r.get("close_at")))
+        if j:
+            out.append(j)
+    return out
+
+
+def board_personio(token, name):
+    raw = None
+    for tld in ("de", "com"):
+        try:
+            raw = get(f"https://{token}.jobs.personio.{tld}/xml?language=en", timeout=40)
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 404 or tld == "com":
+                raise
+    root = ET.fromstring(raw)
+    out = []
+    for p in root.iter("position"):
+        offices = [_tag(p, "office")] + [o.text or "" for o in p.findall("additionalOffices/office")]
+        loc = ", ".join(x for x in dict.fromkeys(offices) if x)
+        body = "\n".join(f"{_tag(x, 'name')}\n{_tag(x, 'value')}" for x in p.findall("jobDescriptions/jobDescription"))
+        jid = _tag(p, "id")
+        j = norm_job("pe", f"{token}:{jid}", _tag(p, "name"), name or _tag(p, "subcompany") or token, loc,
+                     f"https://{token}.jobs.personio.{tld}/job/{jid}", posted=iso_ts(_tag(p, "createdAt")),
+                     raw_type=f"{_tag(p, 'schedule')} {_tag(p, 'employmentType')}", desc=body)
+        if j:
+            out.append(j)
+    return out
+
+
+TT = "{https://teamtailor.com/locations}"
+
+
+def board_teamtailor(token, name):
+    root = ET.fromstring(get(f"https://{token}.teamtailor.com/jobs.rss", timeout=40))
+    company = name or (root.findtext("channel/title") or token)
+    out = []
+    for it in root.iter("item"):
+        places = []
+        for l in it.iter(f"{TT}location"):
+            places.append(", ".join(x for x in [l.findtext(f"{TT}city"), l.findtext(f"{TT}country")] if x))
+        rs = (it.findtext("remoteStatus") or "").lower()
+        link = it.findtext("link") or ""
+        j = norm_job("tt", f"{token}:{it.findtext('guid') or hid(link)}", it.findtext("title"), company, "; ".join(x for x in places[:4] if x), link,
+                     posted=iso_ts(it.findtext("pubDate")), remote=rs == "fully",
+                     workplace={"fully": "remote", "hybrid": "hybrid", "none": None}.get(rs), desc=it.findtext("description"))
+        if j:
+            out.append(j)
+    return out
+
+
+def board_workable(token, name):
+    d = get_json(f"https://apply.workable.com/api/v1/widget/accounts/{token}?details=true", timeout=40)
+    out, seen = [], set()
+    for r in d.get("jobs", []):
+        if r.get("shortcode") in seen:
+            continue
+        seen.add(r.get("shortcode"))
+        place = ", ".join(x for x in [r.get("city"), r.get("state"), r.get("country")] if x)
+        j = norm_job("wk", f"{token}:{r['shortcode']}", r.get("title"), name or d.get("name") or token, place, r.get("url"),
+                     posted=iso_ts(r.get("published_on") or r.get("created_at")), remote=bool(r.get("telecommuting")),
+                     raw_type=r.get("employment_type") or "", desc=r.get("description"))
+        if j:
+            out.append(j)
+    return out
+
+
+def board_breezy(token, name):
+    d = get_json(f"https://{token}.breezy.hr/json?verbose=true", timeout=40)
+    out = []
+    for r in d if isinstance(d, list) else []:
+        l = r.get("location") or {}
+        sal = r.get("salary") or None
+        if sal and re.search(r"hour|month|week|day", sal, re.I):
+            sal = None
+        place = ", ".join(x for x in [l.get("city"), (l.get("state") or {}).get("name"), (l.get("country") or {}).get("name")] if x) or l.get("name") or ""
+        j = norm_job("bz", f"{token}:{r['id']}", r.get("name"), name or (r.get("company") or {}).get("name") or token, place, r.get("url"),
+                     posted=iso_ts(r.get("published_date")), remote=bool(l.get("is_remote")),
+                     raw_type=re.sub(r"(?<=[a-z])(?=[A-Z])", "-", (r.get("type") or {}).get("id") or ""), desc=r.get("description"),
+                     salary=salary_text(re.sub(r"\s*/\s*(?:yr|year).*$", "", sal)) if sal else None)
+        if j:
+            out.append(j)
+    return out
+
+
+def board_pinpoint(token, name):
+    d = get_json(f"https://{token}.pinpointhq.com/postings.json", timeout=40)
+    out = []
+    for r in d.get("data", []):
+        l = r.get("location") or {}
+        sal = None
+        if (r.get("compensation_minimum") or r.get("compensation_maximum")) and (r.get("compensation_frequency") or "year") == "year" and r.get("compensation_visible", True):
+            sal = money(r.get("compensation_minimum"), r.get("compensation_maximum"), r.get("compensation_currency") or "GBP")
+        j = norm_job("pp", f"{token}:{r['id']}", r.get("title"), name or token, ", ".join(x for x in [l.get("city"), l.get("province"), l.get("name")] if x),
+                     r.get("url"), posted=iso_ts(r.get("published_at") or r.get("created_at")), remote=r.get("workplace_type") == "remote",
+                     workplace=r.get("workplace_type"), salary=sal, raw_type=(r.get("employment_type") or "").replace("_", "-"),
+                     desc="\n".join(str(r.get(k) or "") for k in ("description", "key_responsibilities", "skills_knowledge_expertise")),
+                     closes=iso_ts(r.get("deadline_at")))
+        if j:
+            out.append(j)
+    return out
+
+
+KEKA_ID = re.compile(r"(?:/ats/documents/|/embedjobs/js/)([0-9a-f]{8}-[0-9a-f-]{27})", re.I)
+
+
+def board_keka(token, name):
+    base = f"https://{token}.keka.com/careers"
+    m = KEKA_ID.search(get(base).decode("utf-8", "replace"))
+    d = get_json(f"{base}/api/embedjobs/default/active/{m.group(1)}" if m else f"{base}/api/jobs/default/active", timeout=40)
+    out = []
+    for r in d if isinstance(d, list) else []:
+        sr, sal = r.get("salaryRange") or {}, None
+        place = "; ".join(", ".join(dict.fromkeys(x for x in [l.get("city"), l.get("state"), l.get("countryName") or l.get("country")] if isinstance(x, str) and x))
+                          or l.get("name") or "" for l in (r.get("jobLocations") or [])[:4])
+        if not place and sr.get("currency") == "INR":
+            place = "India"
+        if sr.get("maximum") and sr.get("salaryPeriod") in (0, 4) and sr["maximum"] >= 100000:
+            sal = money(sr.get("minimum") or None, sr["maximum"], sr.get("currency") or "INR")
+        xp = r.get("experience") or ""
+        j = norm_job("kk", f"{token}:{r['id']}", r.get("title"), name or token, place, f"{base}/jobdetails/{r['id']}",
+                     posted=iso_ts(r.get("publishedOn")), salary=sal, raw_type={1: "part-time", 2: "full-time"}.get(r.get("jobType"), ""),
+                     desc=f"{r.get('description') or ''}\n{xp + ' experience' if re.search(r'[1-9]', xp) else ''}")
+        if j:
+            out.append(j)
+    return out
+
+
+ZOHO_JOBS = re.compile(r'<input[^>]*?id="jobs"[^>]*?value="([^"]*)"|<input[^>]*?value="([^"]*)"[^>]*?id="jobs"', re.S)
+
+
+def board_zoho(token, name):
+    """Zoho Recruit career sites. token is the host's first part and ending: "acme.in"."""
+    t, _, tld = token.rpartition(".")
+    base = f"https://{t}.zohorecruit.{tld}/jobs/Careers"
+    m = ZOHO_JOBS.search(get(base, timeout=40).decode("utf-8", "replace"))
+    if not m:
+        raise RuntimeError("no jobs on the page")
+    out = []
+    for r in json.loads(html.unescape(m.group(1) or m.group(2) or "[]")):
+        if r.get("Publish") is False or r.get("Is_Locked"):
+            continue
+        remote = bool(r.get("Remote_Job"))
+        place = ", ".join(str(x) for x in [r.get("City"), r.get("State"), r.get("Country")] if x) or ("India" if tld == "in" else "")
+        xp = str(r.get("Work_Experience") or "")
+        j = norm_job("zr", f"{token}:{r['id']}", r.get("Posting_Title") or r.get("Job_Opening_Name"), name or t, place, f"{base}/{r['id']}",
+                     posted=iso_ts(r.get("Date_Opened")), remote=remote, raw_type=str(r.get("Job_Type") or ""),
+                     desc=f"{r.get('Job_Description') or ''} {' '.join(map(str, r.get('Required_Skills') or [])) if isinstance(r.get('Required_Skills'), list) else r.get('Required_Skills') or ''}"
+                          f"\n{xp + ' experience' if re.search('[1-9]', xp) else ''}")
+        if j:
+            out.append(j)
+    return out
+
+
+# SmartRecruiters and Workday give the post's text only one job at a time.
+
+def detail_smart(jid):
+    token, _, pid = jid[3:].rpartition(":")
+    d = get_json(f"https://api.smartrecruiters.com/v1/companies/{token}/postings/{pid}")
+    sec = (d.get("jobAd") or {}).get("sections") or {}
+    return "\n".join((sec.get(k) or {}).get("text") or "" for k in ("jobDescription", "qualifications", "additionalInformation"))
+
+
+def detail_workday(url):
+    m = re.match(r"https://([^.]+)\.(wd\d+)\.myworkdayjobs\.com/en-US/([^/]+)(/.*)$", url)
+    d = get_json(f"https://{m.group(1)}.{m.group(2)}.myworkdayjobs.com/wday/cxs/{m.group(1)}/{m.group(3)}{m.group(4)}", ua=BROWSER_UA)
+    return (d.get("jobPostingInfo") or {}).get("jobDescription") or ""
+
+
+SMART_DETAILS, WORKDAY_DETAILS = 260, 70   # posts opened per run
+
+
+def fill_details(jobs, state):
+    """Opens the newest posts whose text has not been read yet and keeps the facts for later runs."""
+    memo = state.setdefault("details", {})
+    todo = {"sr": [], "wd": []}
+    for j in jobs:
+        b = j["id"].split(":")[0]
+        if b in todo and j["id"] not in memo:
+            todo[b].append(j)
+
+    def read(j):
+        try:
+            body = detail_smart(j["id"]) if j["id"].startswith("sr:") else detail_workday(j["u"])
+            x = add_facts({"t": j["t"], "pf": j["pf"], "lv": j["lv"], "l": j["l"], "sal": j.get("sal")}, facts.plain(body))
+            memo[j["id"]] = {k: x[k] for k in ("sk", "yr", "la", "sal", "lv") if x.get(k)}
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410, 403):
+                memo[j["id"]] = {}
+            return e.code
+        except Exception:
+            return 1
+        return 0
+
+    def workday():
+        bad = 0
+        for j in todo["wd"][:WORKDAY_DETAILS]:
+            bad = bad + 1 if read(j) else 0
+            if bad >= 4:
+                break
+            time.sleep(1)
+
+    with cf.ThreadPoolExecutor(6) as pool:
+        w = pool.submit(workday)
+        list(pool.map(read, todo["sr"][:SMART_DETAILS]))
+        w.result()
+    for j in jobs:
+        for k, v in (memo.get(j["id"]) or {}).items():
+            if not j.get(k) or k == "lv":
+                j[k] = v
+    ids = {j["id"] for j in jobs}
+    for k in [k for k in memo if k not in ids]:
+        del memo[k]
 
 
 COUNTRY_CODES = {"in": "India", "us": "United States", "gb": "United Kingdom", "uk": "United Kingdom",
@@ -880,7 +1256,87 @@ def board_at_feed(code, url, place):
         if not m or not link:
             continue
         j = norm_job(code, hid(link), m.group(1), m.group(2), place, link.split("?")[0], posted=when(e),
-                     salary=salary_text(m.group(3) or ""))
+                     salary=None if "RON" in (m.group(3) or "") else salary_text(m.group(3) or ""), desc=e.get("summary") or e.get("description"))
+        if j:
+            out.append(j)
+    return out
+
+
+def feed_entries(url):
+    entries, err = fetch_feed(url)
+    if err and not entries:
+        raise RuntimeError(err)
+    return entries
+
+
+def body_of(e):
+    return (e.get("content") or [{}])[0].get("value") or e.get("summary") or ""
+
+
+def board_fossunited():
+    """Open source jobs in India: "Role at Company", the place is in the text."""
+    out = []
+    for e in feed_entries("https://fossunited.org/jobs/rss.xml"):
+        t, body = text(e.get("title")), body_of(e)
+        company = text(e.get("author") or "")
+        role = t[:-len(f" at {company}")] if company and t.endswith(f" at {company}") else t.rpartition(" at ")[0] or t
+        place = re.search(r"Location:\s*(?:</strong>)?\s*([^<\n]{2,80})", html.unescape(body), re.I)
+        j = norm_job("fu", hid(e.get("link", "")), role, company or t.rpartition(" at ")[2], (text(place.group(1)) if place else "") or "India",
+                     e.get("link"), posted=when(e), desc=body, extra_place="India")
+        if j:
+            out.append(j)
+    return out
+
+
+def board_pythonjobs():
+    """python.org: "Role, Company", the first line of the text is the place."""
+    out = []
+    for e in feed_entries("https://www.python.org/jobs/feed/rss/"):
+        role, _, company = text(e.get("title")).rpartition(", ")
+        body = body_of(e)
+        place = text(re.split(r"[\n<]", body.strip(), maxsplit=1)[0])[:80]
+        j = norm_job("py", hid(e.get("link", "")), role, company, place, e.get("link"), posted=when(e), remote="remote" in place.lower(), desc=body)
+        if j:
+            out.append(j)
+    return out
+
+
+def board_dribbble():
+    out = []
+    for e in feed_entries("https://dribbble.com/jobs.rss"):
+        m = re.match(r"^(.*?) is hiring (?:for a position of |an? )?(.*?)(?: in (.+)| \((?:remote|anywhere)\))?$", text(e.get("title")), re.I)
+        if not m:
+            continue
+        place = m.group(3) or "Remote"
+        j = norm_job("db", hid(e.get("link", "").split("?")[0]), m.group(2), m.group(1), place, e.get("link", "").split("?")[0],
+                     posted=when(e), remote=not m.group(3) or "remote" in place.lower())
+        if j:
+            out.append(j)
+    return out
+
+
+def board_railsjobs():
+    out = []
+    for e in feed_entries("https://jobs.rubyonrails.org/jobs.rss"):
+        role, _, company = text(e.get("title")).rpartition(" at ")
+        body = body_of(e)
+        place = re.search(r"(?:Location|Based in|Office):?\s*(?:</\w+>)?\s*([^<\n]{3,80})", html.unescape(body))
+        if not place:
+            continue
+        j = norm_job("rb", hid(e.get("link", "")), role, company, text(place.group(1)), e.get("link"), posted=when(e), desc=body)
+        if j:
+            out.append(j)
+    return out
+
+
+def board_cyberjobsite():
+    """Cybersecurity jobs in the UK: "Recruiter: Role", the text ends with the place."""
+    out = []
+    for e in feed_entries("https://www.cybersecurityjobsite.com/jobsrss/"):
+        company, _, role = text(e.get("title")).partition(": ")
+        lines = [x.strip() for x in facts.plain(body_of(e)).split("\n") if x.strip()]
+        link = e.get("link", "").split("?")[0]
+        j = norm_job("cj", hid(link), role, company.rstrip("."), lines[-1] if lines and len(lines[-1]) < 50 else "United Kingdom", link, posted=when(e), extra_place="United Kingdom")
         if j:
             out.append(j)
     return out
@@ -1286,7 +1742,6 @@ BOARDS = {
     "j-jobicy": (2, board_jobicy),
     "j-wwr": (1, board_wwr),
     "j-workingnomads": (3, board_workingnomads),
-    "j-arbeitnow": (3, board_arbeitnow),
     "j-rwfa": (1, lambda: board_rss_at("rw", "https://www.realworkfromanywhere.com/rss.xml", "Worldwide", True)),
     "j-nodesk": (2, lambda: board_rss_at("nd", "https://nodesk.co/remote-jobs/index.xml", "Worldwide", True)),
     "j-berlinstartupjobs": (3, lambda: board_rss_at("bs", "https://berlinstartupjobs.com/feed/", "Berlin, Germany", False)),
@@ -1296,6 +1751,15 @@ BOARDS = {
     "j-germantechjobs": (3, lambda: board_at_feed("gt", "https://germantechjobs.de/rss", "Germany")),
     "j-devitjobs-nl": (3, lambda: board_at_feed("dn", "https://devitjobs.nl/rss", "Netherlands")),
     "j-swissdevjobs": (6, lambda: board_at_feed("sw", "https://swissdevjobs.ch/rss", "Switzerland")),
+    "j-devitjobs-uk": (3, lambda: board_at_feed("du", "https://devitjobs.uk/rss", "United Kingdom")),
+    "j-devitjobs-us": (3, lambda: board_at_feed("dw", "https://devitjobs.us/rss", "United States")),
+    "j-devitjobs-fr": (3, lambda: board_at_feed("df", "https://devitjobs.fr/rss", "France")),
+    "j-devjob-ro": (6, lambda: board_at_feed("dj", "https://devjob.ro/rss", "Romania")),
+    "j-fossunited": (6, board_fossunited),
+    "j-pythonjobs": (6, board_pythonjobs),
+    "j-dribbble": (3, board_dribbble),
+    "j-railsjobs": (6, board_railsjobs),
+    "j-cyberjobsite": (3, board_cyberjobsite),
     "j-solidjobs": (3, board_solidjobs),
     "j-remoteworker-uk": (3, lambda: board_dash_feed("ru", "https://remoteworker.co.uk/feeds/all.xml", "United Kingdom", True)),
     "j-jobspresso": (3, board_jobspresso),
@@ -1312,16 +1776,41 @@ BOARDS = {
 }
 COMPANY_HOURS = 3
 # Bump when the rules that turn a posting into a job change, so every board is read again at once.
-JOB_RULES = 4
-WORKDAY_PER_RUN = 16
+JOB_RULES = 5
 ATS = {"greenhouse": board_greenhouse, "lever": board_lever, "ashby": board_ashby, "smartrecruiters": board_smartrecruiters,
-       "workday": board_workday}
+       "workday": board_workday, "recruitee": board_recruitee, "personio": board_personio, "teamtailor": board_teamtailor,
+       "workable": board_workable, "breezy": board_breezy, "pinpoint": board_pinpoint,
+       "keka": board_keka, "zoho": board_zoho}
+# Systems that answer 429 to side by side reading: a few boards per run, in turn, the most overdue first.
+SLOW = {"workday": (16, 2), "workable": (45, 1.6), "zoho": (45, 0.5)}
 
 
 # ATS boards that always answer with every open job, so a missing one is closed.
-FULL_BOARDS = {"gh": "greenhouse", "lv": "lever", "ab": "ashby"}
+FULL_BOARDS = {"gh": "greenhouse", "lv": "lever", "ab": "ashby", "rc": "recruitee", "pe": "personio", "wk": "workable",
+               "bz": "breezy", "pp": "pinpoint", "kk": "keka"}
 CLOSED_DAYS = 45
 REPOST_DAYS = 21
+
+
+READ_MINUTES = 10   # a first pass over thousands of boards must not outlast the job: the rest is read next hour
+TASKS = {}
+
+
+def read_some(keys, until):
+    """Reads some of the boards in TASKS, a few side by side. Runs in its own process."""
+    out = {}
+
+    def one(key):
+        if time.time() > until:
+            return
+        try:
+            out[key] = (TASKS[key](), None)
+        except Exception as ex:
+            out[key] = (None, f"{type(ex).__name__}: {str(ex)[:120]}")
+
+    with cf.ThreadPoolExecutor(8) as pool:
+        list(pool.map(one, keys))
+    return out
 
 
 def build_jobs(state, sources):
@@ -1330,17 +1819,19 @@ def build_jobs(state, sources):
     companies = load(os.path.join(HERE, "companies.json"), [])
     live_ids = {s["id"] for s in sources if s["tab"] == "jobs"}
     tasks = {}
-    workday = []
+    slow = {a: [] for a in SLOW}
     for c in companies:
         key = f"co:{c['ats']}:{c['token']}"
         st = boards.get(key) or {}
-        if NOW - st.get("at", 0) >= COMPANY_HOURS * 3600 - 300 or st.get("v") != JOB_RULES:
-            if c["ats"] == "workday":
-                workday.append((st.get("at", 0), key, c))
+        # Boards with little for us are read less often.
+        hours = COMPANY_HOURS if st.get("n", 9) >= 5 else COMPANY_HOURS * 2
+        if NOW - st.get("at", 0) >= hours * 3600 - 300 or st.get("v") != JOB_RULES:
+            if c["ats"] in SLOW:
+                slow[c["ats"]].append((st.get("at", 0), key, c))
             else:
                 tasks[key] = (lambda c=c: ATS[c["ats"]](c["token"], c.get("name")))
-    # Workday answers 429 when its sites are read side by side, so read the most overdue few, in turn.
-    workday = sorted(workday, key=lambda t: t[0])[:WORKDAY_PER_RUN]
+    slow = {a: sorted(v, key=lambda t: t[0])[:SLOW[a][0]] for a, v in slow.items()}
+    started = time.time()
     for sid, (hours, fn) in BOARDS.items():
         if sid not in live_ids:
             continue
@@ -1349,25 +1840,37 @@ def build_jobs(state, sources):
             tasks[sid] = fn
     results = {}
 
-    def read_workday():
-        for i, (_, key, c) in enumerate(workday):
+    def read_slow(ats):
+        for i, (_, key, c) in enumerate(slow[ats]):
             if i:
-                time.sleep(2)
+                time.sleep(SLOW[ats][1])
             try:
-                results[key] = (board_workday(c["token"], c.get("name")), None)
+                results[key] = (ATS[ats](c["token"], c.get("name")), None)
             except Exception as ex:
                 results[key] = (None, f"{type(ex).__name__}: {str(ex)[:120]}")
+                if "429" in str(ex):
+                    time.sleep(20)
 
-    with cf.ThreadPoolExecutor(10) as pool:
-        wd = pool.submit(read_workday)
-        futs = {pool.submit(fn): key for key, fn in tasks.items()}
-        for f in cf.as_completed(futs):
-            key = futs[f]
-            try:
-                results[key] = (f.result(), None)
-            except Exception as ex:
-                results[key] = (None, f"{type(ex).__name__}: {str(ex)[:120]}")
-        wd.result()
+    # Most overdue first, and the hiring systems mixed, so none is hit by all readers at once.
+    order = sorted(tasks, key=lambda k: ((boards.get(k) or {}).get("at", 0) // 3600, hid(k)))
+    READ_BEFORE.clear()
+    for key, st in boards.items():
+        if st.get("v") == JOB_RULES:
+            for j in st.get("jobs") or []:
+                READ_BEFORE[j["id"]] = {k: j[k] for k in ("sk", "yr", "la", "sal", "lv") if j.get(k)}
+    TASKS.clear()
+    TASKS.update(tasks)
+    workers = max(2, os.cpu_count() or 2)
+    until = started + READ_MINUTES * 60
+    # Reading the posts for facts is work for the processor, so it is shared by all of them. The tasks
+    # are handed over by forking, which must happen before any thread starts.
+    with cf.ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("fork")) as pool:
+        futs = [pool.submit(read_some, order[n::workers], until) for n in range(workers)]
+        with cf.ThreadPoolExecutor(len(slow)) as side:
+            list(side.map(read_slow, slow))
+        for f in futs:
+            results.update(f.result())
+    log(f"boards read {len(results)}, left for the next run {len(order) + sum(map(len, slow.values())) - len(results)}, {time.time() - started:.0f} s")
     # Boards read before under today's rules and read again now: a job missing from these is really gone,
     # not dropped by a change in our own matching.
     compared = {key for key, (jobs, _) in results.items() if jobs is not None and (boards.get(key) or {}).get("v") == JOB_RULES}
@@ -1440,11 +1943,14 @@ def build_jobs(state, sources):
         if k not in best:
             best[k] = j
     jobs = [j for j in best.values() if j["seen"] >= NOW - JOB_DAYS * DAY]
-    companies_in = {"uk": {j["c"] for j in jobs if "uk" in j["rg"]}, "nl": {j["c"] for j in jobs if "nl" in j.get("cn", [])}}
-    sp = sponsors.update(state, companies_in, NOW, log)
-    on = {code: set(sp.get(code) or []) for code in ("uk", "nl")}
+    jobs.sort(key=lambda j: (j["seen"], j["ts"]), reverse=True)
+    fill_details(jobs, state)
+    companies_in = {"uk": {j["c"] for j in jobs if "uk" in j["rg"]}, "nl": {j["c"] for j in jobs if "nl" in j.get("cn", [])},
+                    "us": {j["c"] for j in jobs if "us" in j["rg"]}}
+    sp = sponsors.update(state, companies_in, NOW, log, {c.get("name") for c in companies if c.get("known")})
+    on = {code: set(sp.get(code) or []) for code in ("uk", "nl", "us")}
     for j in jobs:
-        vs = [code for code in ("uk", "nl") if j["c"] in on[code] and (code in j["rg"] or code in j.get("cn", []))]
+        vs = [code for code in ("uk", "nl", "us") if j["c"] in on[code] and (code in j["rg"] or code in j.get("cn", []))]
         if vs:
             j["vs"] = vs
         pay = pay_range(j.get("sal"))
@@ -1459,7 +1965,7 @@ def build_jobs(state, sources):
 def main():
     os.makedirs(OUT, exist_ok=True)
     sources = load(os.path.join(HERE, "sources.json"), [])
-    state = load(os.path.join(PREV, "state.json"), {})
+    state = load_gz(os.path.join(PREV, "state.json.gz")) or load(os.path.join(PREV, "state.json"), {})
     if state.get("v") != STATE_VERSION:
         state = {"v": STATE_VERSION}
 
@@ -1487,7 +1993,7 @@ def main():
         data = {"updated": NOW, "pf": g}
         for tab, items in tabs.items():
             data[tab] = [{k: v for k, v in i.items() if k != "pf"} for i in items if g in i["pf"]]
-        gj = [j for j in jobs if g in j["pf"]][:JOB_CAP]
+        gj = pick_jobs(jobs, g)
         data["jobs"] = [{k: v for k, v in j.items() if k not in ("pf",)} for j in gj]
         save(f"p-{g}.json", data)
     save("all.json", {"updated": NOW, **{t: items for t, items in tabs.items()}})
@@ -1502,6 +2008,7 @@ def main():
                 st = [v for k, v in boards.items() if k.startswith("co:")]
                 ok = any(not v.get("err") for v in st)
                 n = sum(v.get("n", 0) for v in st)
+                s["name"], s["desc"] = "Company career pages", f"Openings straight from {len({j['ck'] for j in jobs if j['src'] == 'j-companies'}):,} employers"
                 err = None if ok else "no company board answered"
             else:
                 st = boards.get(s["id"]) or {}
@@ -1527,7 +2034,17 @@ def main():
     meta["open"] = {g: sum(1 for j in jobs if g in j["pf"]) for g in roles.GROUP_IDS}
     save("closed.json", {"updated": NOW, "ids": sorted(state.get("closed", {}))})
     save("meta.json", meta)
-    save("state.json", state)
+    # What the pay screen needs beside today's openings, and who the openings come from.
+    save("pay.json", load(os.path.join(HERE, "pay_official.json"), {}))
+    firms = {}
+    for j in jobs:
+        if j["src"] == "j-companies":
+            f = firms.setdefault(j["ck"], [j["ck"], j["c"], 0, set()])
+            f[2] += 1
+            f[3].update(j["rg"])
+    save("companies.json", {"updated": NOW, "companies": [[k, c, n, sorted(r)] for k, c, n, r in sorted(firms.values(), key=lambda f: f[1].lower())]})
+    with gzip.open(os.path.join(OUT, "state.json.gz"), "wt", compresslevel=6) as f:
+        json.dump(state, f, ensure_ascii=False, separators=(",", ":"))
 
     counts = {g: 0 for g in roles.GROUP_IDS}
     for j in jobs:
@@ -1563,7 +2080,7 @@ def main():
         f.write("\n".join(report) + "\n")
         f.write("\n## Company boards\n\n")
         for k, v in sorted(boards.items()):
-            if k.startswith("co:"):
+            if k.startswith("co:") and v.get("err"):
                 f.write(f"- {k}: {v.get('n', 0)} {v.get('err') or ''}\n")
     log(open(os.path.join(OUT, "report.md")).read()[:6000])
 

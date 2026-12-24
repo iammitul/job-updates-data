@@ -4070,22 +4070,6 @@
   "on": true
  },
  {
-  "id": "j-arbeitnow",
-  "name": "Arbeitnow",
-  "tab": "jobs",
-  "group": "Europe",
-  "home": "https://www.arbeitnow.com",
-  "desc": "Jobs in Germany and Europe",
-  "url": "",
-  "pf": [
-   "all"
-  ],
-  "rg": [
-   "eu"
-  ],
-  "on": true
- },
- {
   "id": "j-berlinstartupjobs",
   "name": "Berlin Startup Jobs",
   "tab": "jobs",
@@ -11988,6 +11972,147 @@
   ],
   "rg": [
    "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-devitjobs-uk",
+  "name": "DevITjobs UK",
+  "tab": "jobs",
+  "group": "UK",
+  "home": "https://devitjobs.uk/",
+  "desc": "Tech jobs in the UK with salaries",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-devitjobs-us",
+  "name": "DevITjobs US",
+  "tab": "jobs",
+  "group": "US",
+  "home": "https://devitjobs.us/",
+  "desc": "Tech jobs in the US with salaries",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-devitjobs-fr",
+  "name": "DevITjobs France",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://devitjobs.fr/",
+  "desc": "Tech jobs in France with salaries",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-devjob-ro",
+  "name": "DevJob.ro",
+  "tab": "jobs",
+  "group": "Europe",
+  "home": "https://devjob.ro/",
+  "desc": "Tech jobs in Romania with salaries",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "eu"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-fossunited",
+  "name": "FOSS United",
+  "tab": "jobs",
+  "group": "India",
+  "home": "https://fossunited.org/jobs",
+  "desc": "Open source jobs in India",
+  "url": "",
+  "pf": [
+   "all"
+  ],
+  "rg": [
+   "in"
+  ],
+  "on": true
+ },
+ {
+  "id": "j-pythonjobs",
+  "name": "Python.org jobs",
+  "tab": "jobs",
+  "group": "Field boards",
+  "home": "https://www.python.org/jobs/",
+  "desc": "Python jobs, checked by volunteers",
+  "url": "",
+  "pf": [
+   "dev",
+   "data",
+   "ai",
+   "cloud"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-dribbble",
+  "name": "Dribbble",
+  "tab": "jobs",
+  "group": "Field boards",
+  "home": "https://dribbble.com/jobs",
+  "desc": "Design jobs",
+  "url": "",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-railsjobs",
+  "name": "Ruby on Rails jobs",
+  "tab": "jobs",
+  "group": "Field boards",
+  "home": "https://jobs.rubyonrails.org/",
+  "desc": "The official Rails job board",
+  "url": "",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "j-cyberjobsite",
+  "name": "CyberSecurityJobsite",
+  "tab": "jobs",
+  "group": "Field boards",
+  "home": "https://www.cybersecurityjobsite.com/",
+  "desc": "Security jobs, mostly UK",
+  "url": "",
+  "pf": [
+   "security"
+  ],
+  "rg": [
+   "uk"
   ],
   "on": true
  },
