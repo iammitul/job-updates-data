@@ -10,10 +10,12 @@ publisher's or employer's site.
 import sys, os, re, json, time, html, hashlib, calendar, urllib.request, urllib.parse, urllib.error
 import html.entities as HE
 import concurrent.futures as cf
+import statistics
 import feedparser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import picks
+import sponsors
 import roles
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -484,6 +486,73 @@ def money(lo, hi, cur="USD", period=""):
     if a and b and a != b:
         return f"{sym}{a}–{sym}{b}{per}"
     return f"{sym}{a or b}{per}"
+
+
+PAY_NUM = re.compile(r"(\d[\d.,]*)\s*(K|L|Cr|M)?(?![A-Za-z])", re.I)
+PAY_CUR = [("CA$", "CAD"), ("C$", "CAD"), ("A$", "AUD"), ("S$", "SGD"), ("US$", "USD"), ("$", "USD"), ("£", "GBP"),
+           ("€", "EUR"), ("₹", "INR"), ("CHF", "CHF"), ("PLN", "PLN"), ("SEK", "SEK"), ("USD", "USD"), ("GBP", "GBP"),
+           ("EUR", "EUR"), ("INR", "INR")]
+PAY_YEAR = {"USD": (15e3, 2e6), "GBP": (12e3, 1e6), "EUR": (12e3, 1e6), "INR": (1e5, 5e7), "CAD": (15e3, 2e6),
+            "AUD": (15e3, 2e6), "SGD": (12e3, 2e6), "CHF": (20e3, 1e6), "PLN": (30e3, 2e6), "SEK": (1.5e5, 5e6)}
+
+
+def pay_range(sal):
+    """"$135K – $180K" gives (135000, 180000, "USD"). Yearly pay only: hourly, daily and monthly give None."""
+    if not sal or re.search(r"/\s*(hr|h|hour|mo|month|day|wk|week)|per (hour|month|day|week)|hourly|monthly|daily", sal, re.I):
+        return None
+    cur = next((c for sign, c in PAY_CUR if sign in sal), None)
+    if not cur:
+        return None
+    vals = []
+    for num, unit in PAY_NUM.findall(sal):
+        n = num.rstrip(".,")
+        u = (unit or "").upper()
+        # "93.5K" has a decimal point; "70.000" and "70,000" have a thousands mark.
+        if not u and re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+", n):
+            n = re.sub(r"[.,]", "", n)
+        try:
+            v = float(n.replace(",", ""))
+        except ValueError:
+            continue
+        vals.append(v * {"K": 1e3, "L": 1e5, "CR": 1e7, "M": 1e6}.get(u, 1))
+    if not vals:
+        return None
+    lo, hi = min(vals[:2]), max(vals[:2])
+    a, b = PAY_YEAR[cur]
+    if lo < a or hi > b or hi > lo * 4:
+        return None
+    return int(lo), int(hi), cur
+
+
+# The currency that speaks for each region, and how many jobs a figure needs before it is shown.
+PAY_REGION = {"us": "USD", "uk": "GBP", "eu": "EUR", "in": "INR"}
+PAY_MIN = 8
+
+
+def pay_table(jobs):
+    """Usual yearly pay per field and region from the openings that show pay: the middle of the
+    ranges, for everyone and for each level with enough jobs. {"marketing": {"us": {"n": 70, "m": 175000, ...}}}"""
+    out = {}
+    for g in roles.GROUP_IDS:
+        for rg, cur in PAY_REGION.items():
+            mids = [((j["pa"][0] + j["pa"][1]) / 2, j["lv"]) for j in jobs
+                    if g in j["pf"] and rg in j["rg"] and j.get("pa") and j.get("pc") == cur]
+            if len(mids) < PAY_MIN:
+                continue
+            vals = sorted(v for v, _ in mids)
+            row = {"n": len(vals), "m": int(statistics.median(vals)), "lo": int(vals[int(0.1 * (len(vals) - 1))]),
+                   "hi": int(vals[int(0.9 * (len(vals) - 1))])}
+            levels = {}
+            for lv in ("entry", "mid", "senior"):
+                part = [v for v, l in mids if l == lv]
+                if len(part) >= PAY_MIN:
+                    levels[lv] = [int(statistics.median(part)), len(part)]
+            # A few very high paying employers can push mid above senior. Then only the overall figure is fair.
+            steps = [v[0] for v in levels.values()]
+            if steps == sorted(steps):
+                row.update(levels)
+            out.setdefault(g, {})[rg] = row
+    return out
 
 
 def board_greenhouse(token, name):
@@ -1248,6 +1317,12 @@ ATS = {"greenhouse": board_greenhouse, "lever": board_lever, "ashby": board_ashb
        "workday": board_workday}
 
 
+# ATS boards that always answer with every open job, so a missing one is closed.
+FULL_BOARDS = {"gh": "greenhouse", "lv": "lever", "ab": "ashby"}
+CLOSED_DAYS = 45
+REPOST_DAYS = 21
+
+
 def build_jobs(state, sources):
     """Reads the boards that are due, keeps the rest from the last run, and returns every open job."""
     boards = state.setdefault("boards", {})
@@ -1292,6 +1367,9 @@ def build_jobs(state, sources):
             except Exception as ex:
                 results[key] = (None, f"{type(ex).__name__}: {str(ex)[:120]}")
         wd.result()
+    # Boards read before under today's rules and read again now: a job missing from these is really gone,
+    # not dropped by a change in our own matching.
+    compared = {key for key, (jobs, _) in results.items() if jobs is not None and (boards.get(key) or {}).get("v") == JOB_RULES}
     for key, (jobs, err) in results.items():
         st = boards.setdefault(key, {})
         st["err"] = err
@@ -1308,6 +1386,7 @@ def build_jobs(state, sources):
 
     known = state.setdefault("jobs_seen", {})      # job id -> first time we saw it
     first_run = not known
+    roles_seen = state.setdefault("roles_seen", {})  # company + title + place -> [first time, id, last time]
     out = {}
     for key, st in boards.items():
         sid = "j-companies" if key.startswith("co:") else key
@@ -1331,9 +1410,28 @@ def build_jobs(state, sources):
             if j2["seen"] > j2["ts"] + LATE_SECS and j2["ts"] > 1:
                 j2["seen"] = j2["ts"] + LATE_SECS
             out[jid] = j2
-    # Drop ids no board lists any more, so the memory does not grow forever.
+    # Openings gone from a company's own board are closed. Only boards that list everything they have
+    # open count: a job leaving an RSS feed says nothing. The app tells people when a saved job closes.
+    closed = state.setdefault("closed", {})
     for jid in [k for k in known if k not in out]:
+        ats, _, rest = jid.partition(":")
+        if ats in FULL_BOARDS and f"co:{FULL_BOARDS[ats]}:{rest.rpartition(':')[0]}" in compared:
+            closed[jid] = NOW
+        # Drop ids no board lists any more, so the memory does not grow forever.
         del known[jid]
+    for jid in [k for k, t in closed.items() if k in out or NOW - t > CLOSED_DAYS * DAY]:
+        del closed[jid]
+    # The same role put up again under a new id: remember when it first appeared.
+    for jid, j in out.items():
+        if j["src"] != "j-companies":
+            continue
+        k = hid(f"{j['ck']}|{title_key(j['t'])}|{j['l'].lower()}")
+        first, last_id, _ = roles_seen.get(k) or [j["ts"], jid, NOW]
+        if last_id != jid and first < j["ts"] - REPOST_DAYS * DAY:
+            j["rp"] = first
+        roles_seen[k] = [min(first, j["ts"]), last_id if first < j["ts"] else jid, NOW]
+    for k in [k for k, v in roles_seen.items() if NOW - v[2] > 180 * DAY]:
+        del roles_seen[k]
     # The same opening on a company board and an aggregator: keep the company board's copy.
     best = {}
     for j in sorted(out.values(), key=lambda j: (j["src"] != "j-companies", j["seen"])):
@@ -1341,6 +1439,16 @@ def build_jobs(state, sources):
         if k not in best:
             best[k] = j
     jobs = [j for j in best.values() if j["seen"] >= NOW - JOB_DAYS * DAY]
+    companies_in = {"uk": {j["c"] for j in jobs if "uk" in j["rg"]}, "nl": {j["c"] for j in jobs if "nl" in j.get("cn", [])}}
+    sp = sponsors.update(state, companies_in, NOW, log)
+    on = {code: set(sp.get(code) or []) for code in ("uk", "nl")}
+    for j in jobs:
+        vs = [code for code in ("uk", "nl") if j["c"] in on[code] and (code in j["rg"] or code in j.get("cn", []))]
+        if vs:
+            j["vs"] = vs
+        pay = pay_range(j.get("sal"))
+        if pay:
+            j["pa"], j["pc"] = [pay[0], pay[1]], pay[2]
     jobs.sort(key=lambda j: (j["seen"], j["ts"]), reverse=True)
     return jobs
 
@@ -1414,6 +1522,8 @@ def main():
         report.append(f"| {s['tab']} | {s['id']} | {'ok' if ok else 'FAIL'} | {n} | {s.get('_kept', '')} | {(err or '')[:80]} |")
     save("sources.json", {"updated": NOW, "groups": [{"id": g, "name": n} for g, n in roles.GROUPS], "sources": out_sources})
     meta = load(os.path.join(HERE, "meta.json"), {"latest": 1, "minimum": 1})
+    meta["pay"] = pay_table(jobs)
+    save("closed.json", {"updated": NOW, "ids": sorted(state.get("closed", {}))})
     save("meta.json", meta)
     save("state.json", state)
 
