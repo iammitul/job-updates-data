@@ -11990,5 +11990,2868 @@
    "eu"
   ],
   "on": true
+ },
+ {
+  "id": "n-department-of-product",
+  "name": "Department of Product",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://departmentofproduct.substack.com/",
+  "desc": "Product news and how products are built",
+  "url": "https://departmentofproduct.substack.com/feed",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-growth-unhinged",
+  "name": "Growth Unhinged",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://www.growthunhinged.com/",
+  "desc": "Pricing and growth of software companies",
+  "url": "https://www.growthunhinged.com/feed",
+  "pf": [
+   "product",
+   "marketing",
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-the-beautiful-mess",
+  "name": "The Beautiful Mess",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://cutlefish.substack.com/",
+  "desc": "John Cutler on product teams",
+  "url": "https://cutlefish.substack.com/feed",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-one-knight-in-product",
+  "name": "One Knight in Product",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://www.oneknightinproduct.com/",
+  "desc": "Interviews with product people",
+  "url": "https://feed.podbean.com/oneknightinproduct/feed.xml",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-techcrunch-startups",
+  "name": "TechCrunch Startups",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://techcrunch.com/category/startups/",
+  "desc": "New products and startups",
+  "url": "https://techcrunch.com/category/startups/feed/",
+  "pf": [
+   "product",
+   "sales",
+   "finance",
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-airfocus",
+  "name": "Airfocus",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://airfocus.com/blog/",
+  "desc": "Product management",
+  "url": "https://airfocus.com/blog/rss.xml",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-productboard-blog",
+  "name": "Productboard Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.productboard.com/",
+  "desc": "Product planning and strategy",
+  "url": "https://www.productboard.com/feed",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-creator-economy",
+  "name": "Creator Economy",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://creatoreconomy.so/",
+  "desc": "AI and product by Peter Yang",
+  "url": "https://creatoreconomy.so/feed",
+  "pf": [
+   "product",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tech-eu",
+  "name": "Tech.eu",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://tech.eu/",
+  "desc": "European tech",
+  "url": "https://tech.eu/feed/",
+  "pf": [
+   "product",
+   "finance",
+   "sales",
+   "ai"
+  ],
+  "rg": [
+   "eu",
+   "uk"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-eu-startups",
+  "name": "EU-Startups",
+  "tab": "news",
+  "group": "Europe news",
+  "home": "https://www.eu-startups.com/",
+  "desc": "European startups",
+  "url": "https://www.eu-startups.com/feed/",
+  "pf": [
+   "product",
+   "finance",
+   "sales",
+   "ai",
+   "robotics"
+  ],
+  "rg": [
+   "eu",
+   "uk"
+  ],
+  "on": true
+ },
+ {
+  "id": "n-dbt-developer-blog",
+  "name": "dbt Developer Blog",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://docs.getdbt.com/blog",
+  "desc": "Analytics engineering in practice",
+  "url": "https://docs.getdbt.com/blog/rss.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-seattle-data-guy",
+  "name": "Seattle Data Guy",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://seattledataguy.substack.com/",
+  "desc": "Data engineering and consulting",
+  "url": "https://seattledataguy.substack.com/feed",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-data-science-weekly",
+  "name": "Data Science Weekly",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://datascienceweekly.substack.com/",
+  "desc": "Weekly data science links",
+  "url": "https://datascienceweekly.substack.com/feed",
+  "pf": [
+   "data",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-metabase-blog",
+  "name": "Metabase Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.metabase.com/blog/",
+  "desc": "Analytics and dashboards",
+  "url": "https://www.metabase.com/feed.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-motherduck-blog",
+  "name": "MotherDuck Blog",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://motherduck.com/blog/",
+  "desc": "DuckDB and analytics",
+  "url": "https://motherduck.com/rss.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-clickhouse-blog",
+  "name": "ClickHouse Blog",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://clickhouse.com/blog",
+  "desc": "Real-time analytics",
+  "url": "https://clickhouse.com/rss.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-confluent-blog",
+  "name": "Confluent Blog",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://www.confluent.io/blog/",
+  "desc": "Streaming data and Kafka",
+  "url": "https://www.confluent.io/rss.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-dagster-blog",
+  "name": "Dagster Blog",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://dagster.io/blog",
+  "desc": "Data pipelines",
+  "url": "https://dagster.io/rss.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-stats-and-r",
+  "name": "Stats and R",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://statsandr.com/",
+  "desc": "Statistics with R",
+  "url": "https://statsandr.com/index.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-our-world-in-data",
+  "name": "Our World in Data",
+  "tab": "news",
+  "group": "Research",
+  "home": "https://ourworldindata.org/",
+  "desc": "Research and charts on the world",
+  "url": "https://ourworldindata.org/atom.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tldr-data",
+  "name": "TLDR Data",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://tldr.tech/data",
+  "desc": "Daily data news in short",
+  "url": "https://tldr.tech/api/rss/data",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tableau-blog",
+  "name": "Tableau Blog",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://www.tableau.com/blog",
+  "desc": "Dashboards and data culture",
+  "url": "https://www.tableau.com/rss.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-airbnb-tech",
+  "name": "Airbnb Tech",
+  "tab": "news",
+  "group": "Engineering blogs",
+  "home": "https://medium.com/airbnb-engineering",
+  "desc": "Data and engineering at Airbnb",
+  "url": "https://medium.com/feed/airbnb-engineering",
+  "pf": [
+   "data",
+   "dev",
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-salestech-star",
+  "name": "SalesTech Star",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://salestechstar.com/",
+  "desc": "Sales technology news",
+  "url": "https://salestechstar.com/feed/",
+  "pf": [
+   "sales",
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "skip": "\\bappoints?\\b|\\bjoins\\b|\\badds [A-Z]\\w+ [A-Z]?\\w+ (?:to|as)\\b|\\bnamed\\b"
+ },
+ {
+  "id": "n-gong-blog",
+  "name": "Gong Blog",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://www.gong.io/blog/",
+  "desc": "What sales calls data shows",
+  "url": "https://www.gong.io/blog/rss.xml",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-customerthink",
+  "name": "CustomerThink",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://customerthink.com/",
+  "desc": "Customer experience",
+  "url": "https://customerthink.com/feed/",
+  "pf": [
+   "sales",
+   "marketing"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-rain-group",
+  "name": "RAIN Group",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://www.rainsalestraining.com/blog",
+  "desc": "Sales training research",
+  "url": "https://www.rainsalestraining.com/blog/rss.xml",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-cx-today",
+  "name": "CX Today",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://www.cxtoday.com/",
+  "desc": "CRM and customer experience news",
+  "url": "https://www.cxtoday.com/feed/",
+  "pf": [
+   "sales",
+   "marketing"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-cmswire",
+  "name": "CMSWire",
+  "tab": "news",
+  "group": "Marketing news",
+  "home": "https://www.cmswire.com/",
+  "desc": "Customer experience",
+  "url": "https://feeds2.feedburner.com/CMSWire",
+  "pf": [
+   "marketing",
+   "sales"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-modern-retail",
+  "name": "Modern Retail",
+  "tab": "news",
+  "group": "Marketing news",
+  "home": "https://www.modernretail.co/",
+  "desc": "Retail and commerce",
+  "url": "https://www.modernretail.co/feed/",
+  "pf": [
+   "marketing",
+   "sales"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-sales-enablement-collective",
+  "name": "Sales Enablement Collective",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://www.salesenablementcollective.com/",
+  "desc": "Sales enablement",
+  "url": "https://www.salesenablementcollective.com/rss/",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-revenue-operations-alliance",
+  "name": "Revenue Operations Alliance",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://www.revenueoperationsalliance.com/",
+  "desc": "RevOps",
+  "url": "https://www.revenueoperationsalliance.com/rss/",
+  "pf": [
+   "sales",
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-customer-success-collective",
+  "name": "Customer Success Collective",
+  "tab": "news",
+  "group": "Sales and GTM",
+  "home": "https://www.customersuccesscollective.com/",
+  "desc": "Customer success",
+  "url": "https://www.customersuccesscollective.com/rss/",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-kellblog",
+  "name": "Kellblog",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://kellblog.com/",
+  "desc": "Software sales and metrics",
+  "url": "https://kellblog.com/feed/",
+  "pf": [
+   "sales",
+   "product",
+   "marketing"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-tomasz-tunguz",
+  "name": "Tomasz Tunguz",
+  "tab": "news",
+  "group": "Writers",
+  "home": "https://tomtunguz.com/",
+  "desc": "Software sales and startup data",
+  "url": "https://tomtunguz.com/index.xml",
+  "pf": [
+   "sales",
+   "product",
+   "finance",
+   "ai"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-tldr-founders",
+  "name": "TLDR Founders",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://tldr.tech/",
+  "desc": "Daily news for founders in short",
+  "url": "https://tldr.tech/api/rss/founders",
+  "pf": [
+   "product",
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tldr-design",
+  "name": "TLDR Design",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://tldr.tech/design",
+  "desc": "Daily design news in short",
+  "url": "https://tldr.tech/api/rss/design",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-print-magazine",
+  "name": "Print Magazine",
+  "tab": "news",
+  "group": "Magazines",
+  "home": "https://www.printmag.com/",
+  "desc": "Graphic design",
+  "url": "https://www.printmag.com/feed/",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-core77",
+  "name": "Core77",
+  "tab": "news",
+  "group": "Magazines",
+  "home": "https://www.core77.com/",
+  "desc": "Industrial design",
+  "url": "https://feeds.feedburner.com/core77/blog",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-heydesigner",
+  "name": "Heydesigner",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://heydesigner.com/",
+  "desc": "Daily design links",
+  "url": "https://heydesigner.com/rss.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tldr-devops",
+  "name": "TLDR DevOps",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://tldr.tech/devops",
+  "desc": "Daily DevOps news in short",
+  "url": "https://tldr.tech/api/rss/devops",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tldr-marketing",
+  "name": "TLDR Marketing",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://tldr.tech/marketing",
+  "desc": "Daily marketing news in short",
+  "url": "https://tldr.tech/api/rss/marketing",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tldr-infosec",
+  "name": "TLDR InfoSec",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://tldr.tech/infosec",
+  "desc": "Daily security news in short",
+  "url": "https://tldr.tech/api/rss/infosec",
+  "pf": [
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tldr-fintech",
+  "name": "TLDR Fintech",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://tldr.tech/fintech",
+  "desc": "Daily fintech news in short",
+  "url": "https://tldr.tech/api/rss/fintech",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tldr-ai",
+  "name": "TLDR AI",
+  "tab": "news",
+  "group": "Industry news",
+  "home": "https://tldr.tech/ai",
+  "desc": "Daily AI news in short",
+  "url": "https://tldr.tech/api/rss/ai",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-new-atlas-robotics",
+  "name": "New Atlas Robotics",
+  "tab": "news",
+  "group": "Robotics news",
+  "home": "https://newatlas.com/robotics/",
+  "desc": "New robots",
+  "url": "https://newatlas.com/robotics/index.rss",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-automation-world",
+  "name": "Automation World",
+  "tab": "news",
+  "group": "Robotics news",
+  "home": "https://www.automationworld.com/",
+  "desc": "Factory automation",
+  "url": "https://www.automationworld.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "n-tech-xplore-robotics",
+  "name": "Tech Xplore Robotics",
+  "tab": "news",
+  "group": "Research",
+  "home": "https://techxplore.com/robotics-news/",
+  "desc": "Robotics research",
+  "url": "https://techxplore.com/rss-feed/robotics-news/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-humanoids-daily",
+  "name": "Humanoids Daily",
+  "tab": "news",
+  "group": "Robotics news",
+  "home": "https://www.humanoidsdaily.com/",
+  "desc": "Humanoid robots",
+  "url": "https://www.humanoidsdaily.com/feed.xml",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-the-verge-robots",
+  "name": "The Verge Robots",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://www.theverge.com/robot",
+  "desc": "Robots",
+  "url": "https://www.theverge.com/rss/robot/index.xml",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-personnel-today",
+  "name": "Personnel Today",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://www.personneltoday.com/",
+  "desc": "UK HR news",
+  "url": "https://www.personneltoday.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-tlnt",
+  "name": "TLNT",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://www.tlnt.com/",
+  "desc": "Talent management",
+  "url": "https://www.tlnt.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-hr-brew",
+  "name": "HR Brew",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://www.hr-brew.com/",
+  "desc": "Daily HR news",
+  "url": "https://www.hr-brew.com/feed",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-employee-benefit-news",
+  "name": "Employee Benefit News",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://www.benefitnews.com/",
+  "desc": "Benefits news",
+  "url": "https://www.benefitnews.com/feed?rss=true",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-recruiting-brainfood",
+  "name": "Recruiting Brainfood",
+  "tab": "news",
+  "group": "Newsletters",
+  "home": "https://recruitingbrainfood.substack.com/",
+  "desc": "Recruiting",
+  "url": "https://recruitingbrainfood.substack.com/feed",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-hrd-america",
+  "name": "HRD America",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://www.hcamag.com/",
+  "desc": "HR news and employment law",
+  "url": "https://www.hcamag.com/us/rss",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "us"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-thehrdirector",
+  "name": "theHRDIRECTOR",
+  "tab": "news",
+  "group": "HR news",
+  "home": "https://www.thehrdirector.com/",
+  "desc": "HR leadership",
+  "url": "https://www.thehrdirector.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [
+   "uk"
+  ],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "n-lwn",
+  "name": "LWN",
+  "tab": "news",
+  "group": "Newsrooms",
+  "home": "https://lwn.net/",
+  "desc": "Linux and open source",
+  "url": "https://lwn.net/headlines/rss",
+  "pf": [
+   "dev",
+   "cloud",
+   "security"
+  ],
+  "rg": [],
+  "on": true,
+  "skip": "^\\[\\$\\]"
+ },
+ {
+  "id": "t-woocommerce",
+  "name": "WooCommerce",
+  "tab": "tools",
+  "group": "Platforms",
+  "home": "https://developer.woocommerce.com/",
+  "desc": "New in WooCommerce",
+  "url": "https://developer.woocommerce.com/feed/",
+  "pf": [
+   "marketing",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-wordpress-news",
+  "name": "WordPress News",
+  "tab": "tools",
+  "group": "Platforms",
+  "home": "https://wordpress.org/news/",
+  "desc": "New in WordPress",
+  "url": "https://wordpress.org/news/feed/",
+  "pf": [
+   "marketing",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-mautic",
+  "name": "Mautic",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.mautic.org/",
+  "desc": "Open marketing automation",
+  "url": "https://mautic.org/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-ghost",
+  "name": "Ghost",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://ghost.org/changelog/",
+  "desc": "New in Ghost publishing",
+  "url": "https://ghost.org/changelog/rss/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-bing-webmaster-blog",
+  "name": "Bing Webmaster Blog",
+  "tab": "tools",
+  "group": "SEO tools",
+  "home": "https://blogs.bing.com/webmaster/",
+  "desc": "Bing search tools",
+  "url": "https://blogs.bing.com/webmaster/feed",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-meta-for-developers",
+  "name": "Meta for Developers",
+  "tab": "tools",
+  "group": "Platforms",
+  "home": "https://developers.facebook.com/blog/",
+  "desc": "Meta platform changes",
+  "url": "https://developers.facebook.com/blog/feed/",
+  "pf": [
+   "marketing",
+   "dev"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-plausible",
+  "name": "Plausible",
+  "tab": "tools",
+  "group": "SEO tools",
+  "home": "https://plausible.io/",
+  "desc": "Private web analytics",
+  "url": "https://plausible.io/blog/feed.xml",
+  "pf": [
+   "marketing",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-product-hunt-marketing",
+  "name": "Product Hunt Marketing",
+  "tab": "tools",
+  "group": "New launches",
+  "home": "https://www.producthunt.com/topics/marketing",
+  "desc": "New marketing tools",
+  "url": "https://www.producthunt.com/feed?category=marketing",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "perDay": 3,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-product-hunt-sales",
+  "name": "Product Hunt Sales",
+  "tab": "tools",
+  "group": "New launches",
+  "home": "https://www.producthunt.com/topics/sales",
+  "desc": "New sales tools",
+  "url": "https://www.producthunt.com/feed?category=sales",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "perDay": 3,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-product-hunt-design",
+  "name": "Product Hunt Design",
+  "tab": "tools",
+  "group": "New launches",
+  "home": "https://www.producthunt.com/topics/design-tools",
+  "desc": "New design tools",
+  "url": "https://www.producthunt.com/feed?category=design-tools",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "perDay": 3,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-product-hunt-hiring",
+  "name": "Product Hunt Hiring",
+  "tab": "tools",
+  "group": "New launches",
+  "home": "https://www.producthunt.com/topics/hiring",
+  "desc": "New hiring tools",
+  "url": "https://www.producthunt.com/feed?category=hiring",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "perDay": 3,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-zoho-crm",
+  "name": "Zoho CRM",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://help.zoho.com/portal/en/community/zoho-crm",
+  "desc": "New in Zoho CRM",
+  "url": "https://www.zoho.com/blog/crm/feed",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-clay",
+  "name": "Clay",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.clay.com/changelog",
+  "desc": "New in Clay",
+  "url": "https://www.clay.com/changelog/rss.xml",
+  "pf": [
+   "sales",
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-espocrm",
+  "name": "EspoCRM",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.espocrm.com/",
+  "desc": "Open source CRM",
+  "url": "https://www.espocrm.com/feed/",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-intercom-updates",
+  "name": "Intercom updates",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.intercom.com/changes/",
+  "desc": "New in Intercom",
+  "url": "https://www.intercom.com/changes/en/feed.xml",
+  "pf": [
+   "sales",
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-close-updates",
+  "name": "Close updates",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.close.com/changelog",
+  "desc": "New in Close CRM",
+  "url": "https://www.close.com/changelog/rss.xml",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-dynamics-365-sales",
+  "name": "Dynamics 365 Sales",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.microsoft.com/en-us/dynamics-365/blog/",
+  "desc": "New in Dynamics 365 Sales",
+  "url": "https://www.microsoft.com/en-us/dynamics-365/blog/product/dynamics-365-sales/feed/",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-workable",
+  "name": "Workable",
+  "tab": "tools",
+  "group": "HR software",
+  "home": "https://resources.workable.com/",
+  "desc": "Hiring software",
+  "url": "https://resources.workable.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-workday-newsroom",
+  "name": "Workday Newsroom",
+  "tab": "tools",
+  "group": "HR software",
+  "home": "https://newsroom.workday.com/",
+  "desc": "New from Workday",
+  "url": "https://newsroom.workday.com/press-releases?pagetemplate=rss",
+  "pf": [
+   "hr",
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product"
+ },
+ {
+  "id": "t-personio-developer-updates",
+  "name": "Personio developer updates",
+  "tab": "tools",
+  "group": "HR software",
+  "home": "https://developer.personio.de/changelog",
+  "desc": "API changes in Personio",
+  "url": "https://developer.personio.de/changelog.rss",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-hrtech-series",
+  "name": "HRTech Series",
+  "tab": "tools",
+  "group": "HR software",
+  "home": "https://techrseries.com/",
+  "desc": "HR technology launches",
+  "url": "https://techrseries.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "filter": "product",
+  "skip": "\\bappoints?\\b|\\bjoins\\b|\\badds [A-Z]\\w+ [A-Z]?\\w+ (?:to|as)\\b|\\bnamed\\b"
+ },
+ {
+  "id": "t-zoho-people",
+  "name": "Zoho People",
+  "tab": "tools",
+  "group": "HR software",
+  "home": "https://www.zoho.com/blog/people/",
+  "desc": "New in Zoho People",
+  "url": "https://www.zoho.com/blog/people/feed",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-zoho-recruit",
+  "name": "Zoho Recruit",
+  "tab": "tools",
+  "group": "HR software",
+  "home": "https://www.zoho.com/blog/recruit/",
+  "desc": "New in Zoho Recruit",
+  "url": "https://www.zoho.com/blog/recruit/feed",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-smartrecruiters",
+  "name": "SmartRecruiters",
+  "tab": "tools",
+  "group": "HR software",
+  "home": "https://www.smartrecruiters.com/",
+  "desc": "Hiring software",
+  "url": "https://www.smartrecruiters.com/blog/feed",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-arduino-blog",
+  "name": "Arduino Blog",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://blog.arduino.cc/",
+  "desc": "New from Arduino",
+  "url": "https://blog.arduino.cc/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-raspberry-pi-news",
+  "name": "Raspberry Pi News",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.raspberrypi.com/news/",
+  "desc": "New from Raspberry Pi",
+  "url": "https://www.raspberrypi.com/news/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-nvidia-robotics",
+  "name": "NVIDIA Robotics",
+  "tab": "tools",
+  "group": "Platforms",
+  "home": "https://blogs.nvidia.com/blog/category/robotics/",
+  "desc": "New robotics tools from NVIDIA",
+  "url": "https://blogs.nvidia.com/blog/category/robotics/feed/",
+  "pf": [
+   "robotics",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-nvidia-technical-blog-robotics",
+  "name": "NVIDIA Technical Blog Robotics",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://developer.nvidia.com/blog/category/robotics/",
+  "desc": "Robotics tools from NVIDIA",
+  "url": "https://developer.nvidia.com/blog/category/robotics/feed/",
+  "pf": [
+   "robotics",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-ros-community",
+  "name": "ROS community",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://www.openrobotics.org/",
+  "desc": "New ROS packages and releases",
+  "url": "https://discourse.openrobotics.org/c/general/8.rss",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-rerun",
+  "name": "Rerun",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://rerun.io/",
+  "desc": "See robot and sensor data",
+  "url": "https://rerun.io/blog/rss.xml",
+  "pf": [
+   "robotics",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-zephyr-project",
+  "name": "Zephyr Project",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://www.zephyrproject.org/",
+  "desc": "Open source embedded system",
+  "url": "https://www.zephyrproject.org/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-opencv",
+  "name": "OpenCV",
+  "tab": "tools",
+  "group": "Developer tools",
+  "home": "https://opencv.org/",
+  "desc": "Computer vision library",
+  "url": "https://opencv.org/feed/",
+  "pf": [
+   "robotics",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-freecad",
+  "name": "FreeCAD",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://blog.freecad.org/",
+  "desc": "Free 3D design for parts",
+  "url": "https://blog.freecad.org/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-kicad",
+  "name": "KiCad",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://www.kicad.org/blog/",
+  "desc": "Free circuit design",
+  "url": "https://www.kicad.org/blog/index.xml",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-seeed-studio",
+  "name": "Seeed Studio",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://www.seeedstudio.com/blog/",
+  "desc": "New boards",
+  "url": "https://www.seeedstudio.com/blog/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-sparkfun",
+  "name": "SparkFun",
+  "tab": "tools",
+  "group": "Product updates",
+  "home": "https://news.sparkfun.com/",
+  "desc": "New parts and boards",
+  "url": "https://news.sparkfun.com/feeds/news",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "t-autodesk-fusion",
+  "name": "Autodesk Fusion",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://www.autodesk.com/products/fusion-360/blog/",
+  "desc": "New in Autodesk Fusion",
+  "url": "https://www.autodesk.com/products/fusion-360/blog/feed/",
+  "pf": [
+   "robotics",
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-blender",
+  "name": "Blender",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://www.blender.org/news/",
+  "desc": "New in Blender",
+  "url": "https://www.blender.org/feed/",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-krita",
+  "name": "Krita",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://krita.org/",
+  "desc": "Free painting",
+  "url": "https://krita.org/en/index.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-gimp",
+  "name": "GIMP",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://www.gimp.org/news/",
+  "desc": "Free photo editing",
+  "url": "https://www.gimp.org/feeds/rss.xml",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-inkscape",
+  "name": "Inkscape",
+  "tab": "tools",
+  "group": "Design tools",
+  "home": "https://inkscape.org/news/",
+  "desc": "Free vector drawing",
+  "url": "https://inkscape.org/news/feed/",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-webkit",
+  "name": "WebKit",
+  "tab": "tools",
+  "group": "Platforms",
+  "home": "https://webkit.org/blog/",
+  "desc": "New in Safari",
+  "url": "https://webkit.org/feed/",
+  "pf": [
+   "design",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-web-dev",
+  "name": "web.dev",
+  "tab": "tools",
+  "group": "Platforms",
+  "home": "https://web.dev/",
+  "desc": "New on the web platform",
+  "url": "https://web.dev/static/blog/feed.xml",
+  "pf": [
+   "dev",
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-tailwind-css",
+  "name": "Tailwind CSS",
+  "tab": "tools",
+  "group": "Frameworks",
+  "home": "https://tailwindcss.com/blog",
+  "desc": "New in Tailwind",
+  "url": "https://tailwindcss.com/feeds/feed.xml",
+  "pf": [
+   "dev",
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "t-clickup",
+  "name": "ClickUp",
+  "tab": "tools",
+  "group": "Product tools",
+  "home": "https://clickup.com/changelog",
+  "desc": "New in ClickUp",
+  "url": "https://feedback.clickup.com/api/changelog/feed.rss",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-xero-blog",
+  "name": "Xero Blog",
+  "tab": "tools",
+  "group": "Accounting software",
+  "home": "https://blog.xero.com/",
+  "desc": "New in Xero",
+  "url": "https://blog.xero.com/feed/",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "filter": "product"
+ },
+ {
+  "id": "t-twenty-crm-releases",
+  "name": "Twenty CRM Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/twentyhq/twenty",
+  "desc": "Open source CRM",
+  "url": "https://github.com/twentyhq/twenty/releases.atom",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-frappe-hr-releases",
+  "name": "Frappe HR Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/frappe/hrms",
+  "desc": "Open source HR and payroll",
+  "url": "https://github.com/frappe/hrms/releases.atom",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-drake-releases",
+  "name": "Drake Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/RobotLocomotion/drake",
+  "desc": "Robot modelling and control",
+  "url": "https://github.com/RobotLocomotion/drake/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-nav2-releases",
+  "name": "Nav2 Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/ros-navigation/navigation2",
+  "desc": "Robot navigation",
+  "url": "https://github.com/ros-navigation/navigation2/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-isaac-sim-releases",
+  "name": "Isaac Sim Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/isaac-sim/IsaacSim",
+  "desc": "Robot simulation",
+  "url": "https://github.com/isaac-sim/IsaacSim/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-betaflight-releases",
+  "name": "Betaflight Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/betaflight/betaflight",
+  "desc": "Drone flight firmware",
+  "url": "https://github.com/betaflight/betaflight/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-platformio-releases",
+  "name": "PlatformIO Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/platformio/platformio-core",
+  "desc": "Embedded development",
+  "url": "https://github.com/platformio/platformio-core/releases.atom",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-tldraw-releases",
+  "name": "tldraw Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/tldraw/tldraw",
+  "desc": "Whiteboards for the web",
+  "url": "https://github.com/tldraw/tldraw/releases.atom",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-three-js-releases",
+  "name": "Three.js Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/mrdoob/three.js",
+  "desc": "3D on the web",
+  "url": "https://github.com/mrdoob/three.js/releases.atom",
+  "pf": [
+   "design",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-growthbook-releases",
+  "name": "GrowthBook Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/growthbook/growthbook",
+  "desc": "Feature flags and tests",
+  "url": "https://github.com/growthbook/growthbook/releases.atom",
+  "pf": [
+   "product",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "t-matomo-releases",
+  "name": "Matomo Releases",
+  "tab": "tools",
+  "group": "Releases",
+  "home": "https://github.com/matomo-org/matomo",
+  "desc": "Open web analytics",
+  "url": "https://github.com/matomo-org/matomo/releases.atom",
+  "pf": [
+   "marketing",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "changelog": true
+ },
+ {
+  "id": "l-random-nerd-tutorials",
+  "name": "Random Nerd Tutorials",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://randomnerdtutorials.com/",
+  "desc": "ESP32 and Arduino projects",
+  "url": "https://randomnerdtutorials.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-automatic-addison",
+  "name": "Automatic Addison",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://automaticaddison.com/",
+  "desc": "ROS 2 tutorials",
+  "url": "https://automaticaddison.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-how-to-mechatronics",
+  "name": "How To Mechatronics",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://howtomechatronics.com/",
+  "desc": "Build robots and machines",
+  "url": "https://howtomechatronics.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-make-magazine",
+  "name": "Make Magazine",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://makezine.com/",
+  "desc": "Maker projects",
+  "url": "https://makezine.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-learnopencv",
+  "name": "LearnOpenCV",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://learnopencv.com/",
+  "desc": "Computer vision lessons",
+  "url": "https://learnopencv.com/feed/",
+  "pf": [
+   "robotics",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-instrumentationtools",
+  "name": "InstrumentationTools",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://instrumentationtools.com/",
+  "desc": "PLC and instrumentation lessons",
+  "url": "https://instrumentationtools.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-makerguides",
+  "name": "Makerguides",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://www.makerguides.com/",
+  "desc": "Arduino and ESP32 guides",
+  "url": "https://www.makerguides.com/feed/",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-interrupt-by-memfault",
+  "name": "Interrupt by Memfault",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://interrupt.memfault.com/",
+  "desc": "Embedded lessons",
+  "url": "https://interrupt.memfault.com/feed.xml",
+  "pf": [
+   "robotics",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-the-brooks-group",
+  "name": "The Brooks Group",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://brooksgroup.com/sales-training-blog/",
+  "desc": "Sales training",
+  "url": "https://brooksgroup.com/feed/",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-hubspot-service-blog",
+  "name": "HubSpot Service Blog",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://blog.hubspot.com/service",
+  "desc": "Customer success lessons",
+  "url": "https://blog.hubspot.com/service/rss.xml",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-cognism",
+  "name": "Cognism",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://www.cognism.com/blog",
+  "desc": "Outbound lessons",
+  "url": "https://www.cognism.com/blog/rss.xml",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-salesforce-developers-blog",
+  "name": "Salesforce Developers Blog",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://developer.salesforce.com/blogs",
+  "desc": "Salesforce lessons",
+  "url": "https://developer.salesforce.com/blogs/feed",
+  "pf": [
+   "sales",
+   "dev"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-salesforcefaqs",
+  "name": "SalesforceFAQs",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://salesforcefaqs.com/",
+  "desc": "Salesforce lessons and exam help",
+  "url": "https://salesforcefaqs.com/feed/",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-woodpecker",
+  "name": "Woodpecker",
+  "tab": "learn",
+  "group": "Courses and guides",
+  "home": "https://woodpecker.co/blog/",
+  "desc": "Cold email lessons",
+  "url": "https://woodpecker.co/blog/feed/",
+  "pf": [
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-productside",
+  "name": "Productside",
+  "tab": "learn",
+  "group": "Product learning",
+  "home": "https://productside.com/blog/",
+  "desc": "Product management training",
+  "url": "https://productside.com/feed/",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-product-marketing-alliance",
+  "name": "Product Marketing Alliance",
+  "tab": "learn",
+  "group": "Product learning",
+  "home": "https://www.productmarketingalliance.com/",
+  "desc": "Product marketing lessons",
+  "url": "https://www.productmarketingalliance.com/rss/",
+  "pf": [
+   "product",
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-product-led-alliance",
+  "name": "Product-Led Alliance",
+  "tab": "learn",
+  "group": "Product learning",
+  "home": "https://www.productledalliance.com/",
+  "desc": "Product-led growth lessons",
+  "url": "https://www.productledalliance.com/rss/",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-mountain-goat-software",
+  "name": "Mountain Goat Software",
+  "tab": "learn",
+  "group": "Product learning",
+  "home": "https://www.mountaingoatsoftware.com/blog",
+  "desc": "Agile and Scrum lessons",
+  "url": "https://www.mountaingoatsoftware.com/blog/rss",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-ideo-u",
+  "name": "IDEO U",
+  "tab": "learn",
+  "group": "Product learning",
+  "home": "https://www.ideou.com/blogs/inspiration",
+  "desc": "Design thinking lessons",
+  "url": "https://www.ideou.com/blogs/inspiration.atom",
+  "pf": [
+   "product",
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-freecodecamp-cloud",
+  "name": "freeCodeCamp Cloud",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.freecodecamp.org/news/tag/cloud-computing/",
+  "desc": "Free cloud tutorials",
+  "url": "https://www.freecodecamp.org/news/tag/cloud-computing/rss.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-freecodecamp-devops",
+  "name": "freeCodeCamp DevOps",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.freecodecamp.org/news/tag/devops/",
+  "desc": "Free DevOps tutorials",
+  "url": "https://www.freecodecamp.org/news/tag/devops/rss.xml",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-freecodecamp-ai",
+  "name": "freeCodeCamp AI",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.freecodecamp.org/news/tag/ai/",
+  "desc": "Free AI tutorials",
+  "url": "https://www.freecodecamp.org/news/tag/ai/rss.xml",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-freecodecamp-data",
+  "name": "freeCodeCamp Data",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.freecodecamp.org/news/tag/data-science/",
+  "desc": "Free data tutorials",
+  "url": "https://www.freecodecamp.org/news/tag/data-science/rss.xml",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-freecodecamp-python",
+  "name": "freeCodeCamp Python",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.freecodecamp.org/news/tag/python/",
+  "desc": "Free Python tutorials",
+  "url": "https://www.freecodecamp.org/news/tag/python/rss.xml",
+  "pf": [
+   "dev",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-freecodecamp-javascript",
+  "name": "freeCodeCamp JavaScript",
+  "tab": "learn",
+  "group": "Free courses",
+  "home": "https://www.freecodecamp.org/news/tag/javascript/",
+  "desc": "Free JavaScript tutorials",
+  "url": "https://www.freecodecamp.org/news/tag/javascript/rss.xml",
+  "pf": [
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-digitalocean-tutorials",
+  "name": "DigitalOcean Tutorials",
+  "tab": "learn",
+  "group": "Cloud learning",
+  "home": "https://www.digitalocean.com/community/tutorials",
+  "desc": "Step by step server tutorials",
+  "url": "https://www.digitalocean.com/community/tutorials/feed",
+  "pf": [
+   "cloud",
+   "dev",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-tutorials-dojo",
+  "name": "Tutorials Dojo",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://tutorialsdojo.com/",
+  "desc": "AWS and Azure exam prep",
+  "url": "https://tutorialsdojo.com/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-linux-handbook",
+  "name": "Linux Handbook",
+  "tab": "learn",
+  "group": "Cloud learning",
+  "home": "https://linuxhandbook.com/",
+  "desc": "Linux for DevOps",
+  "url": "https://linuxhandbook.com/rss/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-digital-cloud-training",
+  "name": "Digital Cloud Training",
+  "tab": "learn",
+  "group": "Certifications",
+  "home": "https://digitalcloud.training/",
+  "desc": "AWS careers and exam prep",
+  "url": "https://digitalcloud.training/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-learnlinuxtv",
+  "name": "LearnLinuxTV",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.learnlinux.tv/",
+  "desc": "Linux lessons",
+  "url": "https://www.learnlinux.tv/feed/",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-people-managing-people",
+  "name": "People Managing People",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://peoplemanagingpeople.com/",
+  "desc": "HR guides",
+  "url": "https://peoplemanagingpeople.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-socialtalent-blog",
+  "name": "SocialTalent Blog",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://www.socialtalent.com/blog",
+  "desc": "Recruiting lessons",
+  "url": "https://www.socialtalent.com/feed",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-hr-lineup",
+  "name": "HR Lineup",
+  "tab": "learn",
+  "group": "Guides",
+  "home": "https://www.hrlineup.com/",
+  "desc": "HR guides",
+  "url": "https://www.hrlineup.com/feed/",
+  "pf": [
+   "hr"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-copyblogger",
+  "name": "Copyblogger",
+  "tab": "learn",
+  "group": "Marketing learning",
+  "home": "https://copyblogger.com/",
+  "desc": "Copywriting lessons",
+  "url": "https://copyblogger.com/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-semrush-blog",
+  "name": "Semrush Blog",
+  "tab": "learn",
+  "group": "Marketing learning",
+  "home": "https://www.semrush.com/blog/",
+  "desc": "SEO guides",
+  "url": "https://www.semrush.com/blog/feed/",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true
+ },
+ {
+  "id": "l-orbit-media",
+  "name": "Orbit Media",
+  "tab": "learn",
+  "group": "Marketing learning",
+  "home": "https://www.orbitmedia.com/blog/",
+  "desc": "Content and analytics lessons",
+  "url": "https://www.orbitmedia.com/feed/",
+  "pf": [
+   "marketing",
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-josh-comeau",
+  "name": "Josh Comeau",
+  "tab": "learn",
+  "group": "Design learning",
+  "home": "https://www.joshwcomeau.com/",
+  "desc": "CSS and React lessons",
+  "url": "https://www.joshwcomeau.com/rss.xml",
+  "pf": [
+   "design",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-sqlbi",
+  "name": "SQLBI",
+  "tab": "learn",
+  "group": "Data learning",
+  "home": "https://www.sqlbi.com/",
+  "desc": "DAX and Power BI lessons",
+  "url": "https://www.sqlbi.com/feed/",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "topic": "none"
+ },
+ {
+  "id": "l-yt-paul-mcwhorter",
+  "name": "Paul McWhorter on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@paulmcwhorter",
+  "desc": "Arduino, Raspberry Pi and vision lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfYfK0tzHZTpNFrc_NDKfTA",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-dronebot-workshop",
+  "name": "DroneBot Workshop on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@Dronebotworkshop",
+  "desc": "Electronics and robot builds",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzml9bXoEM0itbcE96CB03w",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-greatscott-",
+  "name": "GreatScott! on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@greatscottlab",
+  "desc": "Electronics projects explained",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6mIxFTvXkWQVEHPsEdflzQ",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-matlab",
+  "name": "MATLAB on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@MATLAB",
+  "desc": "Control, robotics and data lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgdHSFcXvkN6O3NXvif0-pA",
+  "pf": [
+   "robotics",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-yt-steve-brunton",
+  "name": "Steve Brunton on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@Eigensteve",
+  "desc": "Control, dynamics and the maths behind AI",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCm5mt-A4w61lknZ9lCsZtBw",
+  "pf": [
+   "robotics",
+   "data",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-skyentific",
+  "name": "Skyentific on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@Skyentific",
+  "desc": "Building robot arms and motors",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcgqJ1blFKqbC2bWGY4Opmg",
+  "pf": [
+   "robotics"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-hubspot-marketing",
+  "name": "HubSpot Marketing on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@HubSpotMarketing",
+  "desc": "Free marketing and sales lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVeuau7DLrg7zlAjxxDbdww",
+  "pf": [
+   "marketing",
+   "sales"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-yt-aakash-gupta",
+  "name": "Aakash Gupta on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@growproduct",
+  "desc": "Product management lessons and AI skills",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsHBhXybRz2CCfpU0hWp7ow",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-atlassian",
+  "name": "Atlassian on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@Atlassian",
+  "desc": "Agile and teamwork lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL1yMVRMh3vxitPiVaXfkoA",
+  "pf": [
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-yt-how-i-ai",
+  "name": "How I AI on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@howiaipodcast",
+  "desc": "How product people use AI at work",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRYY7IEbkHLH_ScJCu9eWDQ",
+  "pf": [
+   "product",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-anton-putra",
+  "name": "Anton Putra on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@AntonPutra",
+  "desc": "DevOps and infrastructure lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeLvlbC754U6FyFQbKc0UnQ",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-google-cloud-tech",
+  "name": "Google Cloud Tech on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@googlecloudtech",
+  "desc": "Google Cloud lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJS9pqu9BzkAMNTmzNMNhvg",
+  "pf": [
+   "cloud",
+   "data",
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-yt-aws-developers",
+  "name": "AWS Developers on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@awsdevelopers",
+  "desc": "AWS lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCT-nPlVzJI-ccQXlxjSvJmw",
+  "pf": [
+   "cloud",
+   "dev"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-yt-cncf",
+  "name": "CNCF on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@cncf",
+  "desc": "Kubernetes and cloud native talks",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvqbFHwN-nwalWPjPUKpvTA",
+  "pf": [
+   "cloud"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true
+ },
+ {
+  "id": "l-yt-exposure-ninja",
+  "name": "Exposure Ninja on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@exposureninja",
+  "desc": "SEO and marketing lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjzMc58B0E8ikYtW20_dUfg",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-google-ads",
+  "name": "Google Ads on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@GoogleAds",
+  "desc": "Google Ads lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgl9rHdm9KojNRWs56QI_hg",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-google-analytics",
+  "name": "Google Analytics on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@googleanalytics",
+  "desc": "Analytics lessons from Google",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ5UyIAa5nEGksjcdp43Ixw",
+  "pf": [
+   "marketing",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-google-search-central",
+  "name": "Google Search Central on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@GoogleSearchCentral",
+  "desc": "SEO answers from Google",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWf2ZlNsCGDS89VBF_awNvA",
+  "pf": [
+   "marketing"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-nngroup",
+  "name": "NNgroup on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@NNgroup",
+  "desc": "UX lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2oCugzU6W8-h95W7eBTUEg",
+  "pf": [
+   "design",
+   "product"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-satori-graphics",
+  "name": "Satori Graphics on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@SatoriGraphics",
+  "desc": "Graphic design lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoeJKtPJLoIBqWq4o8TDLpA",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-blender-guru",
+  "name": "Blender Guru on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@blenderguru",
+  "desc": "Blender lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOKHwx1VCdgnxwbjyb9Iu1g",
+  "pf": [
+   "design"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-kenji-explains",
+  "name": "Kenji Explains on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@KenjiExplains",
+  "desc": "Excel and finance lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkHdBeQ4DuvBXTahMYZVlMA",
+  "pf": [
+   "finance",
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-corporate-finance-institute",
+  "name": "Corporate Finance Institute on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@Corporatefinanceinstitute",
+  "desc": "Finance lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbuXgEwysYUdXDbD6lgFAVg",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-accounting-stuff",
+  "name": "Accounting Stuff on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@AccountingStuff",
+  "desc": "Accounting lessons",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYJLdSmyKoXCbnd-pklMn5Q",
+  "pf": [
+   "finance"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-data-with-baraa",
+  "name": "Data with Baraa on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@DataWithBaraa",
+  "desc": "SQL, Python and data engineering",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8_RSKwbU1OmZWNEoLV1tQg",
+  "pf": [
+   "data"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-hugging-face",
+  "name": "Hugging Face on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@HuggingFace",
+  "desc": "Open AI models explained",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
+ },
+ {
+  "id": "l-yt-matt-wolfe",
+  "name": "Matt Wolfe on YouTube",
+  "tab": "learn",
+  "group": "YouTube",
+  "home": "https://www.youtube.com/@mreflow",
+  "desc": "AI tools explained",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g",
+  "pf": [
+   "ai"
+  ],
+  "rg": [],
+  "on": true,
+  "free": true,
+  "topic": "none",
+  "learn": "all"
  }
 ]
